@@ -22,7 +22,7 @@ export function getStoredConsent(): ConsentState {
   }
 
   try {
-    const rawLocal = localStorage.getItem(CONSENT_COOKIE_NAME);
+    const rawLocal = window.localStorage.getItem(CONSENT_COOKIE_NAME);
     if (rawLocal) {
       const parsed = JSON.parse(rawLocal) as ConsentState;
       return {
@@ -50,7 +50,7 @@ export function saveConsent(newState: Partial<ConsentState>): ConsentState {
 
   if (typeof window !== 'undefined') {
     try {
-      localStorage.setItem(CONSENT_COOKIE_NAME, JSON.stringify(updated));
+      window.localStorage.setItem(CONSENT_COOKIE_NAME, JSON.stringify(updated));
       document.cookie = `${CONSENT_COOKIE_NAME}=${encodeURIComponent(JSON.stringify(updated))}; path=/; max-age=31536000; SameSite=Lax; Secure`;
     } catch (e) {
       console.error('Error saving consent:', e);
@@ -99,7 +99,7 @@ export function generateConsentProof(state: ConsentState, anonymousId: string): 
 
   return {
     id: `PROOF-${Date.now()}-${Math.random().toString(36).substring(2, 7)}`,
-    session_id: typeof window !== 'undefined' ? (sessionStorage.getItem('gudpreiss_session_id') || 'sess_anonymous') : 'sess_ssr',
+    session_id: typeof window !== 'undefined' ? (window.sessionStorage.getItem('gudpreiss_session_id') || 'sess_anonymous') : 'sess_ssr',
     anonymous_id: anonymousId,
     ip_hash: 'ANONYMIZED_IP_HASH',
     user_agent: typeof navigator !== 'undefined' ? navigator.userAgent : 'SSR',
