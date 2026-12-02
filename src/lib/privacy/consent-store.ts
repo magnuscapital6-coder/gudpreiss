@@ -52,6 +52,7 @@ export function saveConsent(newState: Partial<ConsentState>): ConsentState {
     try {
       window.localStorage.setItem(CONSENT_COOKIE_NAME, JSON.stringify(updated));
       document.cookie = `${CONSENT_COOKIE_NAME}=${encodeURIComponent(JSON.stringify(updated))}; path=/; max-age=31536000; SameSite=Lax; Secure`;
+      window.dispatchEvent(new CustomEvent('gudpreiss:consent-changed', { detail: updated }));
     } catch (e) {
       console.error('Error saving consent:', e);
     }

@@ -11,6 +11,8 @@ import { ToastProvider } from '@/context/toast-context';
 import { ToastContainer } from '@/components/ui/ToastContainer';
 import { GupreissChatWidget } from '@/components/ai/GupreissChatWidget';
 import { CookieConsentBanner } from '@/components/store/privacy/CookieConsentBanner';
+import { TrackingRuntime } from '@/components/tracking/TrackingRuntime';
+import { getTrackingConfigCached } from '@/lib/tracking/store-cache';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -91,7 +93,9 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const trackingConfig = await getTrackingConfigCached();
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -169,6 +173,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                       <ToastContainer />
                       <GupreissChatWidget />
                       <CookieConsentBanner />
+                      <TrackingRuntime config={trackingConfig} />
                     </CartProvider>
                   </WishlistProvider>
                 </AuthProvider>
