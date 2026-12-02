@@ -823,6 +823,43 @@ function pickSecretSettings(settings: Partial<StoreSettings>): Partial<StoreSett
   return secrets as Partial<StoreSettings>;
 }
 
+/**
+ * Read an arbitrary JSON value from the `settings` table.
+ * Unknown or unreadable keys return the given fallback instead of throwing.
+ */
+export async function getSettingsValue<T>(key: string, fallback: T): Promise<T> {
+  const client = getDataClient();
+  if (!client) return fallback;
+  try {
+    const { data, error } = await withTimeout(
+      client.from('settings').select('value_json').eq('key', key).maybeSingle(),
+      2000
+    );
+    if (error || data?.value_json == null) return fallback;
+    return data.value_json as T;
+  } catch (err) {
+    logSupabaseError(`settings.${key}.select`, err);
+    return fallback;
+  }
+}
+
+/**
+ * Persist an arbitrary JSON value in the `settings` table.
+ * Requires the service role key: the table is publicly readable but only
+ * writable by the service role (see migration-secure-rls.sql).
+ */
+export async function setSettingsValue<T>(key: string, value: T): Promise<void> {
+  const client = getAdminClient();
+  if (!client) {
+    throw new Error('SUPABASE_SERVICE_ROLE_REQUIRED');
+  }
+  const { error } = await client.from('settings').upsert(
+    [{ key, value_json: value as unknown as Record<string, unknown>, updated_at: new Date().toISOString() }],
+    { onConflict: 'key' }
+  );
+  if (error) throw new Error(error.message);
+}
+
 export async function getStoreSettings(): Promise<StoreSettings> {
   await ensureSeeded();
   const dataClient = getDataClient();
