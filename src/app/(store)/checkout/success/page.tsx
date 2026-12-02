@@ -23,6 +23,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useTranslation } from '@/context/language-context';
 import { getOrderDetailsServerAction } from '@/app/actions/store-actions';
+import { getEcommercePayloadForOrder, trackEcommerceEvent } from '@/lib/tracking/events';
 import { Order } from '@/types';
 
 function SuccessContent() {
@@ -44,6 +45,9 @@ function SuccessContent() {
           if (found) {
             localOrder = found;
             setOrder(found);
+            if (found.items.length > 0 && found.total_amount > 0) {
+              trackEcommerceEvent('purchase', getEcommercePayloadForOrder(found));
+            }
           }
         }
       } catch (e) {
@@ -54,6 +58,9 @@ function SuccessContent() {
         const res = await getOrderDetailsServerAction(orderNumber);
         if (res.success && res.order) {
           setOrder(res.order);
+          if (res.order.items.length > 0 && res.order.total_amount > 0) {
+            trackEcommerceEvent('purchase', getEcommercePayloadForOrder(res.order));
+          }
         } else if (!localOrder) {
           const defaultAddr = {
             full_name: '',

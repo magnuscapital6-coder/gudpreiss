@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Header } from '@/components/store/layout/Header';
 import { Footer } from '@/components/store/layout/Footer';
 import { useCart } from '@/context/cart-context';
@@ -11,6 +11,7 @@ import { useStoreSettings } from '@/context/store-settings-context';
 import { DEFAULT_STORE_SETTINGS } from '@/lib/db/initial-data';
 import { useRouter } from 'next/navigation';
 import { createOrderServerAction } from '@/app/actions/store-actions';
+import { trackEcommerceEvent } from '@/lib/tracking/events';
 import {
   Check,
   Building2,
@@ -42,6 +43,27 @@ export default function CheckoutPage() {
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [copiedField, setCopiedField] = useState<string | null>(null);
+  const checkoutTracked = useRef(false);
+
+  useEffect(() => {
+    if (checkoutTracked.current || items.length === 0) return;
+    checkoutTracked.current = true;
+    trackEcommerceEvent('begin_checkout', {
+      currency: 'EUR',
+      value: total,
+      coupon: appliedCoupon?.code,
+      items: items.map((item) => ({
+        item_id: item.product_id,
+        item_name: item.product.name,
+        price: item.variant?.price ?? item.product.price,
+        quantity: item.quantity,
+        item_brand: item.product.brand_name,
+        item_category: item.product.category_name,
+        item_variant: item.variant?.name,
+        sku: item.product.sku,
+      })),
+    });
+  }, [items, total, appliedCoupon]);
 
   // Form Fields State - Clean empty initial states (placeholders only)
   const [email, setEmail] = useState('');

@@ -4,6 +4,7 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Product, ProductVariant, CartItem, Coupon } from '@/types';
 import { useStoreSettings } from '@/context/store-settings-context';
 import { useToast } from '@/context/toast-context';
+import { trackEcommerceEvent } from '@/lib/tracking/events';
 
 interface CartContextType {
   items: CartItem[];
@@ -93,6 +94,22 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       }
     });
     toast.success(`"${product.name}" wurde zum Warenkorb hinzugefügt.`, 'Warenkorb', 3000);
+    trackEcommerceEvent('add_to_cart', {
+      currency: 'EUR',
+      value: (variant?.price ?? product.price) * quantity,
+      items: [
+        {
+          item_id: product.id,
+          item_name: product.name,
+          price: variant?.price ?? product.price,
+          quantity,
+          item_brand: product.brand_name,
+          item_category: product.category_name,
+          item_variant: variant?.name,
+          sku: product.sku,
+        },
+      ],
+    });
     setIsCartOpen(true);
   };
 

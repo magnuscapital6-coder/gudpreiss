@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Header } from '@/components/store/layout/Header';
@@ -12,6 +12,7 @@ import { useCart } from '@/context/cart-context';
 import { useWishlist } from '@/context/wishlist-context';
 import { useTranslation } from '@/context/language-context';
 import { getProductBySlug, getProducts, getReviewsByProduct } from '@/lib/db/db-provider';
+import { trackEcommerceEvent } from '@/lib/tracking/events';
 import { getValidImageUrl, isRealProductImage } from '@/lib/image-fallback';
 import { NEUTRAL_PRODUCT_SVG } from '@/lib/svg-placeholders';
 import { Product, ProductVariant, Review } from '@/types';
@@ -46,6 +47,7 @@ export default function ProductDetailPage() {
   const [added, setAdded] = useState(false);
   const [activeTab, setActiveTab] = useState<'description' | 'specs' | 'reviews'>('description');
   const [isLoading, setIsLoading] = useState(true);
+  const viewedProductRef = useRef<string | null>(null);
 
   useEffect(() => {
     async function loadData() {
@@ -59,6 +61,24 @@ export default function ProductDetailPage() {
       }
 
       setProduct(prod);
+      if (viewedProductRef.current !== prod.id) {
+        viewedProductRef.current = prod.id;
+        trackEcommerceEvent('view_item', {
+          currency: 'EUR',
+          value: prod.price,
+          items: [
+            {
+              item_id: prod.id,
+              item_name: prod.name,
+              price: prod.price,
+              quantity: 1,
+              item_brand: prod.brand_name,
+              item_category: prod.category_name,
+              sku: prod.sku,
+            },
+          ],
+        });
+      }
       const realImgs = (prod.images || []).filter(isRealProductImage);
       if (realImgs.length > 0) {
         setSelectedImage(realImgs[0]);
