@@ -58,6 +58,10 @@ Navigate to [http://localhost:3000/admin](http://localhost:3000/admin).
 * **Admin Email**: `admin@technova.store`
 * **Password**: `password123`
 
+### 6. Scripts & Tracking
+
+Verwalten Sie Analyse-, Marketing- und Conversion-Scripts unter `/admin/scripts`. Die vollständige Anleitung finden Sie in [docs/tracking-scripts.md](docs/tracking-scripts.md).
+
 ---
 
 ## 🧪 Testing & Seeding
