@@ -25,6 +25,7 @@ import {
   User,
   ShieldCheck,
   Mail,
+  Code2,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { useTranslation } from '@/context/language-context';
@@ -39,6 +40,7 @@ const navItems = [
   { href: '/admin/orders', labelKey: 'admin.orders', icon: ShoppingBag },
   { href: '/admin/inventory', labelKey: 'admin.inventory', icon: Boxes },
   { href: '/admin/marketing', labelKey: 'admin.marketing', icon: Tag },
+  { href: '/admin/scripts', labelKey: 'Scripts & Tracking', icon: Code2 },
   { href: '/admin/reviews', labelKey: 'admin.reviews', icon: Star },
   { href: '/admin/customers', labelKey: 'admin.customers', icon: Users },
   { href: '/admin/email-templates', labelKey: 'E-Mail & Testen', icon: Mail },
