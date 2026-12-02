@@ -119,12 +119,12 @@ const VENDOR_ID_PATTERN: Partial<Record<TrackingVendor, RegExp>> = {
   google_ads: /^AW-[0-9]+$/,
   gtm: /^GTM-[A-Z0-9]+$/,
   meta_pixel: /^[0-9]+$/,
-  tiktok_pixel: /^[0-9]+$/,
+  tiktok_pixel: /^[A-Z0-9]+$/i,
   linkedin_insight: /^[0-9]+$/,
   microsoft_clarity: /^[a-z0-9]+$/i,
   hotjar: /^[0-9]+$/,
   pinterest_tag: /^[0-9]+$/,
-  snapchat_pixel: /^[0-9]+$/,
+  snapchat_pixel: /^[0-9a-fA-F-]+$/,
 };
 
 function isSafeExternalSrc(src: string): boolean {
