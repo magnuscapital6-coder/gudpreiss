@@ -42,9 +42,26 @@ function getDataClient(): SupabaseClientT | null {
   return getAdminClient() ?? supabase;
 }
 
+// Products imported from the shop systems only carry a `category_id`; the
+// `category_name` column was left empty. Cards, feeds and analytics read the
+// latter, so derive it from the category table whenever the stored value is
+// missing instead of showing a blank category.
+const CATEGORY_NAME_BY_ID = new Map(
+  INITIAL_CATEGORIES.map((category) => [category.id, category.name])
+);
+
+function resolveCategoryName(categoryId?: string | null, categoryName?: string | null): string {
+  if (categoryName && categoryName.trim()) return categoryName;
+  if (categoryId) return CATEGORY_NAME_BY_ID.get(categoryId) || '';
+  return '';
+}
+
 
 // In-Memory store fallback to guarantee 100% reliable execution in dev & testing
-let memoryProducts: Product[] = [...INITIAL_PRODUCTS];
+let memoryProducts: Product[] = INITIAL_PRODUCTS.map((product) => ({
+  ...product,
+  category_name: resolveCategoryName(product.category_id, product.category_name),
+}));
 let memoryCategories: Category[] = [...INITIAL_CATEGORIES];
 let memoryBrands: Brand[] = [...INITIAL_BRANDS];
 let memoryBanners: Banner[] = [...INITIAL_BANNERS];
@@ -256,7 +273,7 @@ async function ensureSeeded() {
         brand_id: p.brand_id,
         brand_name: p.brand_name || '',
         category_id: p.category_id,
-        category_name: p.category_name || '',
+        category_name: resolveCategoryName(p.category_id, p.category_name),
         price: p.price,
         compare_at_price: p.compare_at_price,
         cost_price: p.cost_price,
@@ -313,6 +330,126 @@ async function ensureSeeded() {
 // READ FUNCTIONS (PostgreSQL Supabase + In-Memory Fallback)
 // -------------------------------------------------------------
 
+// Columns that actually exist on the `products` table. PostgREST rejects a
+// write containing an unknown column, so writes are narrowed to this list
+// instead of spreading the full `Product` type (which carries UI-only fields
+// such as `specifications` or `variants`).
+function productWriteRow(p: Product): Record<string, unknown> {
+  return {
+    id: p.id,
+    name: p.name,
+    slug: p.slug,
+    description: p.description || '',
+    short_description: p.short_description || '',
+    sku: p.sku || '',
+    gtin: p.gtin || '',
+    mpn: p.mpn || '',
+    google_product_category: p.google_product_category || '',
+    condition: p.condition || 'new',
+    brand_id: p.brand_id ?? null,
+    brand_name: p.brand_name || '',
+    category_id: p.category_id ?? null,
+    category_name: p.category_name || '',
+    price: p.price,
+    compare_at_price: p.compare_at_price ?? null,
+    cost_price: p.cost_price ?? null,
+    stock: p.stock,
+    low_stock_threshold: p.low_stock_threshold,
+    status: p.status,
+    featured: p.featured,
+    best_seller: p.best_seller,
+    new_arrival: p.new_arrival,
+    on_sale: p.on_sale,
+    weight_kg: p.weight_kg,
+    images: p.images && p.images.length > 0 ? p.images : [SVG_PLACEHOLDER],
+    updated_at: p.updated_at,
+  };
+}
+
+function mapProductRow(row: Record<string, unknown>): Product {
+  return {
+    ...(row as unknown as Product),
+    category_name: resolveCategoryName(
+      row.category_id as string | undefined,
+      row.category_name as string | undefined
+    ),
+    images: Array.isArray(row.images) ? (row.images as string[]) : [],
+    low_stock_threshold: Number(row.low_stock_threshold) || 5,
+    weight_kg: Number(row.weight_kg) || 0,
+    rating: Number(row.rating) || 0,
+    review_count: Number(row.review_count) || 0,
+    price: Number(row.price) || 0,
+    stock: Number(row.stock) || 0,
+    featured: Boolean(row.featured),
+    best_seller: Boolean(row.best_seller),
+    new_arrival: Boolean(row.new_arrival),
+    on_sale: Boolean(row.on_sale),
+  };
+}
+
+/**
+ * Refresh the product cache from Supabase.
+ *
+ * The admin edits used to live only in the in-memory store: `getProducts`
+ * never queried the database, so every reload restored `initial-data.ts` and
+ * an admin edit looked reverted. The database is now the source of truth and
+ * memory only fills the gaps (products that were never seeded, e.g. the
+ * e-bike import), so edits survive a cold start.
+ */
+async function refreshProductsFromDb(): Promise<void> {
+  const dataClient = getDataClient();
+  if (!dataClient) return;
+  try {
+    const { data, error } = await withTimeout(
+      dataClient.from('products').select('*').limit(1000),
+      2000
+    );
+    if (error) {
+      logSupabaseError('products.select', error);
+      return;
+    }
+    if (!data || data.length === 0) return;
+
+    const merged = new Map<string, Product>();
+    for (const row of data) {
+      const product = mapProductRow(row as Record<string, unknown>);
+      merged.set(product.id, product);
+    }
+    // Keep products that only exist in memory (not seeded yet).
+    for (const product of memoryProducts) {
+      if (!merged.has(product.id)) merged.set(product.id, product);
+    }
+    memoryProducts = Array.from(merged.values());
+  } catch (err) {
+    logSupabaseError('products.select', err);
+  }
+}
+
+async function refreshProductFromDb(idOrSlug: string): Promise<Product | null> {
+  const dataClient = getDataClient();
+  if (!dataClient) return null;
+  try {
+    const safe = idOrSlug.replace(/[,()%*]/g, '');
+    const { data, error } = await withTimeout(
+      dataClient
+        .from('products')
+        .select('*')
+        .or(`id.eq.${safe},slug.eq.${safe}`)
+        .limit(1),
+      2000
+    );
+    if (error || !data || data.length === 0) return null;
+    const product = mapProductRow(data[0] as Record<string, unknown>);
+    const index = memoryProducts.findIndex((p) => p.id === product.id);
+    if (index !== -1) memoryProducts[index] = product;
+    else memoryProducts.unshift(product);
+    return product;
+  } catch (err) {
+    logSupabaseError('products.select.one', err);
+    return null;
+  }
+}
+
 export async function getProducts(filters?: {
   categorySlug?: string;
   brandSlug?: string;
@@ -327,8 +464,10 @@ export async function getProducts(filters?: {
   /** Admin views need draft/archived products too; the storefront never shows them. */
   includeInactive?: boolean;
 }): Promise<Product[]> {
-  // Memory Fallback (0ms instant response with 100% German translated products)
+  // Database first, memory fallback. `ensureSeeded` guarantees the table is
+  // populated before the cache refresh on a fresh project.
   await ensureSeeded();
+  await refreshProductsFromDb();
   let result = filters?.includeInactive ? [...memoryProducts] : memoryProducts.filter(isListedProduct);
   if (!filters) return result;
 
@@ -423,7 +562,9 @@ export async function getProductBySlug(
   slug: string,
   options?: { includeInactive?: boolean }
 ): Promise<Product | null> {
-  const product = memoryProducts.find((p) => p.slug === slug || p.id === slug) || null;
+  const fromDb = await refreshProductFromDb(slug);
+  const product =
+    fromDb ?? memoryProducts.find((p) => p.slug === slug || p.id === slug) ?? null;
   if (product && !options?.includeInactive && !isListedProduct(product)) return null;
   return product;
 }
@@ -1017,41 +1158,22 @@ export async function createProduct(productData: Partial<Product>): Promise<Prod
     updated_at: new Date().toISOString(),
   };
 
-  // 1. Supabase Persistence
+  // 1. Supabase Persistence — the write MUST reach the service-role client.
+  // `products` only has a public SELECT policy (see migration-secure-rls.sql),
+  // so an anon insert is rejected with 42501 and PostgREST reports it as
+  // `{ error }` instead of throwing.
   const dataClient = getDataClient();
   if (dataClient) {
-    try {
-      const { data, error } = await dataClient
-        .from('products')
-        .insert([
-          {
-            id: newProduct.id,
-            name: newProduct.name,
-            slug: newProduct.slug,
-            description: newProduct.description,
-            short_description: newProduct.short_description,
-            price: newProduct.price,
-            compare_at_price: newProduct.compare_at_price,
-            images: newProduct.images,
-            category_id: newProduct.category_id,
-            category_name: newProduct.category_name,
-            brand_id: newProduct.brand_id,
-            brand_name: newProduct.brand_name,
-            sku: newProduct.sku,
-            stock: newProduct.stock,
-            featured: newProduct.featured,
-            best_seller: newProduct.best_seller,
-            new_arrival: newProduct.new_arrival,
-            on_sale: newProduct.on_sale,
-            rating: newProduct.rating,
-          },
-        ])
-        .select()
-        .single();
-
-      // Error handling: silently fall back to memory store
-    } catch (err) {
-      logSupabaseError('products.insert', err);
+    const writeClient = getAdminClient();
+    const { error } = await (writeClient ?? dataClient)
+      .from('products')
+      .upsert([productWriteRow(newProduct)], { onConflict: 'id' });
+    if (error) {
+      const hint = writeClient
+        ? ''
+        : ' (no SUPABASE_SERVICE_ROLE_KEY — the anon key is blocked by the read-only RLS policy on `products`)';
+      logSupabaseError('products.insert', error);
+      throw new Error(`Failed to persist product ${newProduct.id}${hint}: ${error.message}`);
     }
   }
 
@@ -1065,46 +1187,59 @@ export async function createProduct(productData: Partial<Product>): Promise<Prod
 }
 
 export async function updateProduct(id: string, productData: Partial<Product>): Promise<Product | null> {
+  // Pull the latest row first so a partial edit never clobbers fields that
+  // changed after this server instance cached the product.
+  await refreshProductFromDb(id);
+
   const index = memoryProducts.findIndex((p) => p.id === id);
-  if (index !== -1) {
-    memoryProducts[index] = {
-      ...memoryProducts[index],
-      ...productData,
-      updated_at: new Date().toISOString(),
-    };
-  }
+  if (index === -1) return null;
+
+  const merged: Product = {
+    ...memoryProducts[index],
+    ...productData,
+    // Never let the form blank a required column.
+    name: productData.name ?? memoryProducts[index].name,
+    slug: productData.slug ?? memoryProducts[index].slug,
+    updated_at: new Date().toISOString(),
+  };
 
   const dataClient = getDataClient();
   if (dataClient) {
-    try {
-      await dataClient
-        .from('products')
-        .update({
-          ...productData,
-          updated_at: new Date().toISOString(),
-        })
-        .eq('id', id);
-    } catch (err) {
-      logSupabaseError('products.update', err);
+    const writeClient = getAdminClient();
+    const { error } = await (writeClient ?? dataClient)
+      .from('products')
+      .upsert([productWriteRow(merged)], { onConflict: 'id' });
+    if (error) {
+      const hint = writeClient
+        ? ''
+        : ' (no SUPABASE_SERVICE_ROLE_KEY — the anon key is blocked by the read-only RLS policy on `products`)';
+      logSupabaseError('products.update', error);
+      throw new Error(`Failed to persist product ${id}${hint}: ${error.message}`);
     }
   }
 
-  await triggerRevalidation(['/', '/shop', `/shop/${productData.slug || id}`, '/sitemap.xml']);
-  return memoryProducts[index] || null;
+  memoryProducts[index] = merged;
+
+  await triggerRevalidation(['/', '/shop', `/shop/${merged.slug || id}`, '/sitemap.xml']);
+  return merged;
 }
 
 export async function deleteProduct(id: string): Promise<boolean> {
-  const initialLen = memoryProducts.length;
-  memoryProducts = memoryProducts.filter((p) => p.id !== id);
-
   const dataClient = getDataClient();
   if (dataClient) {
-    try {
-      await dataClient.from('products').delete().eq('id', id);
-    } catch (err) {
-      logSupabaseError('products.delete', err);
+    const writeClient = getAdminClient();
+    const { error } = await (writeClient ?? dataClient).from('products').delete().eq('id', id);
+    if (error) {
+      const hint = writeClient
+        ? ''
+        : ' (no SUPABASE_SERVICE_ROLE_KEY — the anon key is blocked by the read-only RLS policy on `products`)';
+      logSupabaseError('products.delete', error);
+      throw new Error(`Failed to delete product ${id}${hint}: ${error.message}`);
     }
   }
+
+  const initialLen = memoryProducts.length;
+  memoryProducts = memoryProducts.filter((p) => p.id !== id);
 
   await triggerRevalidation(['/', '/shop', '/sitemap.xml']);
   return memoryProducts.length < initialLen;

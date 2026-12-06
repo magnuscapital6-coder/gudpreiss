@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { getProducts, updateProduct } from '@/lib/db/db-provider';
+import { getProducts } from '@/lib/db/db-provider';
+import { updateProductAdmin } from '@/lib/admin/products-client';
 import { Product } from '@/types';
 import { Warehouse, Search, Minus, Plus, AlertCircle, CheckCircle2, PackageX } from 'lucide-react';
 import Image from 'next/image';
@@ -23,8 +24,18 @@ export default function AdminInventoryPage() {
 
   const handleStockUpdate = async (productId: string, newStock: number) => {
     const validStock = Math.max(0, newStock);
+    const previous = products.find((p) => p.id === productId)?.stock;
     setProducts((prev) => prev.map((p) => (p.id === productId ? { ...p, stock: validStock } : p)));
-    await updateProduct(productId, { stock: validStock });
+    try {
+      await updateProductAdmin(productId, { stock: validStock });
+    } catch (err: any) {
+      // Revert the optimistic update so the table never shows a stock value
+      // that was not persisted.
+      setProducts((prev) =>
+        prev.map((p) => (p.id === productId ? { ...p, stock: previous ?? p.stock } : p))
+      );
+      alert(err?.message || 'Lagerbestand konnte nicht gespeichert werden.');
+    }
   };
 
   const filtered = products.filter(

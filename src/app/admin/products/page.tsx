@@ -4,7 +4,8 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Plus, Search, Edit3, Trash2, Package } from 'lucide-react';
-import { getProducts, deleteProduct } from '@/lib/db/db-provider';
+import { getProducts } from '@/lib/db/db-provider';
+import { deleteProductAdmin } from '@/lib/admin/products-client';
 import { Product } from '@/types';
 import { useTranslation } from '@/context/language-context';
 
@@ -27,8 +28,12 @@ export default function AdminProductsPage() {
 
   const handleDelete = async (id: string) => {
     if (confirm('Möchten Sie dieses Produkt wirklich löschen?')) {
-      await deleteProduct(id);
-      fetchProducts();
+      try {
+        await deleteProductAdmin(id);
+        await fetchProducts();
+      } catch (err: any) {
+        alert(err?.message || 'Produkt konnte nicht gelöscht werden.');
+      }
     }
   };
 

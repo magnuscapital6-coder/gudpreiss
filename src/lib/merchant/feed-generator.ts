@@ -24,6 +24,12 @@ export async function generateGoogleMerchantFeed(): Promise<string> {
 
     const availability = p.stock > 0 ? 'in_stock' : 'out_of_stock';
 
+    // Refurbished items are identified by their REF- SKU prefix and must always
+    // be advertised as such, regardless of a (possibly stale) stored condition.
+    const condition = /^REF-/i.test((p.sku || '').trim())
+      ? 'refurbished'
+      : p.condition || 'new';
+
     // Clean XML strings
     const cleanDesc = (p.description || p.short_description || p.name)
       .replace(/&/g, '&amp;')
@@ -67,7 +73,7 @@ export async function generateGoogleMerchantFeed(): Promise<string> {
     xml += `      <g:availability>${availability}</g:availability>
       <g:price>${p.price.toFixed(2)} EUR</g:price>
       <g:brand>${brand}</g:brand>
-      <g:condition>${p.condition || 'new'}</g:condition>
+      <g:condition>${condition}</g:condition>
 `;
 
     if (cleanGtin) {

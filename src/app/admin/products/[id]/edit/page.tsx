@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { useRouter, useParams } from 'next/navigation';
-import { getProductBySlug, updateProduct, getCategories } from '@/lib/db/db-provider';
+import { getProductBySlug, getCategories } from '@/lib/db/db-provider';
+import { updateProductAdmin } from '@/lib/admin/products-client';
 import { ImageUploader } from '@/components/admin/ImageUploader';
 import { ArrowLeft, Save } from 'lucide-react';
 import Link from 'next/link';
@@ -113,13 +114,13 @@ export default function EditProductPage() {
       };
       if (categoryId) payload.category_id = categoryId;
 
-      await updateProduct(productId, payload);
+      await updateProductAdmin(productId, payload);
 
       toast.success(`„${name}“ wurde erfolgreich aktualisiert.`, 'Produkt gespeichert');
       router.push('/admin/products');
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      toast.error('Fehler bei der Produktaktualisierung.', 'Speichern fehlgeschlagen');
+      toast.error(err?.message || 'Fehler bei der Produktaktualisierung.', 'Speichern fehlgeschlagen');
     } finally {
       setIsSubmitting(false);
     }

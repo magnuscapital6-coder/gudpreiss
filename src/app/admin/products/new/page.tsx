@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { createProduct, getCategories } from '@/lib/db/db-provider';
+import { getCategories } from '@/lib/db/db-provider';
+import { createProductAdmin } from '@/lib/admin/products-client';
 import { ImageUploader } from '@/components/admin/ImageUploader';
 import { ProductSeoOptimizer, generateGermanSeoSlug } from '@/components/admin/ProductSeoOptimizer';
 import { ArrowLeft, Save } from 'lucide-react';
@@ -64,7 +65,7 @@ export default function CreateProductPage() {
     setIsSubmitting(true);
 
     try {
-      await createProduct({
+      await createProductAdmin({
         name,
         slug: slug || name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
         sku: sku || `SKU-${Date.now()}`,
@@ -90,9 +91,9 @@ export default function CreateProductPage() {
 
       toast.success(`„${name}“ wurde erstellt und veröffentlicht.`, 'Produkt gespeichert');
       router.push('/admin/products');
-    } catch (err) {
+    } catch (err: any) {
       console.error(err);
-      toast.error('Fehler bei der Produkterstellung.', 'Speichern fehlgeschlagen');
+      toast.error(err?.message || 'Fehler bei der Produkterstellung.', 'Speichern fehlgeschlagen');
     } finally {
       setIsSubmitting(false);
     }
