@@ -947,7 +947,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0009",
     "name": "HP 645A Toner LaserJet Original",
-    "slug": "hp-645a-toner-laserjet-authentique",
+    "slug": "hp-645a-toner-laserjet-original",
     "description": "Der HP 645A Toner LaserJet Original (Referenz C9730A) ist eine originale Tonerpatrone, die von HP für professionelle Druckergebnisse entwickelt wurde. Dank HP-Lasertechnologie liefert sie scharfe Texte, tiefe Schwarztöne und gleichmäßige Ergebnisse, auch bei hohen Druckvolumina.",
     "short_description": "Professionelle Druckqualität.",
     "sku": "AMSI-10264",
@@ -1198,7 +1198,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0013",
     "name": "HP 37A Original-Tonerpatrone Schwarz",
-    "slug": "cartouche-de-toner-noir-authentique-hp-37a",
+    "slug": "hp-37a-tonerpatrone-schwarz-original",
     "description": "Die HP 37A Original-Tonerpatrone (CF237A) ist eine Originaltonerpatrone, die von HP für scharfe Texte und tiefes Schwarz entwickelt wurde. Für hohe Druckvolumina mit konstantem Ergebnis.",
     "short_description": "Professionelle Druckqualität.",
     "sku": "AMSI-10220",
@@ -1546,7 +1546,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0021",
     "name": "iMac M1 24 Zoll 8GB RAM 512GB SSD",
-    "slug": "imac-m1-24-pouces-8-go-ram-512-go-ssd",
+    "slug": "imac-m1-24-zoll-8gb-ram-512gb-ssd",
     "description": "Der Apple iMac M1 24 Zoll mit 8GB RAM und 512GB SSD bietet schnelle Leistung durch den Apple M1-Chip, ein Retina 4,5K-Display und 512GB SSD-Speicher.",
     "short_description": "Der Apple iMac M1 24 Zoll 8GB 512GB SSD bietet dank dem Apple M1-Chip schnelle Leistung, ein schönes Retina 4,5K-Display von 24 Zoll und 512GB SSD-Speicher. Ideal für Büroarbeiten, Content-Erstellung, Homeoffice und Multimedia - dieser All-in-One-Computer verbindet Leistung, elegantes Design und Fließend unter macOS.",
     "sku": "AMSI-10150",
@@ -2085,7 +2085,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0034",
     "name": "HP 27 Zoll All-in-One 27-cr0154nh",
-    "slug": "hp-27-pouces-all-in-one-27",
+    "slug": "hp-27-zoll-all-in-one-27",
     "description": "Der HP 27 Zoll All-in-One 27-cr0154nh ist ein All-in-One-PC mit Intel Core i7, Touchscreen Full HD IPS und Windows 11.",
     "short_description": "HP 27 Zoll All-in-One PC mit Intel Core i7, Touchscreen Full HD IPS.",
     "sku": "AMSI-10040",
@@ -3692,7 +3692,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0061",
     "name": "MacBook Pro M5 14 Zoll",
-    "slug": "macbook-pro-m5-14-pouces",
+    "slug": "macbook-pro-m5-14-zoll",
     "description": "Das MacBook Pro M5 14 Zoll ist ein leistungsstärker Laptop mit Apple M5-Chip, 16GB RAM und 512GB SSD.",
     "short_description": "MacBook Pro M5 14 Zoll, 16GB RAM, 512GB SSD, QWERTY-Tastatur.",
     "sku": "AMSI-9783",
@@ -4070,7 +4070,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0068",
     "name": "PREMAX CC90D Banknotenzähler",
-    "slug": "machine-a-compter-premax-cc90d",
+    "slug": "banknotenzaehler-premax-cc90d",
     "description": "Der PREMAX CC90D ist ein professioneller Banknotenzähler mit schnellem und genauem Zählen, zuverlässiger Falschgelderkennung und hoher Verarbeitungskapazität. Die einfache Benutzeroberfläche und die robuste Bauweise machen ihn für den intensiven Einsatz im Handel und im Bargeldmanagement geeignet.",
     "short_description": "Der PREMAX CC90D ist ein professioneller Banknotenzähler mit schnellem und genauem Zählen, zuverlässiger Falschgelderkennung, hoher Verarbeitungskapazität, einfacher Benutzeroberfläche und ausgezeichneter Zuverlässigkeit bei intensiver Nutzung.",
     "sku": "AMSI-9725",
@@ -4348,7 +4348,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0076",
     "name": "HP 938 Tintenpatrone",
-    "slug": "cartouche-dencre-hp-938",
+    "slug": "tintenpatrone-hp-938",
     "description": "Die HP 938 Tintenpatrone bietet eine überlegene Druckqualität für HP-Drucker.",
     "short_description": "HP 938 Tintenpatrone - Überlegene Druckqualität.",
     "sku": "AMSI-9647",
@@ -4409,7 +4409,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0077",
     "name": "HP 912 Tintenpatrone",
-    "slug": "cartouche-dencre-hp-912",
+    "slug": "tintenpatrone-hp-912",
     "description": "Die HP 912 Tintenpatrone bietet eine professionelle Druckqualität für HP-Drucker.",
     "short_description": "HP 912 Tintenpatrone - Professionelle Druckqualität.",
     "sku": "AMSI-9637",
@@ -5243,7 +5243,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0093",
     "name": "MacBook Air M4 13,6 Zoll",
-    "slug": "macbook-air-m4-136-pouces",
+    "slug": "macbook-air-m4-13-6-zoll",
     "description": "Das MacBook Air M4 13,6 Zoll ist ein leichter und leistungsstärker Laptop mit Apple M4-Chip.",
     "short_description": "MacBook Air M4 13,6 Zoll - Leichter und leistungsstärker Laptop mit Apple M4-Chip.",
     "sku": "AMSI-9522",
@@ -5307,7 +5307,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0094",
     "name": "MacBook Air M2 13 Zoll",
-    "slug": "macbook-air-m2-13-pouces",
+    "slug": "macbook-air-m2-13-zoll",
     "description": "Das MacBook Air M2 13 Zoll ist ein kompakter Laptop mit Apple M2-Chip.",
     "short_description": "MacBook Air M2 13 Zoll - Kompakter Laptop mit Apple M2-Chip.",
     "sku": "AMSI-9516",
@@ -5370,7 +5370,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0095",
     "name": "MacBook Air M3 15 Zoll",
-    "slug": "macbook-air-m3-15-pouces",
+    "slug": "macbook-air-m3-15-zoll",
     "description": "Das MacBook Air M3 15 Zoll ist ein großer und leistungsstärker Laptop mit Apple M3-Chip.",
     "short_description": "MacBook Air M3 15 Zoll - Großer und leistungsstärker Laptop mit Apple M3-Chip.",
     "sku": "AMSI-9507",
@@ -5485,14 +5485,14 @@ export const INITIAL_PRODUCTS: Product[] = [
         "terms": [
           {
             "id": 140,
-            "name": "36 GB + 1 TB 16 Pouces",
-            "slug": "36-gb-1-tb-16-pouces",
+            "name": "36 GB + 1 TB 16 Zoll",
+            "slug": "36-gb-1-tb-16-zoll",
             "default": true
           },
           {
             "id": 139,
-            "name": "36 GB + 1TB 14 Pouces",
-            "slug": "36-gb-1tb-14-pouces",
+            "name": "36 GB + 1TB 14 Zoll",
+            "slug": "36-gb-1tb-14-zoll",
             "default": false
           }
         ]
@@ -5595,7 +5595,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0100",
     "name": "Laufband BH Milan",
-    "slug": "tapis-de-course-bh-milan",
+    "slug": "laufband-bh-milan",
     "description": "Das Laufband BH Milan ist für ein vollständiges Training zu Hause ausgelegt und erreicht eine Geschwindigkeit von 18 km/h. Die Geschwindigkeit beginnt bei 1 km/h und lässt sich in 0,10-km/h-Schritten erhöhen, die elektrische Steigung bietet 9 % in 12 Stufen. Der bürstenlose Motor leistet 3 PS in der Spitze und 2 PS dauerhaft, die Lauffläche misst 140 x 50 cm und trägt bis zu 130 kg. Das dreifarbige LCD-Display bietet 36 voreingestellte Programme, 3 Benutzerprofile und ein HRC-Programm, per Bluetooth FTMS sind Zwift und Kinomap nutzbar. Dank Plug-and-Run ist kein Aufbau nötig, das Soft-Drop-System klappt das Laufband hydraulisch ab.",
     "short_description": "Das Laufband BH Milan bietet 18 km/h, 12 elektrische Steigungsstufen bis 9 %, eine 50 cm breite Lauffläche und einen 3-CV-Spitzenmotor für das Training zu Hause.",
     "sku": "6EN7Q5V",
@@ -5630,7 +5630,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0101",
     "name": "Laufband Adidas T-24c mit Bluetooth",
-    "slug": "tapis-de-course-adidas-t-24c-bluetooth",
+    "slug": "laufband-adidas-t-24c-bluetooth",
     "description": "Das Laufband Adidas T-24c mit Bluetooth bietet ultrakompakte Leistung in einem einzigartigen Klappdesign, das sich platzsparend aufstellen lässt. Ohne Montage oder Werkzeug wird es einfach aus der Box genommen und aufgeklappt, danach ist es sofort einsatzbereit. Der 2-CV-Motor ermöglicht 1 bis 18 km/h, 12 Steigungsstufen und 36 voreingestellte Programme für alle Fitnessstufen. Die LED-Konsole liefert aktuelle Leistungsdaten, ein Drehregler steuert Tempo und Steigung, die Lauffläche misst 130 x 45 cm und trägt bis zu 110 kg. Über Bluetooth und die Adidas Console+ App sind Zwift, Kinomap und Peloton nutzbar.",
     "short_description": "Das Laufband Adidas T-24c mit Bluetooth ist besonders kompakt klappbar und bietet 1–18 km/h, 12 Steigungsstufen, 36 Programme und eine 130 x 45 cm Lauffläche.",
     "sku": "3517H57",
@@ -5668,7 +5668,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0102",
     "name": "Laufband BH RCM Pro TFT",
-    "slug": "tapis-de-course-bh-rcm-pro-tft",
+    "slug": "laufband-bh-rcm-pro-tft",
     "description": "Das Laufband BH RCM Pro TFT verbindet Technologie und Leistung für anspruchsvolle Nutzer und den semi-professionellen Einsatz. Der 3,5-hp-AC-Motor erreicht 0,8 bis 22 km/h und ermöglicht effektive Einheiten auf verschiedenen Intensitätsstufen. Der 16-Zoll-Touchscreen zeigt Multimedia-Inhalte wie Netflix, YouTube und Spotify und unterstützt die Bildschirmspiegelung. Zur Ausstattung gehören 25 voreingestellte Programme, 5 anpassbare Profile, 3 HRC-Programme sowie eine elektrische Steigung bis 15 %. Die Lauffläche misst 155 x 55 cm, das Gerät trägt bis zu 180 kg und ist für mehr als 20 Trainingsstunden pro Woche ausgelegt.",
     "short_description": "Das Laufband BH RCM Pro TFT verbindet 25 Programme und 5 eigene Profile mit einem 16-Zoll-Touchscreen für Netflix, YouTube und Spotify.",
     "sku": "TJCOMSV",
@@ -5698,7 +5698,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0103",
     "name": "Laufband BH RS300",
-    "slug": "tapis-de-course-bh-rs300",
+    "slug": "laufband-bh-rs300",
     "description": "Das Laufband BH RS300 ist ideal für das Training zu Hause und lässt sich dank Klappmechanismus platzsparend verstauen. Die elektrische Steigung bietet 15 Stufen bis 12 %, die Geschwindigkeit reicht von 1 bis 18 km/h. Das LCD-Display umfasst 8 voreingestellte Programme, 3 anpassbare Profile und 5 HRC-Programme, dazu gibt es eine Körperfettmessung. Über Bluetooth FTMS lassen sich Fitness-Apps wie Zwift und Kinomap nutzen, integrierte Lautsprecher spielen Musik vom Smartphone, MP3-Player oder Tablet. Die Lauffläche misst 125 x 48 cm, das Laufband trägt bis zu 120 kg und wiegt selbst 58,5 kg.",
     "short_description": "Das klappbare Laufband BH RS300 bietet 1–18 km/h, 15 Steigungsstufen bis 12 %, Bluetooth FTMS und eine 125 x 48 cm große Lauffläche.",
     "sku": "6Q3Q8C6",
@@ -5732,7 +5732,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0104",
     "name": "Laufband BH Pioneer S1",
-    "slug": "tapis-de-course-bh-pioneer-s1",
+    "slug": "laufband-bh-pioneer-s1",
     "description": "Das Laufband BH Pioneer S1 ist der perfekte Einstieg für Anfänger, die mit einem kompletten und kompakten Trainingsgerät starten möchten. Der 2,75-CV-Motor ermöglicht eine Laufgeschwindigkeit von bis zu 16 km/h, sechs Elastomere dämpfen die Stöße für die Gelenke. Das Laufband lässt sich zusammenklappen und platzsparend verstauen, der Eco-Modus senkt den Stromverbrauch um bis zu 25 %. Das LED-Display bietet 3 Benutzerprofile und eine Körperfettmessung, angezeigt werden Distanz, Gesamtdistanz, Herzfrequenz und Zeit. Die Lauffläche misst 120 x 40 cm, das Gerät trägt bis zu 100 kg und bringt selbst 62 kg auf die Waage.",
     "short_description": "Das Laufband BH Pioneer S1 ist der kompakte Einstieg für Anfänger, mit 2,75-CV-Motor, 16 km/h und einer Lauffläche von 120 x 40 cm.",
     "sku": "ZLTVC4D",
@@ -5765,7 +5765,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0105",
     "name": "Laufband BH Runmill G669",
-    "slug": "tapis-de-course-bh-runmill-g669",
+    "slug": "laufband-bh-runmill-g669",
     "description": "Das Laufband BH Runmill G669 ist ein motorloses Laufband für intensives Heimtraining mit mehr als 20 Stunden pro Woche. Ohne Motor gibt es keine Höchstgeschwindigkeit, das Tempo bestimmst du selbst über den Druck auf die Lauffläche. Sechs Widerstandsstufen und die 160 x 48 cm große Lauffläche aus Lamellen ermöglichen ruhiges, wartungsarmes Training. Der Rahmen und die Griffe bestehen aus Aluminium mit Polyurethan-Beschichtung, korrosionsbeständige Schrauben sorgen für Robustheit und Langlebigkeit. Ein 5-Zoll-LCD zeigt verschiedene Programme, der doppelte Handlauf und ein Hebel an der rechten Seite passen den Widerstand an, bis zu 180 kg sind zugelassen.",
     "short_description": "Das motorlose Laufband BH Runmill G669 ermöglicht unbegrenztes Tempo auf 160 x 48 cm Lauffläche und ist für intensives Heimtraining über 20 Stunden pro Woche ausgelegt.",
     "sku": "BDGFI4Z",
@@ -5796,7 +5796,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0106",
     "name": "Laufband BH Inertia G588 LED",
-    "slug": "tapis-de-course-bh-inertia-g588-led",
+    "slug": "laufband-bh-inertia-g588-led",
     "description": "Das Laufband BH Inertia G588 LED aus der INERTIA-Reihe vereint die neuesten technologischen Verbesserungen mit einem überarbeiteten Design. Der 3,5-hp-Motor erreicht 22 km/h, die Steigung ist bis 15 % elektrisch verstellbar. Das 16-Zoll-LED-Display mit Punktmatrix zeigt den Trainingsverlauf und bietet 8 voreingestellte Profile, 20 Widerstandsstufen, HRC-, Benutzer- und Zufallsprogramme sowie 28 Sprachen. Die Easy-Toolbar am vorderen Handlauf umfasst Kontaktpuls-Sensoren, Ein-Finger-Tasten für Tempo und Steigung sowie einen Notstopp, dazu kommen USB-Anschluss und Audioeingang. Die Lauffläche misst 155 x 55 cm, das Gerät trägt bis zu 150 kg, wiegt 137 kg und misst 200 x 93 x 148 cm.",
     "short_description": "Das Laufband BH Inertia G588 LED bietet einen 3,5-hp-Motor, 0,8–22 km/h, 15 % Steigung und ein 16-Zoll-LED-Display mit 8 Profilen.",
     "sku": "X49K8FC",
@@ -5829,7 +5829,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0107",
     "name": "Laufband BH RX9 G6174",
-    "slug": "tapis-de-course-rx9-g6174",
+    "slug": "laufband-rx9-g6174",
     "description": "Das Laufband BH RX9 G6174 ist für intensive Trainingseinheiten ausgelegt und erreicht bis zu 22 km/h. Der Motor leistet 2,25 bis 4,0 hp, die elektrische Steigung reicht bis 15 Stufen, die Lauffläche misst 145 x 55 cm. Eine LED-Anzeige leuchtet grün im Stand und rot im Betrieb, das kabellose Laden hält Smartphone oder Tablet während des Trainings mit Strom. Über Bluetooth FTMS lassen sich Fitness-Apps wie Zwift und Kinomap verbinden, integrierte Lautsprecher spielen Musik vom gekoppelten Gerät. Das Laufband trägt bis zu 130 kg, wiegt 115 kg, ist klappbar und bietet 36 voreingestellte Programme, 3 HRC-Programme sowie eine Körperfettmessung.",
     "short_description": "Das Laufband BH RX9 G6174 bietet bis zu 22 km/h, 2,25–4,0 hp, 15 Steigungsstufen, kabelloses Laden und Bluetooth FTMS.",
     "sku": "764KXNC",
@@ -5862,7 +5862,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0108",
     "name": "Laufband BH Pioneer S3",
-    "slug": "tapis-de-course-bh-pioneer-s3",
+    "slug": "laufband-bh-pioneer-s3",
     "description": "Das Laufband BH Pioneer S3 ist ein klappbares Einsteigergerät für alle, die mit dem Laufen beginnen möchten. Der Motor leistet 2,5 PS in der Spitze und 1,25 PS dauerhaft, die Geschwindigkeit reicht von 1 bis 16 km/h. Die Lauffläche misst 130 x 41 cm und eignet sich für Gehen und leichtes Joggen, acht Elastomere dämpfen die Stöße. Das blaue LCD-Display bietet 12 voreingestellte Programme und eine Körperfettmessung, angezeigt werden Distanz, Zeit, Tempo, Kalorien, Puls und Schritte. Die mechanische Steigung hat 3 Positionen, das Laufband trägt bis zu 115 kg, wiegt 50 kg und lässt sich platzsparend zusammenklappen.",
     "short_description": "Das klappbare Laufband BH Pioneer S3 bietet 1–16 km/h, 12 Programme und eine 130 x 41 cm Lauffläche für Gehen und leichtes Joggen.",
     "sku": "PP6R78Z",
@@ -5896,7 +5896,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0109",
     "name": "Laufband BH i.Magna RC G6509I",
-    "slug": "tapis-de-course-bh-imagna-rc-g6509i",
+    "slug": "laufband-bh-imagna-rc-g6509i",
     "description": "Das Laufband BH i.Magna RC G6509I ist ideal für intensive Trainingseinheiten und verdankt seine Leistung einem Wechselstrommotor. Der 3,5-hp-AC-Motor ermöglicht 1 bis 22 km/h bei besonders leisem Lauf, die elektrische Steigung ist bis 15 % verstellbar. Die orthopädische Lauffläche misst 155 x 55 cm und reduziert den Aufprall auf die Fußsohle. Dank i.Concept mit Bluetooth 4.0 lassen sich virtuelle Einheiten über Fitness-Apps durchführen, das LED-Display mit Punktmatrix bietet 14 voreingestellte und 3 Benutzerprofile. Das Gerät ist für semi-professionelle Nutzung und gemeinschaftliche Aufstellung etwa in Hotels oder Schulungszentren ausgelegt, trägt bis zu 150 kg und wiegt 137 kg.",
     "short_description": "Das Laufband BH i.Magna RC G6509I ist mit 3,5-hp-AC-Motor, 1–22 km/h, 15 % Steigung und i.Concept für semi-professionellen Einsatz ausgelegt.",
     "sku": "NP39Z4S",
@@ -5928,7 +5928,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0110",
     "name": "Laufband BH Pioneer R1",
-    "slug": "tapis-de-course-bh-pioneer-r1",
+    "slug": "laufband-bh-pioneer-r1",
     "description": "Das Laufband BH Pioneer R1 ist für den regelmäßigen Einsatz zu Hause und 3 bis 7 Trainingsstunden pro Woche ausgelegt. Es erreicht 13 km/h, die Geschwindigkeit beginnt bei 1 km/h und steigt in 0,10-km/h-Schritten, die Lauffläche misst 125 x 45 cm. Der Motor leistet 2,0 PS in der Spitze und 1,0 PS dauerhaft und arbeitet mit Green-Power-Technologie, die mechanische Steigung bietet 2 Positionen mit 1 % und 4 %. Die Konsole mit 3 LED-Anzeigen und 12 voreingestellten Profilen zeigt Trainingsziele, eine Körperfettmessung ist ebenfalls vorhanden. Sechs Elastomere und das K-Dumper-Soft-Control-System dämpfen die Stöße, das Laufband trägt bis zu 100 kg und wiegt 62 kg.",
     "short_description": "Das Laufband BH Pioneer R1 ist für 3–7 Trainingsstunden pro Woche ausgelegt und bietet 13 km/h auf einer 125 x 45 cm Lauffläche.",
     "sku": "U5U87PQ",
@@ -5959,7 +5959,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0111",
     "name": "Laufband BH Pioneer Senior mit Handläufen",
-    "slug": "tapis-de-course-pioneer-senior-mains-courantes",
+    "slug": "laufband-pioneer-senior-mit-handlaeufen",
     "description": "Das Laufband BH Pioneer Senior ist speziell für ältere Menschen entwickelt, die zu Hause bequem und sicher gehen möchten. Die seitlichen Sicherheitshandläufe bieten mehr Stabilität, der niedrige hintere Einstieg erleichtert auch Personen mit eingeschränkter Mobilität den Zugang. Der Motor leistet 2,0 hp in der Spitze und 1,0 hp dauerhaft, die Geschwindigkeit reicht von 1 bis 13 km/h, die Lauffläche misst 125 x 45 cm. Sechs Elastomere schützen Gelenke und Rücken, ein Sicherheitsschlüssel stoppt das Laufband jederzeit am Seilzug. Das Gerät bietet 12 voreingestellte Programme und eine Körperfettmessung, trägt bis zu 100 kg, wiegt 60 kg und ist zusammenklappbar.",
     "short_description": "Das Laufband BH Pioneer Senior mit Sicherheitshandläufen ist speziell für Senioren und Menschen mit eingeschränkter Mobilität entwickelt.",
     "sku": "8W2AHH9",
@@ -5995,7 +5995,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0112",
     "name": "Laufband BH i.RC12 Schwarz",
-    "slug": "tapis-de-course-irc12-noir",
+    "slug": "laufband-irc12-schwarz",
     "description": "Das Laufband BH i.RC12 in Schwarz ist der ideale Begleiter für intensives Training und bietet dank stabilem Rahmen Profi-Eigenschaften für zu Hause. Der Motor leistet 4,5 hp in der Spitze und 3,0 hp dauerhaft, die Geschwindigkeit reicht von 1 bis 22 km/h, die elektrische Steigung von 0 bis 15. Die orthopädische Lauffläche misst 155 x 55 cm, das Smart-Konik-und-Flex-System dämpft Stöße in zwei Stufen und verringert das Verletzungsrisiko. Über i.Concept 3.0 mit FTMS sind Apps wie Zwift und Kinomap nutzbar, das LED-Display mit Punktmatrix bietet 14 voreingestellte und 3 Benutzerprofile sowie HRC- und Körperfettprogramme. Ausgelegt für semi-professionellen Einsatz über 20 Stunden pro Woche, trägt das Gerät bis zu 150 kg, wiegt 137 kg und ist nicht klappbar.",
     "short_description": "Das Laufband BH i.RC12 Schwarz bietet 1–22 km/h, 4,5 hp Spitzenleistung, 0–15 Steigung und eine 155 x 55 cm Lauffläche für intensives Training.",
     "sku": "C1E8MMY",
@@ -6026,7 +6026,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0113",
     "name": "Bodytone Active Run 600 Smart Screen Laufband Grau",
-    "slug": "tapis-de-course-bodytone-active-run-600-smart-screen-gris",
+    "slug": "laufband-bodytone-active-run-600-smart-screen-grau",
     "description": "Das Bodytone Active Run 600 Smart Screen ist ein vernetztes Laufband in Grau, das mit Apps wie Kinomap, Mybodytone, Volava und Zwift kompatibel ist. Die Dämpfungssysteme SHOCKS und REACT sorgen für ein komfortables Laufgefühl und reduzieren die Belastung der Gelenke. Mit automatischer Steigung von 0 bis 18 %, einer großzügigen Lauffläche von 140 x 55 cm und einem 3,8-PS-Gleichstrommotor erreicht es Geschwindigkeiten bis 20 km/h. Integrierte Herzfrequenzsensoren am Lenker, ein 16\"-TFT-Touchscreen sowie HD-Lautsprecher mit MP3- und USB-Anschluss runden das Training ab.",
     "short_description": "Smartes Laufband mit 16\"-TFT-Touchscreen, 0–18 % automatischer Steigung, 140 x 55 cm Lauffläche und 3,8-PS-Motor bis 20 km/h.",
     "sku": "RAV721F",
@@ -6058,7 +6058,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0114",
     "name": "Adidas T-19 Laufband + Bluetooth",
-    "slug": "tapis-de-course-adidas-t-19-bluetooth",
+    "slug": "laufband-adidas-t-19-bluetooth",
     "description": "Das Adidas T-19 ist ein Laufband mit einem leistungsstarken Motor (1,75 PS Dauerleistung, 3,5 PS Spitze), das Geschwindigkeiten von 0,5 bis 20 km/h und 15 Steigungsstufen bietet. Die große Lauffläche von 140 x 51 cm mit NRG-Dämpfung reduziert die Belastung empfindlicher Gelenke. Ein übersichtliches 8\"-LCD-Display zeigt alle wichtigen Trainingsdaten, während Bluetooth-Lautsprecher für guten Sound sorgen. Dank Kompatibilität mit Kinomap und Zwift sind interaktive Trainingseinheiten möglich, unterstützt durch 24 vorinstallierte Fitnessprogramme.",
     "short_description": "Robustes Laufband mit 3,5-PS-Spitzenmotor, bis 20 km/h, 15 Steigungsstufen und 140 x 51 cm Lauffläche mit NRG-Dämpfung.",
     "sku": "TTF62XD",
@@ -6095,7 +6095,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0115",
     "name": "Adidas T-19i Laufband + Bluetooth",
-    "slug": "tapis-de-course-adidas-t-19i-bluetooth",
+    "slug": "laufband-adidas-t-19i-bluetooth",
     "description": "Das Adidas T-19i ist ein Laufband mit 2,25-PS-Motor, das Geschwindigkeiten bis 18 km/h (11,2 mph) und 15 elektronische Steigungsstufen bietet. Die integrierte NRG-Dämpfungstechnologie in der Lauffläche mildert Aufprallkräfte und entlastet empfindliche Gelenke. Mit 24 vorinstallierten Fitnessprogrammen, 3 benutzerdefinierten Workouts und 3 Zielvorgaben bietet es vielfältige Trainingsmöglichkeiten. Ein 6-fach LED-Display zeigt Geschwindigkeit, Zeit, Distanz, Kalorien, Puls und Steigung an, und die Kompatibilität mit Zwift und Kinomap ermöglicht vernetzte Trainingserlebnisse über Smartphone oder Tablet.",
     "short_description": "Laufband mit 2,25-PS-Motor, bis 18 km/h, 15 elektronischen Steigungsstufen und NRG-Dämpfung für gelenkschonendes Training.",
     "sku": "TGVJ17C",
@@ -6132,7 +6132,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0116",
     "name": "Adidas T-23 Laufband + Bluetooth",
-    "slug": "tapis-de-course-adidas-t-23-bluetooth",
+    "slug": "laufband-adidas-t-23-bluetooth",
     "description": "Das Adidas T-23 ist ein Laufband für anspruchsvolles Cardiotraining zu Hause mit einem bürstenlosen 4,5-PS-Spitzenmotor (2,5 PS Dauerleistung) für leise und energieeffiziente Leistung. Es bietet eine Geschwindigkeit von 1 bis 20 km/h (0,6–12,4 mph), 15 elektronische Steigungsstufen und eine großzügige Lauffläche von 150 x 52 cm mit NRG-Dämpfung. Bluetooth-Lautsprecher liefern hochwertigen Sound, während die Kompatibilität mit Kinomap und Zwift interaktive Workouts ermöglicht. Ein Brustgurt-Empfänger ist nicht im Lieferumfang enthalten.",
     "short_description": "Leistungsstarkes Laufband mit 4,5-PS-Spitzenmotor, 1–20 km/h, 15 Steigungsstufen und 150 x 52 cm Lauffläche mit NRG-Dämpfung.",
     "sku": "6YO6O54",
@@ -6168,7 +6168,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0117",
     "name": "Life Fitness F3 Go klappbares Laufband",
-    "slug": "tapis-de-course-pliable-life-fitness-f3-go",
+    "slug": "laufband-klappbar-life-fitness-f3-go",
     "description": "Das Life Fitness F3 Go ist ein klappbares Laufband mit klaren Linien und Kontaktherzfrequenzsensoren an den Griffen. Das patentierte FlexDeck-Stoßdämpfungssystem reduziert die Gelenkbelastung um nahezu 30 % im Vergleich zu herkömmlichen Laufbändern. Die einfache Bedienung mit ergonomischen Bedienelementen und die GoSystem-Schnellstartfunktion merken sich bevorzugte Geh-, Jogging- und Laufgeschwindigkeiten sowie drei Steigungspositionen. Hochwertige Komponenten sorgen für eine lange Lebensdauer auch bei anspruchsvoller Nutzung.",
     "short_description": "Klappbares Laufband mit FlexDeck-Dämpfung, Kontaktherzfrequenzsensoren und GoSystem-Schnellstart für effizientes Heimtraining.",
     "sku": "IR27DNN",
@@ -6201,7 +6201,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0118",
     "name": "Finnlo Performance Laufband mit 10,1\" TFT-Touchscreen",
-    "slug": "tapis-de-course-finnlo-performance-101-tft",
+    "slug": "laufband-finnlo-performance-101-tft",
     "description": "Das Finnlo Performance 10.1\" TFT ist ein komfortables Laufband mit neigbarem 10,1\"-TFT-Touchscreen und 10 vorinstallierten Programmen. Es bietet eine Steigung von bis zu 12 %, Geschwindigkeiten von 1 bis 22 km/h und eine großzügige Lauffläche von 55 x 152 cm für lange Schritte. Der verstellbare Tablet-Halter ermöglicht Unterhaltung während des Trainings, während die Konsole mit den Trainingsdaten sichtbar bleibt. Die Herzfrequenzmessung erfolgt über EKG-Handsensoren oder optional über einen Bluetooth-Smart-/5-kHz-Brustgurt.",
     "short_description": "Laufband mit 10,1\"-TFT-Touchscreen, 0–12 % Steigung, 1–22 km/h und 55 x 152 cm Lauffläche für komfortables Training.",
     "sku": "16CIG9W",
@@ -6235,7 +6235,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0119",
     "name": "Bodytone Active Run 500 Smart Laufband Grau",
-    "slug": "bodytone-active-run-500-smart-gris",
+    "slug": "bodytone-active-run-500-smart-grau",
     "description": "Das Bodytone Active Run 500 Smart in Grau ist ein robustes, vernetztes Laufband, das sich mit virtuellen Simulatoren wie Zwift, Kinomap, MyBodytone oder Volava synchronisieren lässt. Dabei regeln sich Steigung und Intensität automatisch passend zum gewählten Streckenprofil. Die Dämpfungssysteme SHOCKS und REACT passen sich dem Laufstil an und schonen die Gelenke, während die automatische Steigung von 0 bis 18 % vielseitige Trainings ermöglicht. Eine übersichtliche Konsole mit Tastenfeld erlaubt schnellen Zugriff auf Start/Stopp, voreingestellte Geschwindigkeiten, Steigung und Lautstärke.",
     "short_description": "Smartes Laufband mit automatischer Steigung 0–18 %, doppelter Dämpfung und App-Anbindung an Zwift, Kinomap und MyBodytone.",
     "sku": "TEBP6VT",
@@ -6304,7 +6304,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0121",
     "name": "Bodytone Active Run 400 Laufband Grau",
-    "slug": "tapis-de-course-bodytone-active-run-400-gris",
+    "slug": "laufband-bodytone-active-run-400-grau",
     "description": "Das Bodytone Active Run 400 in Grau ist ein vernetztes Laufband, das mit Kinomap, MyBodytone, Volava und Zwift kompatibel ist und Trainingsdaten übersichtlich auf dem Display anzeigt. Das SA-Mode-Luftkissensystem sorgt für ein angenehmes Laufgefühl und eine weichere, gelenkschonendere Abrollbewegung. Mit automatischer Steigung von 0 bis 12,4 % und einem 2,2-PS-Gleichstrommotor erreicht es Geschwindigkeiten bis 16 km/h. Herzfrequenzsensoren und Schnellbedientasten an den Griffen sowie integrierte HD-Lautsprecher mit MP3-Anschluss ergänzen die Ausstattung.",
     "short_description": "Vernetztes Laufband in Grau mit 0–12,4 % Steigung, 2,2-PS-Motor bis 16 km/h und App-Anbindung an Kinomap, MyBodytone, Volava und Zwift.",
     "sku": "328JYT4",
@@ -6337,7 +6337,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0122",
     "name": "Bodytone EVOT4 Laufband",
-    "slug": "tapis-de-course-bodytone-evot4",
+    "slug": "laufband-bodytone-evot4",
     "description": "Das Bodytone EVOT4 ist ein Laufband der TEAM-Linie, ideal für Hotels, Wohnanlagen oder Spas sowie anspruchsvolle Privatanwender. Sein leistungsstarker und leiser 4-PS-AC-Profimotor (bis 5 PS Spitze) ermöglicht Geschwindigkeiten bis 20 km/h. Die 55 cm breite Lauffläche mit REACT-Technologie und doppelter Dämpfung bietet komfortablen Halt, auch bei intensiven und langen Einheiten. Die Konsole mit vier weißen LED-Fenstern zeigt Zeit, Geschwindigkeit, Steigung, Distanz, Schritte, Kalorien und Puls an und unterstützt Bluetooth sowie die Verbindung mit Smartphones und Tablets.",
     "short_description": "Semiprofessionelles Laufband der TEAM-Linie mit 4-PS-AC-Motor, bis 20 km/h, 55 cm Lauffläche und REACT-Dämpfung.",
     "sku": "E17ANC9",
@@ -6371,7 +6371,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0123",
     "name": "NordicTrack Commercial 2450 Laufband",
-    "slug": "tapis-de-course-nordictrack-commercial-2450",
+    "slug": "laufband-nordictrack-commercial-2450",
     "description": "Das NordicTrack Commercial 2450 (2024) ist ein beliebtes Premium-Laufband mit 22\" neig- und drehbarem HD-Touchscreen für immersive iFIT-Workouts. Es bietet eine Geschwindigkeit von 0 bis 19 km/h, eine Steigung von 12 % sowie ein Gefälle von -3 % und lässt sich dank SpaceSaver-Technologie platzsparend zusammenklappen. Mit iFIT passen SmartAdjust und AutoAdjust Geschwindigkeit und Steigung automatisch an das Trainingsniveau an, während ActivePulse (separat erhältlich) die Intensität steuert. Der iFIT-Zugang bietet Tausende geführte Trainings vom HIIT bis zum Yoga und verfolgt Fortschritte wie Kalorien und Herzfrequenz.",
     "short_description": "Premium-Laufband mit 22\" neig- und drehbarem HD-Touchscreen, 12 % Steigung bis -3 % Gefälle und 0–19 km/h.",
     "sku": "G13PRBC",
@@ -6406,7 +6406,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0124",
     "name": "Life Fitness T3 Go Laufband",
-    "slug": "tapis-de-course-life-fitness-t3-go",
+    "slug": "laufband-life-fitness-t3-go",
     "description": "Das Life Fitness T3 Go ist ein langlebiges Laufband für zu Hause, das elegantes Design mit robuster Bauweise verbindet. Die intuitive Go-Konsole ermöglicht einen schnellen Trainingsstart und bietet 2 Benutzerprofile mit je 1 individuellem Programm. Insgesamt stehen 13 Trainingsroutinen zur Verfügung, darunter klassische Programme wie Manual, Random und Hill sowie fortgeschrittene Workouts wie EZ Endurance. Zur Ausstattung gehören ein drahtloser Herzfrequenz-Brustgurt, ein Energiesparmodus und ein blau-weißes LCD-Display (10 x 15 cm) mit Hinweisbereich.",
     "short_description": "Elegantes Heim-Laufband mit Go-Konsole, 13 Trainingsprogrammen, drahtlosem Herzfrequenz-Brustgurt und Energiesparmodus.",
     "sku": "44R33U1",
@@ -6438,7 +6438,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0125",
     "name": "Life Fitness F3 Track+ klappbares Laufband",
-    "slug": "tapis-de-course-life-fitness-f3-track",
+    "slug": "laufband-life-fitness-f3-track",
     "description": "Das Life Fitness F3 Track+ ist ein klappbares Laufband, das die Stabilität eines festen Geräts mit platzsparender Flexibilität kombiniert. Das patentierte FlexDeck-Stoßdämpfungssystem reduziert die Gelenkbelastung um nahezu 30 %. Die Track-Connect-Konsole mit ergonomischer Bedienung und GoSystem-Schnellstart speichert Lieblingsworkouts für den Start per Knopfdruck. Ein integrierter Lesehalter, ein doppelter Getränkehalter und eine praktische Ablagefläche machen das Training zu Hause besonders komfortabel.",
     "short_description": "Klappbares Laufband mit FlexDeck-Dämpfung, Track-Connect-Konsole und GoSystem-Schnellstart für platzsparendes Heimtraining.",
     "sku": "7TH6NHR",
@@ -6468,7 +6468,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0126",
     "name": "Life Fitness T3 Track+ Laufband",
-    "slug": "tapis-de-course-life-fitness-t3-track",
+    "slug": "laufband-life-fitness-t3-track",
     "description": "Das Life Fitness T3 Track+ ist ein semiprofessionelles Laufband mit Track-Connect-Konsole für leistungsorientiertes Training zu Hause. Es erreicht eine Spitzengeschwindigkeit von 20 km/h und bietet eine Steigung von bis zu 15 %. Das FlexDeck-Dämpfungssystem sorgt für ein gelenkschonendes Laufgefühl auf einer großen, komfortablen Lauffläche. Die Track-Connect-Konsole mit zweigeteilter Entertainment-Zone, Kompressionshalterung für Smartphones und Tablets sowie drahtloser Nahbereichsverbindung unterstützt motivierende, vernetzte Trainingseinheiten.",
     "short_description": "Leistungsstarkes Laufband mit Track-Connect-Konsole, bis 20 km/h, 15 % Steigung und gelenkschonendem FlexDeck-System.",
     "sku": "F95SQ95",
@@ -6497,7 +6497,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0127",
     "name": "ProForm Trainer 9.0 Laufband",
-    "slug": "tapis-de-course-proform-trainer-90",
+    "slug": "laufband-proform-trainer-90",
     "description": "Das ProForm Trainer 9.0 ist ein klappbares Laufband für das Heimtraining mit einem 7\"-HD-Touchscreen und iFIT-Kompatibilität für geführte Workouts weltweit. Es bietet Geschwindigkeiten von 0 bis 16 km/h (0–10 mph) in feinen Schritten sowie eine Steigung von 0 bis 10 %, die sich über QuickSpeed-Tasten schnell anpassen lassen. Das ProShox-Dämpfungssystem sorgt für eine weichere Landung und schnellere Erholung. Über iFIT können Trainer Geschwindigkeit und Steigung automatisch steuern, während vorinstallierte Programme zusätzlichen Trainingskomfort bieten.",
     "short_description": "Klappbares Laufband mit 7\"-HD-Touchscreen, iFIT-Kompatibilität, 0–16 km/h, 0–10 % Steigung und ProShox-Dämpfung.",
     "sku": "A1937RR",
@@ -6531,7 +6531,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0128",
     "name": "NordicTrack T Series 7 Laufband",
-    "slug": "tapis-de-course-nordictrack-t-series-7",
+    "slug": "laufband-nordictrack-t-series-7",
     "description": "Das NordicTrack T Series 7 ist ein kompaktes Laufband, das zusammen mit einem iFIT-TRAIN-Abonnement personalisierte, freihändige Workouts ermöglicht. iFIT verfolgt die Leistung und passt automatisch die Geschwindigkeit von 0 bis 16 km/h sowie die Steigung von 0 bis 10 % an. Die SelectFlex-Dämpfung lässt sich anpassen, um Aufprallkräfte zu absorbieren und das Gehen oder Laufen komfortabler zu machen. Ein Gerätehalter bietet optimale Sicht auf Smartphone oder Tablet für den Zugriff auf Tausende geführte iFIT-Workouts; ein Tablet ist nicht im Lieferumfang enthalten.",
     "short_description": "Kompaktes Laufband mit iFIT TRAIN, 0–16 km/h, 0–10 % Steigung und SelectFlex-Dämpfung für individuelles Training.",
     "sku": "D11FIZR",
@@ -6565,7 +6565,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0129",
     "name": "NordicTrack T Series 5 Laufband",
-    "slug": "tapis-de-course-nordictrack-t-series-5",
+    "slug": "laufband-nordictrack-t-series-5",
     "description": "Das NordicTrack T Series 5 ist ein kompaktes Laufband, das mit einem iFIT-TRAIN-Abonnement smarte, personalisierte Trainingseinheiten bietet. iFIT passt Geschwindigkeit (0–16 km/h) und Steigung (0–10 %) automatisch an die Leistung des Nutzers an. Die KeyFlex-Dämpfung unterstützt eine komfortable Abfederung beim Gehen und Laufen. Mit dem integrierten Gerätehalter für Smartphone oder Tablet stehen Tausende geführte iFIT-Workouts jederzeit in optimaler Sichtposition zur Verfügung.",
     "short_description": "Kompaktes Laufband mit iFIT TRAIN, 0–16 km/h, 0–10 % Steigung und KeyFlex-Dämpfung für komfortables Heimtraining.",
     "sku": "J5L42FC",
@@ -6635,7 +6635,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0131",
     "name": "Laufband NordicTrack Commercial 1750",
-    "slug": "tapis-de-course-nordictrack-commercial-1750",
+    "slug": "laufband-nordictrack-commercial-1750",
     "description": "Das NordicTrack Commercial 1750 ist ein klappbares Laufband mit SpaceSaver-Konstruktion und einem schwenkbaren 16-Zoll-HD-Touchscreen. iFIT passt Steigung und Geschwindigkeit automatisch an: von 12 % Steigung bis -3 % Gefälle und 0 bis 20 km/h. Die RunFlex-Dämpfung absorbiert Stöße und sorgt für Stabilität, während ActivePulse die Intensität anhand der Herzfrequenz regelt. Die Lauffläche misst 55 x 152 cm, der Motor leistet 4,25 CHP dauerhaft, und das Gerät trägt Nutzer bis 182 kg. Zusammengeklappt misst es 112 x 94 x 175 cm.",
     "short_description": "Das Laufband NordicTrack Commercial 1750 mit iFIT-Pro-Abonnement bietet eine Technologie, die Trainingsergebnisse für alle zugänglich macht.",
     "sku": "3ICYBS7",
@@ -6670,7 +6670,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0132",
     "name": "Laufband NordicTrack Commercial 1250",
-    "slug": "tapis-de-course-nordictrack-commercial-1250",
+    "slug": "laufband-nordictrack-commercial-1250",
     "description": "Das NordicTrack Commercial 1250 ist ein klappbares Laufband mit SpaceSaver-Konstruktion und einem schwenkbaren 10-Zoll-HD-Touchscreen. iFIT passt Steigung und Geschwindigkeit automatisch an: von 12 % Steigung bis -3 % Gefälle und 0 bis 20 km/h. Die RunFlex-Dämpfung absorbiert Stöße und sorgt für Stabilität, während ActivePulse die Intensität anhand der Herzfrequenz regelt. Die Lauffläche misst 55 x 152 cm, der Motor leistet 3,6 CHP dauerhaft, und das Gerät trägt Nutzer bis 182 kg. Zusammengeklappt misst es 112 x 94 x 175 cm.",
     "short_description": "Das Laufband NordicTrack Commercial 1250 mit iFIT-Pro-Abonnement bietet eine Technologie, die Trainingsergebnisse für alle zugänglich macht.",
     "sku": "1Q4P4UA",
@@ -6706,7 +6706,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0133",
     "name": "Laufband NordicTrack T Series 8",
-    "slug": "tapis-de-course-nordictrack-t-series-8",
+    "slug": "laufband-nordictrack-t-series-8",
     "description": "Das NordicTrack T Series 8 ist ein klappbares Laufband mit 7-Zoll-LCD und einer Lauffläche von 152 x 51 cm. Der Motor leistet 3 PS und ermöglicht Geschwindigkeiten von 0 bis 20 km/h sowie eine Steigung von bis zu 12 %. Die SelectFlex-Dämpfung reduziert Stöße, ActivePulse und SmartAdjust passen das Training automatisch an. Das Gerät ist für Nutzer bis 147 kg ausgelegt und lässt sich platzsparend zusammenklappen.",
     "short_description": "Das Laufband NordicTrack T Series 8 bietet mit dem iFIT-TRAIN-Abonnement intelligente Trainingstechnologie für Smartphone und Tablet.",
     "sku": "38PUKGK",
@@ -6739,7 +6739,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0134",
     "name": "Laufband NordicTrack Commercial LE",
-    "slug": "tapis-de-course-nordictrack-commercial-le",
+    "slug": "laufband-nordictrack-commercial-le",
     "description": "Das NordicTrack Commercial LE ist ein klappbares Laufband mit 7-Zoll-LCD und einer großzügigen Lauffläche von 152 x 56 cm. Der 3,6-CV-Motor erreicht bis zu 20 km/h, die Steigung reicht von -3 % bis +12 %. ActivePulse passt Geschwindigkeit und Steigung automatisch an die Herzfrequenz an. Das SpaceSaver-Design mit EasyLift-Unterstützung erleichtert das Aufstellen, und das Gerät trägt bis zu 182 kg.",
     "short_description": "Das Laufband NordicTrack Commercial LE bietet mit dem iFIT-TRAIN-Abonnement intelligente Trainingstechnologie für Smartphone und Tablet.",
     "sku": "4LMZMGJ",
@@ -6775,7 +6775,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0135",
     "name": "Laufband NordicTrack X24 Incline Trainer",
-    "slug": "tapis-de-course-nordictrack-x24-incline-trainer",
+    "slug": "laufband-nordictrack-x24-incline-trainer",
     "description": "Der NordicTrack X24 Incline Trainer kombiniert einen 4,25-CV-Motor mit einem Steigungsbereich von +40 % bis -6 % und Geschwindigkeiten von 0 bis 20 km/h. Der schwenkbare 24-Zoll-HD-Touchscreen ermöglicht iFIT-Training auch mit Kraft-, Yoga- und HIIT-Einheiten. Die SpringFlex-Dämpfung absorbiert Stöße, ActivePulse regelt die Intensität über die Herzfrequenz. Die Lauffläche misst 152 x 55 cm, das Gerät trägt bis 182 kg.",
     "short_description": "Der NordicTrack X24 Incline Trainer mit iFIT-Pro-Abonnement bietet einen schwenkbaren 24-Zoll-Touchscreen und automatische Anpassung von Steigung, Gefälle und Geschwindigkeit.",
     "sku": "691M414",
@@ -6810,7 +6810,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0136",
     "name": "Laufband NordicTrack X16 Incline Trainer",
-    "slug": "tapis-de-course-nordictrack-x16-incline-trainer",
+    "slug": "laufband-nordictrack-x16-incline-trainer",
     "description": "Der NordicTrack X16 Incline Trainer besitzt einen schwenkbaren 16-Zoll-HD-Touchscreen und bietet Steigungen von -6 % bis +40 % bei Geschwindigkeiten von 0 bis 20 km/h. Angetrieben wird er von einem 4,25-CV-Motor, die Lauffläche misst 55 x 152 cm. Die SpringFlex-Dämpfung und der AutoBreeze-Ventilator erhöhen den Trainingskomfort, ActivePulse passt Tempo und Steigung an die Herzfrequenz an. Das Gerät ist für Nutzer bis 182 kg geeignet.",
     "short_description": "Der NordicTrack X16 Incline Trainer bietet einen schwenkbaren 16-Zoll-HD-Touchscreen, Steigungen bis 40 % und Geschwindigkeiten bis 20 km/h.",
     "sku": "OWME4FO",
@@ -6846,7 +6846,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0137",
     "name": "Laufband Proform Carbon TLS",
-    "slug": "tapis-de-course-proform-carbon-tls",
+    "slug": "laufband-proform-carbon-tls",
     "description": "Das ProForm Carbon TLS ist ein klappbares Laufband mit 5-Zoll-LCD, 46 x 140 cm Lauffläche und einer Steigung von bis zu 12 %. Der 2,6-CHP-Motor ermöglicht Geschwindigkeiten von 0 bis 16 km/h. Die ProShox-Dämpfung reduziert die Belastung der Gelenke, während iFIT Steigung und Tempo automatisch anpasst. Das SpaceSaver-Design mit EasyLift erleichtert das Verstauen, das Gerät trägt bis 136 kg.",
     "short_description": "Das Laufband ProForm Carbon TLS verbindet iFIT-Train-Training mit einem 5-Zoll-LCD und passt Steigung sowie Geschwindigkeit automatisch an.",
     "sku": "JD798DD",
@@ -6879,7 +6879,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0138",
     "name": "Laufband Proform Carbon Pro 2000",
-    "slug": "tapis-de-course-proform-carbon-pro-2000",
+    "slug": "laufband-proform-carbon-pro-2000",
     "description": "Das ProForm Carbon Pro 2000 ist ein klappbares Laufband mit 10-Zoll-HD-Touchscreen und einer Lauffläche von 152 x 51 cm. Der 3-CV-Motor erreicht bis zu 20 km/h bei einer Steigung von 12 %. Die ProShox-Dämpfung schützt die Gelenke, ActivePulse und SmartAdjust passen das Training automatisch an. Das Gerät ist für Nutzer bis 158 kg ausgelegt und lässt sich platzsparend zusammenklappen.",
     "short_description": "Das Laufband ProForm Carbon Pro 2000 bietet einen 10-Zoll-HD-Touchscreen, einen 3-CV-Motor und automatische Anpassung von Steigung und Tempo über iFIT.",
     "sku": "5G367Q1",
@@ -6915,7 +6915,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0139",
     "name": "Laufband Proform Sport",
-    "slug": "tapis-de-course-proform-sport",
+    "slug": "laufband-proform-sport",
     "description": "Das ProForm Sport ist ein kompaktes Laufband mit LCD-Anzeige und einer Lauffläche von 119 x 41 cm. Es erreicht Geschwindigkeiten von 0 bis 16 km/h und eine Steigung von bis zu 10 %. Die CoreShox-Dämpfung sorgt für Komfort, während iFIT Steigung und Tempo automatisch anpasst. Das Gerät trägt Nutzer bis 102 kg und lässt sich nach dem Training platzsparend verstauen.",
     "short_description": "Das Laufband ProForm Sport bietet iFIT-Train-Training über die eigene App, eine Steigung von bis zu 10 % und Geschwindigkeiten bis 16 km/h.",
     "sku": "UAFEBEJ",
@@ -6952,7 +6952,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0140",
     "name": "Laufband Proform Trainer 12.0",
-    "slug": "tapis-de-course-proform-trainer-120",
+    "slug": "laufband-proform-trainer-120",
     "description": "Das ProForm Trainer 12.0 ist mit einem interaktiven 10-Zoll-HD-Touchscreen und einem 3,0-CHP-Motor ausgestattet. Es erreicht bis zu 19 km/h (12 mph) und eine motorisierte Steigung von 0 bis 12 %. Die Lauffläche misst 51 x 140 cm, die Dämpfung sorgt für gelenkschonende Schritte, und der CoolAire-Ventilator erhöht den Komfort. Das SpaceSaver-Design mit EasyLift erleichtert das Zusammenklappen, das Gerät trägt bis 135 kg.",
     "short_description": "Das Laufband ProForm Trainer 12.0 bietet einen 10-Zoll-HD-Touchscreen, einen 3,0-CHP-Motor und Geschwindigkeiten bis 19 km/h für intensives iFIT-Training.",
     "sku": "GW9MK64",
@@ -6985,7 +6985,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0141",
     "name": "Laufband Proform 105 CST",
-    "slug": "tapis-de-course-proform-105-cst",
+    "slug": "laufband-proform-105-cst",
     "description": "Das ProForm 105 CST ist ein klappbares Laufband mit 5-Zoll-LCD und sechs voreingestellten Programmen. Der 1,75-CV-Motor ermöglicht bis zu 16 km/h, die Steigung ist bis 6 % einstellbar. Die Lauffläche misst 41 x 127 cm, die ProShox-Dämpfung schont die Gelenke. Das Gerät wiegt 53 kg, trägt Nutzer bis 115 kg und lässt sich platzsparend zusammenklappen.",
     "short_description": "Das Laufband ProForm 105 CST bietet eine ergonomische Konsole mit 5-Zoll-LCD, sechs Programme und Geschwindigkeiten bis 16 km/h.",
     "sku": "HEARE19",
@@ -7019,7 +7019,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0142",
     "name": "Laufband Proform Carbon TL",
-    "slug": "tapis-de-course-proform-carbon-tl",
+    "slug": "laufband-proform-carbon-tl",
     "description": "Das ProForm Carbon TL ist ein klappbares Laufband mit 5-Zoll-LCD und einer Lauffläche von 140 x 46 cm. Der 2,6-CV-Motor erreicht Geschwindigkeiten von 0 bis 16 km/h, die Steigung lässt sich bis 10 % einstellen. Die ProShox-Dämpfung absorbiert Stöße, und iFIT passt Steigung und Tempo automatisch an. Das SpaceSaver-Design mit EasyLift erleichtert das Verstauen, das Gerät trägt bis 136 kg.",
     "short_description": "Das Laufband ProForm Carbon TL verbindet iFIT-Train-Training mit einem 5-Zoll-LCD und passt Steigung sowie Geschwindigkeit automatisch an.",
     "sku": "M4OL9VB",
@@ -7055,7 +7055,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0143",
     "name": "Laufband Proform Carbon Pro 9000",
-    "slug": "tapis-de-course-proform-carbon-pro-9000",
+    "slug": "laufband-proform-carbon-pro-9000",
     "description": "Das ProForm Carbon Pro 9000 ist ein klappbares Laufband mit 16-Zoll-HD-Touchscreen und einer Lauffläche von 152 x 51 cm. Der 3-CV-Motor erreicht bis zu 20 km/h bei einer Steigung von 12 %. Die ProShox-Dämpfung schont die Gelenke, ActivePulse und SmartAdjust passen das Training automatisch an. Der CoolAire-Ventilator sorgt für Kühlung, das Gerät trägt bis 158 kg.",
     "short_description": "Das Laufband ProForm Carbon Pro 9000 bietet einen 16-Zoll-HD-Touchscreen, einen 3-CV-Motor und automatische Anpassung von Steigung und Tempo über iFIT Pro.",
     "sku": "JQ9D4AQ",
@@ -7089,7 +7089,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0144",
     "name": "Laufband Proform Carbon TLX",
-    "slug": "tapis-de-course-proform-carbon-tlx",
+    "slug": "laufband-proform-carbon-tlx",
     "description": "Das ProForm Carbon TLX ist ein klappbares Laufband mit 7-Zoll-LCD und einer Lauffläche von 51 x 152 cm. Der 3,0-CHP-Motor ermöglicht Geschwindigkeiten von 0 bis 19 km/h und eine Steigung von bis zu 12 %. Die ProShox-Dämpfung reduziert Stöße, während iFIT Steigung und Tempo automatisch anpasst. Das SpaceSaver-Design mit EasyLift erleichtert das Verstauen, das Gerät trägt bis 136 kg.",
     "short_description": "Das Laufband ProForm Carbon TLX bietet einen 7-Zoll-LCD, einen 3,0-CHP-Motor und Geschwindigkeiten bis 19 km/h für abwechslungsreiches iFIT-Training.",
     "sku": "C14WAX3",
@@ -7122,7 +7122,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0145",
     "name": "Laufband Reebok SL8.0",
-    "slug": "tapis-de-course-reebok-sl80",
+    "slug": "laufband-reebok-sl80",
     "description": "Das Reebok SL8.0 ist ein halbprofessionelles Laufband für kleine Fitnessstudios, Hotels, Physiotherapiezentren und Sportvereine. Der 3-CV-Motor ermöglicht bis zu 20 km/h, die 18 Steigungsstufen erreichen eine Steigung von 8,7 %. Die SubLite-Technologie dämpft jeden Schritt, die Lauffläche misst 150 x 52 cm. Zur Ausstattung gehören 24 Programme, eine LED-Konsole, Bluetooth, USB, AUX, 5-Watt-Lautsprecher und ein Flaschenhalter. Das Gerät wiegt 107 kg und trägt Nutzer bis 150 kg.",
     "short_description": "Das halbprofessionelle Laufband Reebok SL8.0 ist für intensive Nutzung bis 20 Stunden pro Woche ausgelegt und bietet 18 Steigungsstufen sowie bis zu 20 km/h.",
     "sku": "YYEJP7U",
@@ -7159,7 +7159,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0146",
     "name": "Laufband Titanium Strength Commercial Curved",
-    "slug": "tapis-de-course-titanium-strength-commercial-curved",
+    "slug": "laufband-titanium-strength-commercial-curved",
     "description": "Das Titanium Strength Commercial Curved ist ein selbstangetriebenes Curved-Laufband ohne Motor, Stromanschluss und aufwendige Wartung. Es ermöglicht bis zu 25 km/h und soll bis zu 30 % mehr Kalorien verbrennen als ein herkömmliches Laufband. Die Lauffläche misst 160 x 44 cm, das Gerät trägt bis 200 kg und wiegt 145 kg. Dank 144 Kugellagern läuft das Band besonders leise und gleichmäßig; die Konstruktion ist für eine Laufleistung von 150.000 km ausgelegt.",
     "short_description": "Das gebogene Laufband Titanium Strength Commercial Curved arbeitet ohne Motor und Strom und eignet sich für intensives, gelenkschonendes Training.",
     "sku": "L9VF6DG",
@@ -7194,7 +7194,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0147",
     "name": "Laufband Tecnovita EVO T900",
-    "slug": "tapis-de-course-tecnovita-evo-t900",
+    "slug": "laufband-tecnovita-evo-t900",
     "description": "Das Tecnovita EVO T900 ist ein klappbares Laufband mit 2,75 PS Spitzenleistung (0,8 PS Dauerleistung) und Geschwindigkeiten von 1 bis 16 km/h. Die Lauffläche misst 120 x 40 cm, die Dämpfung aus sechs Elastomeren schont die Gelenke. Das Gerät bietet drei Benutzerprofile, eine Körperfettanalyse, Pulsmessung per Handkontakt und eine LED-Anzeige. Es wiegt 62 kg und ist für Nutzer bis 100 kg geeignet.",
     "short_description": "Das Laufband Tecnovita EVO T900 bietet einen 2,75-CV-Motor, Geschwindigkeiten bis 16 km/h und eine Dämpfung aus sechs Elastomeren für gelenkschonende Einheiten.",
     "sku": "2QT3515",
@@ -7226,7 +7226,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0148",
     "name": "Laufband Reebok i-Run 4.0",
-    "slug": "tapis-de-course-reebok-i-run-40",
+    "slug": "laufband-reebok-i-run-40",
     "description": "Das Reebok i-Run 4.0 ist ein ultrakompaktes Laufband, das zu 100 % vormontiert geliefert wird und sich vollständig zusammenklappen lässt. Es bietet 12 Trainingsprogramme, drei Benutzerprofile, eine Körperfettanalyse und Pulsmessung an den Handgriffen. Der Motor leistet 2,0 HP und ermöglicht bis zu 16 km/h; die Steigung ist in zwei manuellen Stufen einstellbar. Das Band ist 46 cm breit, das Gerät trägt bis 120 kg und misst zusammengeklappt 153 x 75 x 31,5 cm.",
     "short_description": "Das Laufband Reebok i-Run 4.0 kommt vollständig vormontiert, lässt sich zu 100 % zusammenklappen und bietet 12 Programme sowie bis zu 16 km/h.",
     "sku": "4U583O4",
@@ -7292,7 +7292,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0149",
     "name": "Laufband Reebok Z-tech AC",
-    "slug": "tapis-de-course-reebok-z-tech-ac",
+    "slug": "laufband-reebok-z-tech-ac",
     "description": "Das Reebok Z-tech AC ist ein semi-professionelles Laufband für anspruchsvolle Privatnutzer sowie für kleine Firmenfitnessräume, Hotels und Rehazentren. Der AC-Motor leistet 3 PS im Dauerbetrieb und 5 PS Spitze, die Geschwindigkeit reicht von 1 bis 20 km/h. Die elektronische Steigung lässt sich in 18 Stufen verstellen, zusätzlich stehen 36 voreingestellte Programme bereit. Auf der Lauffläche von 154 x 55 cm trainieren Nutzer bis 150 kg; das Gerät misst 171,5 x 85 x 156,5 cm und wiegt netto 128 kg. Das LED-Display zeigt Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Steigung und Herzfrequenz, und über Reebok Console, Zwift und Kinomap sind interaktive Einheiten möglich.",
     "short_description": "Semi-professionelles Laufband mit AC-Motor (3 PS Dauerleistung, 5 PS Spitze), 1–20 km/h, 18 Steigungsstufen und 36 Programmen.",
     "sku": "LLJGYSX",
@@ -7327,7 +7327,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0150",
     "name": "Laufband Reebok Jet Series 200 + Bluetooth",
-    "slug": "tapis-de-course-reebok-jet-series-200-bluetooth",
+    "slug": "laufband-reebok-jet-series-200-bluetooth",
     "description": "Das Reebok Jet Series 200 nutzt die Air-Motion-Technologie, bei der Luftkissen die Luft übertragen und sich so an den Laufschritt anpassen. Dadurch werden die Bodenreaktionskräfte reduziert und das Verletzungsrisiko gesenkt. Der 2,25-CV-Motor erreicht bis zu 18 km/h, die Steigung ist in 15 Stufen einstellbar und es stehen 24 Programme zur Verfügung. Die Lauffläche misst 140 x 46 cm, das maximale Nutzergewicht beträgt 120 kg. Integrierte Lautsprecher mit MP3-Anschluss, ein verstellbarer Ventilator und Transportrollen runden die Ausstattung ab; aufgebaut misst das Laufband 139 x 78 x 171 cm, zusammengeklappt 113 x 78 x 148 cm.",
     "short_description": "Laufband mit Air-Motion-Dämpfung, 140 x 46 cm Lauffläche, 2,25-CV-Motor, bis 18 km/h, 15 Steigungsstufen und 24 Programmen.",
     "sku": "ONVCV51",
@@ -7363,7 +7363,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0151",
     "name": "Laufband Reebok Z-tech DC",
-    "slug": "tapis-de-course-reebok-z-tech-dc",
+    "slug": "laufband-reebok-z-tech-dc",
     "description": "Das Reebok Z-tech DC ist für den Heimgebrauch ausgelegt und bietet mit seinem DC-Motor 2,5 PS Dauerleistung sowie 4 PS Spitzenleistung. Die Geschwindigkeit lässt sich von 1 bis 20 km/h regeln, die elektronische Steigung umfasst 18 Stufen und es sind 36 Programme vorinstalliert. Der LED-Bildschirm zeigt Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Steigung und Herzfrequenz in Echtzeit. Die Lauffläche misst 154 x 55 cm bei einem maximalen Nutzergewicht von 150 kg; die Abmessungen betragen 171,5 x 85 x 156,5 cm. Eine schwenkbare Halterung nimmt Tablets bis 15,6 Zoll auf, und Zwift, Kinomap sowie die Reebok-Console-App sind kompatibel.",
     "short_description": "Laufband für den Heimgebrauch mit DC-Motor (2,5 PS Dauerleistung, 4 PS Spitze), 1–20 km/h, 18 Steigungsstufen und 36 Programmen.",
     "sku": "11C5R4L",
@@ -7396,7 +7396,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0152",
     "name": "Laufband Reebok FR30z Floatride",
-    "slug": "tapis-de-course-reebok-fr30z-floatride",
+    "slug": "laufband-reebok-fr30z-floatride",
     "description": "Das Reebok FR30z Floatride ist ein Heimlaufband, das die Stabilität und Zuverlässigkeit eines kommerziellen Geräts in ein reduziertes Design überträgt. Der Eco-Kinetic-Motor leistet maximal 4,0 PS und beschleunigt auf bis zu 20 km/h. Die Floatride+-Dämpfung mit strategisch platzierten Dämpfungszonen reduziert die Belastung der Gelenke. Zur Ausstattung gehören 15 motorisierte Steigungsstufen, 24 Motivationsprogramme, drei HRC-Programme und drei Nutzerprogramme sowie drei Zielmodi für Distanz, Zeit und Kalorien. Die Lauffläche misst 150 x 51 cm, das maximale Nutzergewicht liegt bei 150 kg, die Stellfläche bei 187 x 74 x 115 cm und das Gewicht bei 80 kg.",
     "short_description": "Laufband mit 4,0-CV-Eco-Kinetic-Motor, 0,5–20 km/h, Floatride+-Dämpfung und 15 motorisierten Steigungsstufen.",
     "sku": "MBNGI63",
@@ -7463,7 +7463,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0153",
     "name": "Laufband Reebok Jet 100 Z",
-    "slug": "tapis-de-course-reebok-jet-100-z",
+    "slug": "laufband-reebok-jet-100-z",
     "description": "Das Reebok Jet 100 Z ist ein Laufband für das Cardiotraining zu Hause mit einem 2,0-HP-Motor und Geschwindigkeiten von 1 bis 18 km/h. Die elektronische Steigung bietet 12 Stufen, die Air-Motion-Dämpfung überträgt Luft zwischen den Dämpfungskissen und sorgt für eine stabile, komfortable Lauffläche. Die Lauffläche misst 130 x 43 cm, das maximale Nutzergewicht beträgt 110 kg. Es stehen 24 vorinstallierte Programme, ein individuelles Programm und drei Zielprogramme bereit; das LED-Display zeigt Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Steigung und Schritte. Das Laufband ist klappbar, misst aufgebaut 160 x 73,8 x 131,6 cm und zusammengeklappt 98 x 73 x 143,5 cm.",
     "short_description": "Laufband mit 2,0-HP-Motor, 1–18 km/h, 12 elektronischen Steigungsstufen, Air-Motion-Dämpfung und 24 Programmen.",
     "sku": "XAI8653",
@@ -7501,7 +7501,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0154",
     "name": "Laufband Reebok Jet Series 300 + Bluetooth",
-    "slug": "tapis-de-course-reebok-jet-series-300-bluetooth",
+    "slug": "laufband-reebok-jet-series-300-bluetooth",
     "description": "Das Reebok Jet Series 300 arbeitet mit der Air-Motion-Technologie und einer Lauffläche von 150 x 51 cm, bei der Luftkissen die Luft übertragen und sich dem Laufschritt anpassen. Der 2,5-CV-Motor erreicht Geschwindigkeiten von 1 bis 16 km/h, die Steigung ist in 15 Stufen bis maximal 10,70 Prozent verstellbar. Es stehen 27 Programme zur Verfügung, darunter Motivationsprogramme und eine Körperfettanalyse. Integrierte Lautsprecher mit MP3-Anschluss ermöglichen Training mit Musik, das maximale Nutzergewicht beträgt 140 kg. Aufgebaut misst das Gerät 192 x 86 x 143,5 cm, zusammengeklappt 124,5 x 86 x 163 cm; eine Verbindung mit Brustgurten ist nicht möglich.",
     "short_description": "Laufband mit Air-Motion-Dämpfung, 150 x 51 cm Lauffläche, 2,5-CV-Motor, 1–16 km/h, 15 Steigungsstufen und 27 Programmen.",
     "sku": "LZQXTEP",
@@ -7537,7 +7537,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0155",
     "name": "Laufband Reebok FR20z Floatride",
-    "slug": "tapis-de-course-reebok-fr20z-floatride",
+    "slug": "laufband-reebok-fr20z-floatride",
     "description": "Das Reebok FR20z Floatride verbindet die Robustheit eines kommerziellen Laufbands mit einem eleganten, minimalistischen Design für den Heimbereich. Der Eco-Kinetic-Motor leistet maximal 2,25 PS und erreicht bis zu 18 km/h. Die Floatride+-Dämpfung mit strategisch platzierten Zonen verringert die Stoßbelastung der Gelenke und absorbiert Energie effektiv. Zur Ausstattung zählen 15 motorisierte Steigungsstufen, 24 Motivationsprogramme und drei Nutzerprogramme. Die Lauffläche misst 140 x 46 cm, das maximale Nutzergewicht beträgt 120 kg, die Stellfläche 177 x 69 x 115 cm und das Gewicht 72 kg; Zwift und Kinomap sind kompatibel.",
     "short_description": "Laufband mit 2,25-CV-Eco-Kinetic-Motor, 1–18 km/h, Floatride+-Dämpfung, 15 Steigungsstufen und 24 Programmen.",
     "sku": "A127C2F",
@@ -7604,7 +7604,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0156",
     "name": "Heimtrainer Adidas One C-21",
-    "slug": "velo-dappartement-adidas-one-c-21",
+    "slug": "heimtrainer-adidas-one-c-21",
     "description": "Der Adidas One C-21 ist ein komplett ausgestattetes Fitnessbike für Cardiotraining und die Kräftigung der unteren Muskelgruppen ohne Stoßbelastung der Gelenke. Das 9-kg-Schwungrad sorgt für einen gleichmäßigen Bewegungsablauf, 24 elektronische Widerstandsstufen und 12 Fitnessprogramme sowie 4 Nutzerprogramme ermöglichen Dauer- und Intervalltraining. Die integrierten Handpulssensoren messen den Puls, das LCD-Display zeigt Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Watt, Trittfrequenz und Widerstand. Eine Tablet-Halterung, Lautsprecher mit Bluetooth und ein Flaschenhalter gehören zur Ausstattung. Der breite, gepolsterte Sitz ist vertikal und horizontal verstellbar, das maximale Nutzergewicht liegt bei 150 kg und die Stellfläche bei 107 x 57 x 147 cm.",
     "short_description": "Fitnessbike mit 9-kg-Schwungrad, 24 elektronischen Widerstandsstufen, 12 Programmen sowie 4 Nutzerprogrammen und Bluetooth.",
     "sku": "9WRTKV9",
@@ -7641,7 +7641,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0157",
     "name": "Heimtrainer Adidas One C-24c",
-    "slug": "velo-dappartement-adidas-one-c-24c",
+    "slug": "heimtrainer-adidas-one-c-24c",
     "description": "Der Adidas One C-24c vereint hochwertige Funktionen auf kompaktem Raum und ist für die Verbesserung der allgemeinen Fitness konzipiert. Das 9-kg-Schwungrad erzeugt einen flüssigen, konstanten Bewegungsablauf, der das Fahrgefühl auf offener Straße nachbildet. Über 32 elektronische Widerstandsstufen und 18 voreingestellte Programme lässt sich die Intensität am Bedienrad regeln, das LED-Display zeigt Geschwindigkeit, Zeit, Distanz, Kalorien und Umdrehungen pro Minute. Eine Bluetooth-Verbindung, eine Tablet-Halterung und ein USB-Ladeport sind vorhanden. Der Sitz ist doppelt verstellbar, das maximale Nutzergewicht beträgt 120 kg, die Sitzhöhe reicht von 83,5 bis 109,5 cm und die Stellfläche misst 110 x 58 x 154,5 cm.",
     "short_description": "Kompaktes Fitnessbike mit 9-kg-Schwungrad, 32 elektronischen Widerstandsstufen, 18 Programmen und LED-Display.",
     "sku": "4VF4CVJ",
@@ -7678,7 +7678,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0158",
     "name": "Heimtrainer BH Berlin SC100",
-    "slug": "velo-dappartement-bh-berlin-sc100",
+    "slug": "heimtrainer-bh-berlin-sc100",
     "description": "Der BH Berlin SC100 ist ein ergometrisches Fitnessbike mit magnetischer Bremse und einem 9-kg-Schwungrad für regelmäßiges Heimtraining von drei bis sieben Stunden pro Woche. Das wartungsfreie Magnetbremssystem ermöglicht ein leises, gleichmäßiges Treten mit unterschiedlichen Widerständen. Das LCD-Display zeigt Zeit, Geschwindigkeit, zurückgelegte Distanz, verbrannte Kalorien und Herzfrequenz, der Widerstand lässt sich in 24 Stufen regeln. Zu den Programmen gehören ein manuelles Programm, 12 voreingestellte Programme, ein Wattprogramm und vier herzfrequenzgesteuerte Programme. Sitz und Lenker sind verstellbar, das maximale Nutzergewicht beträgt 130 kg, das Gerätegewicht 31 kg und die Stellfläche 110 x 52 x 146 cm.",
     "short_description": "Ergometer mit magnetischer Bremse, 9-kg-Schwungrad, 24 Intensitätsstufen und LCD-Display für regelmäßiges Heimtraining.",
     "sku": "SZ73Z22",
@@ -7715,7 +7715,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0159",
     "name": "Heimtrainer BH Carbon Bike RS",
-    "slug": "velo-dappartement-bh-carbon-bike-rs",
+    "slug": "heimtrainer-bh-carbon-bike-rs",
     "description": "Das BH Carbon Bike RS ist für intensive Trainingseinheiten ausgelegt und bietet ein LCD-Display mit 24 Intensitätsstufen sowie 30 voreingestellten Programmen. Über Bluetooth FTMS lassen sich Fitness-Apps wie Zwift oder Kinomap nutzen. Der verstärkte Rahmen sorgt für Sicherheit und Stabilität, der XXL-Sitz und die ergonomische Form erhöhen den Komfort. Integrierte Lautsprecher geben die Musik vom Smartphone oder Tablet wieder. Das 14-kg-Schwungrad, zwei Nutzerprofile, drei HRC-Programme und ein Körperfett-Test gehören zur Ausstattung; das maximale Nutzergewicht liegt bei 130 kg, das Gerätegewicht bei 53 kg und die Stellfläche bei 115 x 54 x 153 cm.",
     "short_description": "Fitnessbike für intensives Training mit 14-kg-Schwungrad, 24 Intensitätsstufen, 30 Programmen und Bluetooth FTMS.",
     "sku": "98293KC",
@@ -7748,7 +7748,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0160",
     "name": "Heimtrainer BH i.TFB Schwarz",
-    "slug": "velo-dappartement-bh-itfb-noir",
+    "slug": "heimtrainer-bh-itfb-schwarz",
     "description": "Der BH i.TFB ist ein semi-professionelles Fitnessbike für hochintensive Trainingseinheiten und für den Dauereinsatz von mehr als 20 Stunden pro Woche geeignet. Der offene Rahmen erleichtert den Einstieg und ist damit auch für die Rehabilitation geeignet. Die i.Concept-3.0-FTMS-Technologie verbindet das Gerät mit Apps wie Zwift oder Kinomap. Der Monitor M10 bietet 12 voreingestellte Programme, 24 Intensitätsstufen, vier Zufallsprogramme, anpassbare Profile und eine herzfrequenzgesteuerte Funktion. Das 14-kg-Schwungrad und die magnetische Bremse sorgen für einen ruhigen Lauf; das maximale Nutzergewicht beträgt 130 kg, das Gerätegewicht 53 kg und die Stellfläche 130 x 62 x 156 cm.",
     "short_description": "Semi-professionelles Fitnessbike mit offenem Rahmen, 14-kg-Schwungrad, i.Concept 3.0 FTMS und 12 Programmen.",
     "sku": "Y749E1H",
@@ -7779,7 +7779,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0161",
     "name": "Heimtrainer BH Vanquish",
-    "slug": "velo-dappartement-bh-vanquish",
+    "slug": "heimtrainer-bh-vanquish",
     "description": "Der BH Vanquish ist ein semi-professionelles Fitnessbike für hochintensive Einheiten mit einer Belastbarkeit von mehr als 20 Stunden pro Woche. Der offene Rahmen und der ergonomische Lenker erleichtern den Zugang und eignen sich auch für Rehabilitationsübungen. Die i.Concept-3.0-FTMS-Technologie stellt die Verbindung zu Zwift oder Kinomap her. Der LCD-Monitor m12i bietet 24 Intensitätsstufen, 30 voreingestellte Programme, zwei Nutzerprofile, drei HRC-Programme und einen Körperfett-Test. Das 14-kg-Schwungrad arbeitet mit magnetischer Bremse, das maximale Nutzergewicht beträgt 130 kg, das Gerätegewicht 53 kg und die Stellfläche 130 x 62 x 156 cm.",
     "short_description": "Semi-professionelles Fitnessbike mit offenem Rahmen, 14-kg-Schwungrad, LCD-Monitor mit 30 Programmen und Bluetooth FTMS.",
     "sku": "5OAVRSG",
@@ -7815,7 +7815,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0162",
     "name": "Heimtrainer BH Vanquish Multimedia",
-    "slug": "velo-dappartement-bh-vanquish-multimedia",
+    "slug": "heimtrainer-bh-vanquish-multimedia",
     "description": "Der BH Vanquish Multimedia ist ein verstärktes Fitnessbike mit offenem Rahmen, 10-Zoll-Touchscreen und 16 voreingestellten Trainingsmodi. Über den Multimedia-Bildschirm lassen sich integrierte Apps wie Netflix, YouTube, Disney+ und Spotify nutzen, außerdem sind Screen Mirroring und Bluetooth FTMS möglich. Fünf Nutzerprofile erlauben die unabhängige Nutzung durch bis zu fünf Personen, Kopfhörer lassen sich kabellos verbinden. Der Monitor bietet 24 Intensitätsstufen, 16 Programme, drei HRC-Programme und einen Fitnesstest. Das 14-kg-Schwungrad arbeitet mit magnetischer Bremse, das maximale Nutzergewicht beträgt 130 kg, das Gerätegewicht 53 kg und die Stellfläche 130 x 62 x 156 cm.",
     "short_description": "Semi-professionelles Fitnessbike mit offenem Rahmen, 10-Zoll-Touchscreen, 16 Programmen und Multimedia-Apps.",
     "sku": "LX756ZK",
@@ -7852,7 +7852,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0163",
     "name": "Heimtrainer BH Berlin Connect",
-    "slug": "velo-dappartement-bh-berlin-connect",
+    "slug": "heimtrainer-bh-berlin-connect",
     "description": "Der BH Berlin Connect ist ein ergometrisches Fitnessbike mit magnetischer Bremse und 9-kg-Schwungrad für regelmäßiges Heimtraining von drei bis sieben Stunden pro Woche. Das LED-Display zeigt Geschwindigkeit beziehungsweise Trittfrequenz, Zeit, Distanz, Watt beziehungsweise Kalorien und Puls; der Widerstand ist in 24 Stufen einstellbar. Der Monitor bietet sechs Modi: manuell, Programme, Watt, Nutzer, Herzfrequenz und Zufall, dazu neun voreingestellte Programme, ein Wattprogramm und vier HRC-Programme. Sitz und Lenker sind verstellbar, der Lenker lässt sich zusätzlich drehen. Das maximale Nutzergewicht beträgt 130 kg, das Gerätegewicht 31 kg und die Stellfläche 110 x 52 x 146 cm; Bluetooth FTMS ist integriert.",
     "short_description": "Ergometer mit magnetischer Bremse, 9-kg-Schwungrad, 24 Intensitätsstufen, LED-Display und Bluetooth FTMS.",
     "sku": "VC1F6JF",
@@ -7886,7 +7886,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0164",
     "name": "Heimtrainer BH Boston",
-    "slug": "velo-dappartement-bh-boston",
+    "slug": "heimtrainer-bh-boston",
     "description": "Der BH Boston ist ein vielseitiges Fitnessbike für ein vollständiges Training zu Hause, mit 9-kg-Schwungrad und magnetischem Widerstand. Der LED-OMA-Monitor bietet 32 Intensitätsstufen und voreingestellte Programme, darunter manuell, Anfänger, Fortgeschritten, Sport, Cardio mit Bluetooth, Watt-Erholung und Körperfettanalyse. Über den FTMS-Standard und Bluetooth lassen sich Trainings-Apps wie Zwift und Kinomap nutzen. Zu den Funktionen gehören ein Konstantleistungsprogramm, ein Flaschenhalter und eine Bodenhöhenverstellung. Das maximale Nutzergewicht beträgt 150 kg, das Gerätegewicht 40 kg, die Stellfläche 109 x 56 x 149 cm und der Abstand zwischen Sattel und Pedale 71 bis 94 cm.",
     "short_description": "Fitnessbike mit 9-kg-Schwungrad, 32 Intensitätsstufen, LED-OMA-Monitor und 12 Programmen für das Training zu Hause.",
     "sku": "N3E3U4K",
@@ -7923,7 +7923,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0165",
     "name": "Heimtrainer BH Inertia H720 LED",
-    "slug": "velo-dappartement-bh-inertia-h720-led",
+    "slug": "heimtrainer-bh-inertia-h720-led",
     "description": "Der BH Inertia H720 LED ist auf maximalen Komfort ausgelegt und verbessert die Nutzererfahrung durch vollständige Konnektivität und eine optimale Sitzposition. Die horizontale und vertikale Sitzverstellung sowie das ergonomische Design richten Hüfte, Knie und Pedale aufeinander aus. Der Poly-V-Riemen sorgt für eine kraftvolle und sehr leise Kraftübertragung ohne Wartungsaufwand. Der 16-Zoll-LED-Monitor (SK2000L) zeigt den Trainingsverlauf über eine LED-Punktmatrix und arbeitet mit Selbsterregung, sodass kein Stromanschluss nötig ist. Er bietet acht vordefinierte Profile, 25 Widerstandsstufen, HRC-, manuelle und Nutzerprogramme sowie einen Fitnesstest; das maximale Nutzergewicht beträgt 180 kg, das Gerätegewicht 66 kg und die Stellfläche 130 x 62 x 159 cm.",
     "short_description": "Fitnessbike mit Poly-V-Riemen, 25 Widerstandsstufen, 16-Zoll-LED-Monitor und Selbsterregung für den Dauereinsatz.",
     "sku": "T1L992Y",
@@ -7956,7 +7956,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0166",
     "name": "Heimtrainer BH Rhone",
-    "slug": "velo-dappartement-bh-rhone",
+    "slug": "heimtrainer-bh-rhone",
     "description": "Der BH Rhone H1205 bietet 32 Intensitätsstufen und drei voreingestellte Programme für unterschiedliche Trainingsarten. Der Widerstand lässt sich direkt am Lenker verstellen. Über Bluetooth FTMS kommuniziert das Fitnessbike mit Trainings-Apps wie Zwift oder Kinomap. Ein LED-Ring wechselt die Farbe je nach Widerstand, das dreifarbig hinterleuchtete LCD-Display zeigt die Trainingsdaten und ist mit einer universellen Halterung für Smartphone oder Tablet ausgestattet. Der offene Rahmen, der XXL-Sitz und der Multifunktionslenker erhöhen den Komfort; das 8-kg-Schwungrad arbeitet mit magnetischer Bremse, das maximale Nutzergewicht beträgt 120 kg, das Gerätegewicht 39 kg und die Stellfläche 115 x 80 x 136 cm.",
     "short_description": "Fitnessbike mit 32 Intensitätsstufen, 3 Programmen, Widerstandsregelung am Lenker und Bluetooth FTMS.",
     "sku": "FS19XS1",
@@ -7991,9 +7991,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0167",
     "name": "Heimtrainer BH SK8000",
-    "slug": "velo-dappartement-bh-sk8000",
-    "description": "Der BH SK8000 ist ein robuster Upright-Heimtrainer, der das Tretgef?hl auf der Stra?e realistisch nachbildet. Er ist f?r intensiven Einsatz konzipiert und bietet Leistung und Komfort f?r alle Nutzer. Der Mehrpositionslenker erm?glicht eine nat?rliche Haltung w?hrend des Trainings, w?hrend die verstellbare Sitzposition f?r eine optimale K?rperhaltung sorgt. Die LED-Konsole bietet eine gro?e Auswahl an Trainingsprogrammen; das Ger?t verf?gt ?ber einen Poly-V-Riemenantrieb, Handpulssensoren, Transportrollen und eine maximale Nutzergewichtskapazit?t von 190 kg.",
-    "short_description": "Robuster Upright-Heimtrainer f?r intensiven Einsatz mit nat?rlichem Tretgef?hl, multipositions-Lenker und LED-Konsole mit vielf?ltigen Trainingsprogrammen.",
+    "slug": "heimtrainer-bh-sk8000",
+    "description": "Der BH SK8000 ist ein robuster Upright-Heimtrainer, der das Tretgefühl auf der Straße realistisch nachbildet. Er ist für intensiven Einsatz konzipiert und bietet Leistung und Komfort für alle Nutzer. Der Mehrpositionslenker ermöglicht eine natürliche Haltung während des Trainings, während die verstellbare Sitzposition für eine optimale Körperhaltung sorgt. Die LED-Konsole bietet eine große Auswahl an Trainingsprogrammen; das Gerät verfügt über einen Poly-V-Riemenantrieb, Handpulssensoren, Transportrollen und eine maximale Nutzergewichtskapazität von 190 kg.",
+    "short_description": "Robuster Upright-Heimtrainer für intensiven Einsatz mit natürlichem Tretgefühl, multipositions-Lenker und LED-Konsole mit vielfältigen Trainingsprogrammen.",
     "sku": "1WA2N62",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8020,9 +8020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0168",
     "name": "Heimtrainer BH TFB Multimedia",
-    "slug": "velo-dappartement-bh-tfb-multimedia",
-    "description": "Der BH TFB Multimedia ist ein verst?rkter Heimtrainer mit offenem Rahmen, der einen leichten Zugang erm?glicht und sich ideal auch f?r Rehabilitationszwecke eignet. Der 10-Zoll-Multimedia-Touchscreen bietet 16 voreingestellte Trainingsmodi, 24 Intensit?tsstufen und die M?glichkeit, eigene Programme zu speichern. ?ber den Bildschirm k?nnen Apps wie Netflix, YouTube, Disney+ und Spotify genutzt werden, zudem unterst?tzt er Screen Mirroring, Bluetooth FTMS sowie die Verbindung mit Kopfh?rern, Herzfrequenzsensoren und Smartwatches. Das Ger?t bietet einen Magnetbremswiderstand mit 14-kg-Schwungrad, horizontal und vertikal verstellbaren Sitz, Kontaktpulsmessung, Ventilator, Flaschenhalter und Transportrollen bei einer maximalen Nutzerlast von 130 kg.",
-    "short_description": "Verst?rkter Heimtrainer mit offenem Rahmen f?r leichten Zugang, 10-Zoll-Touchscreen und 16 voreingestellten Trainingsmodi inklusive Multimedia-Funktionen.",
+    "slug": "heimtrainer-bh-tfb-multimedia",
+    "description": "Der BH TFB Multimedia ist ein verstärkter Heimtrainer mit offenem Rahmen, der einen leichten Zugang ermöglicht und sich ideal auch für Rehabilitationszwecke eignet. Der 10-Zoll-Multimedia-Touchscreen bietet 16 voreingestellte Trainingsmodi, 24 Intensitätsstufen und die Möglichkeit, eigene Programme zu speichern. über den Bildschirm können Apps wie Netflix, YouTube, Disney+ und Spotify genutzt werden, zudem unterstützt er Screen Mirroring, Bluetooth FTMS sowie die Verbindung mit Kopfhörern, Herzfrequenzsensoren und Smartwatches. Das Gerät bietet einen Magnetbremswiderstand mit 14-kg-Schwungrad, horizontal und vertikal verstellbaren Sitz, Kontaktpulsmessung, Ventilator, Flaschenhalter und Transportrollen bei einer maximalen Nutzerlast von 130 kg.",
+    "short_description": "Verstärkter Heimtrainer mit offenem Rahmen für leichten Zugang, 10-Zoll-Touchscreen und 16 voreingestellten Trainingsmodi inklusive Multimedia-Funktionen.",
     "sku": "2G7W1ZX",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8052,9 +8052,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0169",
     "name": "Heimtrainer BH Carbon Bike RS Multimedia",
-    "slug": "velo-dappartement-bh-carbon-bike-rs-multimedia",
-    "description": "Das BH Carbon Bike RS Multimedia ist ein Heimtrainer f?r den Heimgebrauch, der mit einem Carbonriemenantrieb und einem Magnetbremssystem ein leises und geschmeidiges Training erm?glicht. Die 7 kg ?quivalente Schwungmasse sorgt f?r eine gleichm??ige Trittbewegung, w?hrend der 5,5-Zoll-LCD-Monitor Trainingsdaten wie Zeit, Geschwindigkeit, Distanz, Kalorien und Puls anzeigt. Der Sattel ist vertikal und horizontal verstellbar, die Pedale sind mit Riemen ausgestattet und das Ger?t verf?gt ?ber Handpulssensoren, Transportrollen, einen Flaschenhalter und Nivellierf??e. Mit einer maximalen Nutzerlast von 110 kg eignet es sich ideal f?r regelm??iges Cardio-Training zu Hause.",
-    "short_description": "Leiser Heimtrainer mit Carbonriemenantrieb, 7-kg-Schwungmasse und 5,5-Zoll-LCD-Monitor f?r effizientes Cardio-Training zu Hause.",
+    "slug": "heimtrainer-bh-carbon-bike-rs-multimedia",
+    "description": "Das BH Carbon Bike RS Multimedia ist ein Heimtrainer für den Heimgebrauch, der mit einem Carbonriemenantrieb und einem Magnetbremssystem ein leises und geschmeidiges Training ermöglicht. Die 7 kg äquivalente Schwungmasse sorgt für eine gleichmäßige Trittbewegung, während der 5,5-Zoll-LCD-Monitor Trainingsdaten wie Zeit, Geschwindigkeit, Distanz, Kalorien und Puls anzeigt. Der Sattel ist vertikal und horizontal verstellbar, die Pedale sind mit Riemen ausgestattet und das Gerät verfügt über Handpulssensoren, Transportrollen, einen Flaschenhalter und Nivellierfüße. Mit einer maximalen Nutzerlast von 110 kg eignet es sich ideal für regelmäßiges Cardio-Training zu Hause.",
+    "short_description": "Leiser Heimtrainer mit Carbonriemenantrieb, 7-kg-Schwungmasse und 5,5-Zoll-LCD-Monitor für effizientes Cardio-Training zu Hause.",
     "sku": "IOT263B",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8085,9 +8085,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0170",
     "name": "Heimtrainer BH Inertia H720R SmartFocus",
-    "slug": "velo-dappartement-bh-ergo-ems",
-    "description": "Das BH Inertia H720R SmartFocus ist ein Sitzergometer, das maximalen Komfort mit einfacher Zug?nglichkeit durch den offenen Rahmen kombiniert. Der horizontal und vertikal verstellbare Sitz mit R?ckenlehne sowie die ergonomische Konstruktion sorgen f?r eine optimale Trainingshaltung. Dank Poly-V-Riemenantrieb und Magnetbremssystem arbeitet das Ger?t leise und wartungsarm, unterst?tzt durch 24 Widerstandsstufen und vielf?ltige Programme. Die SmartFocus-16-Zoll-Konsole bietet Touch-Bedienung, Internetzugang, Multimedia-Funktionen und Trainings?berwachung bei einer maximalen Nutzerlast von 130 kg.",
-    "short_description": "Komfortables Sitzergometer mit SmartFocus-16-Zoll-Konsole, horizontal und vertikal verstellbarem Sitz und leiser Poly-V-Riemen?bertragung.",
+    "slug": "heimtrainer-bh-ergo-ems",
+    "description": "Das BH Inertia H720R SmartFocus ist ein Sitzergometer, das maximalen Komfort mit einfacher Zugänglichkeit durch den offenen Rahmen kombiniert. Der horizontal und vertikal verstellbare Sitz mit Rückenlehne sowie die ergonomische Konstruktion sorgen für eine optimale Trainingshaltung. Dank Poly-V-Riemenantrieb und Magnetbremssystem arbeitet das Gerät leise und wartungsarm, unterstützt durch 24 Widerstandsstufen und vielfältige Programme. Die SmartFocus-16-Zoll-Konsole bietet Touch-Bedienung, Internetzugang, Multimedia-Funktionen und Trainingsüberwachung bei einer maximalen Nutzerlast von 130 kg.",
+    "short_description": "Komfortables Sitzergometer mit SmartFocus-16-Zoll-Konsole, horizontal und vertikal verstellbarem Sitz und leiser Poly-V-Riemenübertragung.",
     "sku": "HGKBIS2",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8122,9 +8122,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0171",
     "name": "Heimtrainer BH i.Pixel Program",
-    "slug": "velo-dappartement-bh-artic",
-    "description": "Der BH i.Pixel Program ist ein eleganter, faltbarer Heimtrainer, der sich leicht verstauen l?sst und dennoch ein stabiles, komfortables Training bietet. Mit 24 elektronisch gesteuerten Widerstandsstufen, 12 voreingestellten Programmen und Handpulssensoren l?sst sich das Training individuell anpassen. Dank i.Concept-Technologie kann ein Smartphone oder Tablet per Bluetooth verbunden werden, um Apps wie Kinomap oder Run on Earth f?r interaktive Strecken und Workouts zu nutzen. Das Ger?t verf?gt ?ber einen verstellbaren Sattel, rutschfeste Pedale, Transportrollen und unterst?tzt ein maximales Nutzergewicht von 90 kg.",
-    "short_description": "Elegantes, faltbares Heimfahrrad mit i.Concept-Technologie, 24 Widerstandsstufen und App-Kompatibilit?t f?r interaktives Training zu Hause.",
+    "slug": "heimtrainer-bh-artic",
+    "description": "Der BH i.Pixel Program ist ein eleganter, faltbarer Heimtrainer, der sich leicht verstauen lässt und dennoch ein stabiles, komfortables Training bietet. Mit 24 elektronisch gesteuerten Widerstandsstufen, 12 voreingestellten Programmen und Handpulssensoren lässt sich das Training individuell anpassen. Dank i.Concept-Technologie kann ein Smartphone oder Tablet per Bluetooth verbunden werden, um Apps wie Kinomap oder Run on Earth für interaktive Strecken und Workouts zu nutzen. Das Gerät verfügt über einen verstellbaren Sattel, rutschfeste Pedale, Transportrollen und unterstützt ein maximales Nutzergewicht von 90 kg.",
+    "short_description": "Elegantes, faltbares Heimfahrrad mit i.Concept-Technologie, 24 Widerstandsstufen und App-Kompatibilität für interaktives Training zu Hause.",
     "sku": "8D5DF7D",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8154,9 +8154,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0172",
     "name": "Heimtrainer BH Artic Comfort Program",
-    "slug": "velo-dappartement-bh-artic-dual",
-    "description": "Der BH Artic Comfort Program ist ein komfortabler Heimtrainer, der durch seinen offenen Rahmen und den XXL-Sitz mit R?ckenlehne besonders leicht zug?nglich ist. Das Magnetbremssystem mit 8 kg ?quivalenter Schwungmasse sorgt f?r einen leisen, gleichm??igen Tritt, w?hrend 24 Widerstandsstufen und 12 Profile abwechslungsreiche Workouts erm?glichen. Die LCD-Konsole zeigt Trainingsdaten wie Zeit, Geschwindigkeit, Distanz, Kalorien und Puls an und unterst?tzt die Herzfrequenzmessung per Handkontakt oder optionalem Gurt. Mit verstellbarem Lenker und Sitz, Transportrollen und einer maximalen Nutzerlast von 110 kg ist er ideal f?r regelm??iges Training zu Hause.",
-    "short_description": "Komfortabler Heimtrainer mit XXL-Sitz, R?ckenlehne, Magnetbremssystem und LCD-Konsole f?r gelenkschonendes Cardio-Training.",
+    "slug": "heimtrainer-bh-artic-dual",
+    "description": "Der BH Artic Comfort Program ist ein komfortabler Heimtrainer, der durch seinen offenen Rahmen und den XXL-Sitz mit Rückenlehne besonders leicht zugänglich ist. Das Magnetbremssystem mit 8 kg äquivalenter Schwungmasse sorgt für einen leisen, gleichmäßigen Tritt, während 24 Widerstandsstufen und 12 Profile abwechslungsreiche Workouts ermöglichen. Die LCD-Konsole zeigt Trainingsdaten wie Zeit, Geschwindigkeit, Distanz, Kalorien und Puls an und unterstützt die Herzfrequenzmessung per Handkontakt oder optionalem Gurt. Mit verstellbarem Lenker und Sitz, Transportrollen und einer maximalen Nutzerlast von 110 kg ist er ideal für regelmäßiges Training zu Hause.",
+    "short_description": "Komfortabler Heimtrainer mit XXL-Sitz, Rückenlehne, Magnetbremssystem und LCD-Konsole für gelenkschonendes Cardio-Training.",
     "sku": "UAUJ2UN",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8190,9 +8190,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0173",
     "name": "Heimtrainer Reebok Jet 100 Series",
-    "slug": "velo-dappartement-bh-nexor-multimedia-h1065tftm",
-    "description": "Der Reebok Jet 100 Series ist ein Heimtrainer f?r ambitioniertes Cardio-Training zu Hause. Das 9-kg-Schwungrad und die Air Motion-Technologie sorgen f?r einen fl?ssigen, gleichm??igen Tritt ?ber 32 elektronische Widerstandsstufen. Die Konsole mit 5,75-Zoll-LCD-Display bietet 19 Programme und zeigt wichtige Trainingsdaten wie Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Watt und U/min an. Dank verstellbarem Sitz, Handpulssensoren, integriertem Tablethalter, Transportrollen und einer maximalen Nutzerlast von 120 kg ist er eine zuverl?ssige Wahl f?r regelm??ige Workouts.",
-    "short_description": "Solider Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und Air Motion-Technologie f?r ein fl?ssiges, forderndes Training.",
+    "slug": "heimtrainer-bh-nexor-multimedia-h1065tftm",
+    "description": "Der Reebok Jet 100 Series ist ein Heimtrainer für ambitioniertes Cardio-Training zu Hause. Das 9-kg-Schwungrad und die Air Motion-Technologie sorgen für einen flüssigen, gleichmäßigen Tritt über 32 elektronische Widerstandsstufen. Die Konsole mit 5,75-Zoll-LCD-Display bietet 19 Programme und zeigt wichtige Trainingsdaten wie Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Watt und U/min an. Dank verstellbarem Sitz, Handpulssensoren, integriertem Tablethalter, Transportrollen und einer maximalen Nutzerlast von 120 kg ist er eine zuverlässige Wahl für regelmäßige Workouts.",
+    "short_description": "Solider Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und Air Motion-Technologie für ein flüssiges, forderndes Training.",
     "sku": "8TJQ7D6",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8219,9 +8219,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0174",
     "name": "Heimtrainer Reebok A4.0 Astroride",
-    "slug": "velo-dappartement-bh-carbon-bike-rs-manual",
-    "description": "Der Reebok A4.0 Astroride ist ein leistungsstarker Heimtrainer f?r anspruchsvolles Training zu Hause. Das 7-kg-Schwungrad und der elektronische Motorwiderstand mit 32 Stufen erm?glichen pr?zise anpassbare Trainingseinheiten. ?ber die 6-Fenster-LED-Konsole stehen 18 Programme zur Verf?gung, w?hrend Handpulssensoren und ein optionales drahtloses Pulsempf?ngersystem die Herzfrequenz ?berwachen. Der vertikal und horizontal verstellbare, gepolsterte Sattel, selbstnivellierende Pedale, ein Flaschenhalter und Transportrollen sorgen f?r Komfort und einfache Handhabung bei einer maximalen Nutzerlast von 120 kg.",
-    "short_description": "Stabiler Heimtrainer mit elektronischer Motorwiderstandseinstellung, 32 Stufen und 18 Programmen f?r abwechslungsreiches Heimtraining.",
+    "slug": "heimtrainer-bh-carbon-bike-rs-manual",
+    "description": "Der Reebok A4.0 Astroride ist ein leistungsstarker Heimtrainer für anspruchsvolles Training zu Hause. Das 7-kg-Schwungrad und der elektronische Motorwiderstand mit 32 Stufen ermöglichen präzise anpassbare Trainingseinheiten. über die 6-Fenster-LED-Konsole stehen 18 Programme zur Verfügung, während Handpulssensoren und ein optionales drahtloses Pulsempfängersystem die Herzfrequenz überwachen. Der vertikal und horizontal verstellbare, gepolsterte Sattel, selbstnivellierende Pedale, ein Flaschenhalter und Transportrollen sorgen für Komfort und einfache Handhabung bei einer maximalen Nutzerlast von 120 kg.",
+    "short_description": "Stabiler Heimtrainer mit elektronischer Motorwiderstandseinstellung, 32 Stufen und 18 Programmen für abwechslungsreiches Heimtraining.",
     "sku": "KDV1S5S",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8255,9 +8255,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0175",
     "name": "Heimtrainer BH Inertia H720 12\"",
-    "slug": "velo-dappartement-bh-inertia-h720-12",
-    "description": "Der BH Inertia H720 12\" ist ein hochwertiger Heimtrainer, der auf maximalen Komfort und ein professionelles Trainingserlebnis ausgelegt ist. Der horizontal und vertikal verstellbare Sitz sowie das ergonomische Design unterst?tzen eine optimale Ausrichtung von H?fte, Knie und Pedalen. Die leise Poly-V-Riemen?bertragung, 25 Widerstandsstufen und 24 voreingestellte Profile sorgen f?r vielseitige und wartungsarme Workouts. Die SmartFocus-12-Zoll-Konsole mit Touchscreen bietet Internetzugang, Multimedia-Funktionen und Trainingssteuerung, w?hrend das Ger?t bis zu 180 kg Nutzergewicht tr?gt.",
-    "short_description": "Hochwertiger Heimtrainer mit 12-Zoll-SmartFocus-Konsole, verstellbarem Sitz und leiser Poly-V-Riemen?bertragung f?r maximalen Komfort.",
+    "slug": "heimtrainer-bh-inertia-h720-12",
+    "description": "Der BH Inertia H720 12\" ist ein hochwertiger Heimtrainer, der auf maximalen Komfort und ein professionelles Trainingserlebnis ausgelegt ist. Der horizontal und vertikal verstellbare Sitz sowie das ergonomische Design unterstützen eine optimale Ausrichtung von Hüfte, Knie und Pedalen. Die leise Poly-V-Riemenübertragung, 25 Widerstandsstufen und 24 voreingestellte Profile sorgen für vielseitige und wartungsarme Workouts. Die SmartFocus-12-Zoll-Konsole mit Touchscreen bietet Internetzugang, Multimedia-Funktionen und Trainingssteuerung, während das Gerät bis zu 180 kg Nutzergewicht trägt.",
+    "short_description": "Hochwertiger Heimtrainer mit 12-Zoll-SmartFocus-Konsole, verstellbarem Sitz und leiser Poly-V-Riemenübertragung für maximalen Komfort.",
     "sku": "ZTYN8EL",
     "brand_id": "b-bh",
     "brand_name": "BH",
@@ -8288,9 +8288,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0176",
     "name": "Klappbarer Heimtrainer ION Fitness Axel",
-    "slug": "velo-dappartement-pliable-ion-fitness-axel",
-    "description": "Der ION Fitness Axel ist ein klappbarer Heimtrainer, der sich ideal f?r Fitnessaufbau, Gewichtsabnahme oder Rehabilitation zu Hause eignet. Das Magnetbremssystem und das Doppelantrieb-Pedalsystem mit einem 8 kg ?quivalenten Schwungrad sorgen f?r einen leisen und gleichm??igen Tritt. Der gut ablesbare LCD-Monitor zeigt Geschwindigkeit, Zeit, Distanz und Kalorien an und bietet eine Scan-Funktion f?r einen schnellen ?berblick ?ber das Training. Mit 8 Widerstandsstufen, verstellbarem Sattel, klappbarem Rahmen, Transportrollen und einer maximalen Nutzerlast von 95 kg ist er platzsparend und einfach zu nutzen.",
-    "short_description": "Kompakter, klappbarer Heimtrainer mit Magnetbremssystem, 8 Widerstandsstufen und leicht ablesbarem LCD-Monitor f?r das Training zu Hause.",
+    "slug": "heimtrainer-klappbar-ion-fitness-axel",
+    "description": "Der ION Fitness Axel ist ein klappbarer Heimtrainer, der sich ideal für Fitnessaufbau, Gewichtsabnahme oder Rehabilitation zu Hause eignet. Das Magnetbremssystem und das Doppelantrieb-Pedalsystem mit einem 8 kg äquivalenten Schwungrad sorgen für einen leisen und gleichmäßigen Tritt. Der gut ablesbare LCD-Monitor zeigt Geschwindigkeit, Zeit, Distanz und Kalorien an und bietet eine Scan-Funktion für einen schnellen überblick über das Training. Mit 8 Widerstandsstufen, verstellbarem Sattel, klappbarem Rahmen, Transportrollen und einer maximalen Nutzerlast von 95 kg ist er platzsparend und einfach zu nutzen.",
+    "short_description": "Kompakter, klappbarer Heimtrainer mit Magnetbremssystem, 8 Widerstandsstufen und leicht ablesbarem LCD-Monitor für das Training zu Hause.",
     "sku": "K4Q8LQG",
     "brand_id": "b-velo",
     "brand_name": "Vélo",
@@ -8322,9 +8322,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0177",
     "name": "Heimtrainer Life Fitness C1 Track+",
-    "slug": "velo-dappartement-life-fitness-c1-track",
-    "description": "Der Life Fitness C1 Track+ ist ein hochwertiger Upright-Heimtrainer f?r ambitionierte Sportler im Heimbereich. Der stabile Stahlrahmen tr?gt bis zu 135 kg Nutzergewicht und bietet zusammen mit dem komfortablen, 14-fach verstellbaren Sattel und dem Mehrpositionslenker eine ergonomische Trainingsposition. Der wartungsarme Poly-V-Riemenantrieb und das magnetische Widerstandssystem mit 20 Stufen sorgen f?r einen gleichm??igen, leisen Lauf. Die Track Connect-Konsole mit blau hintergrundbeleuchtetem LCD-Display bietet 14 Trainingsprogramme, USB-Schnittstelle, iPod-Kompatibilit?t und eine ?bersichtliche Anzeige aller wichtigen Trainingsdaten.",
-    "short_description": "Hochwertiger Upright-Heimtrainer mit Track Connect-Konsole, 20 Widerstandsstufen und robuster Konstruktion f?r anspruchsvolles Heimtraining.",
+    "slug": "heimtrainer-life-fitness-c1-track",
+    "description": "Der Life Fitness C1 Track+ ist ein hochwertiger Upright-Heimtrainer für ambitionierte Sportler im Heimbereich. Der stabile Stahlrahmen trägt bis zu 135 kg Nutzergewicht und bietet zusammen mit dem komfortablen, 14-fach verstellbaren Sattel und dem Mehrpositionslenker eine ergonomische Trainingsposition. Der wartungsarme Poly-V-Riemenantrieb und das magnetische Widerstandssystem mit 20 Stufen sorgen für einen gleichmäßigen, leisen Lauf. Die Track Connect-Konsole mit blau hintergrundbeleuchtetem LCD-Display bietet 14 Trainingsprogramme, USB-Schnittstelle, iPod-Kompatibilität und eine übersichtliche Anzeige aller wichtigen Trainingsdaten.",
+    "short_description": "Hochwertiger Upright-Heimtrainer mit Track Connect-Konsole, 20 Widerstandsstufen und robuster Konstruktion für anspruchsvolles Heimtraining.",
     "sku": "E1EQ138",
     "brand_id": "b-life-fitness",
     "brand_name": "Life Fitness",
@@ -8352,9 +8352,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0178",
     "name": "Klappbarer Heimtrainer ION Fitness XTri",
-    "slug": "velo-dappartement-pliable-ion-fitness-xtri",
-    "description": "Der ION Fitness XTri ist ein vielseitiger klappbarer Heimtrainer, der drei Nutzungspositionen bietet: aufrecht, leicht geneigt und st?rker geneigt. Dadurch eignet er sich besonders f?r Nutzer mit R?cken-, H?ft- oder Kreislaufproblemen sowie f?r alle, die ein komfortables Heimtraining suchen. Das Magnetbremssystem sorgt f?r einen leisen, wartungsarmen Lauf, w?hrend 8 manuelle Widerstandsstufen die Trainingsintensit?t steuern. Mit LCD-Konsole, verstellbarem Lenker und Sattel, klappbarem Rahmen und einer maximalen Nutzerlast von 105 kg ist er praktisch und platzsparend.",
-    "short_description": "Vielseitiger klappbarer Heimtrainer mit drei Trainingspositionen, Magnetwiderstand und einfacher Bedienung f?r komfortables Training zu Hause.",
+    "slug": "heimtrainer-klappbar-ion-fitness-xtri",
+    "description": "Der ION Fitness XTri ist ein vielseitiger klappbarer Heimtrainer, der drei Nutzungspositionen bietet: aufrecht, leicht geneigt und stärker geneigt. Dadurch eignet er sich besonders für Nutzer mit Rücken-, Hüft- oder Kreislaufproblemen sowie für alle, die ein komfortables Heimtraining suchen. Das Magnetbremssystem sorgt für einen leisen, wartungsarmen Lauf, während 8 manuelle Widerstandsstufen die Trainingsintensität steuern. Mit LCD-Konsole, verstellbarem Lenker und Sattel, klappbarem Rahmen und einer maximalen Nutzerlast von 105 kg ist er praktisch und platzsparend.",
+    "short_description": "Vielseitiger klappbarer Heimtrainer mit drei Trainingspositionen, Magnetwiderstand und einfacher Bedienung für komfortables Training zu Hause.",
     "sku": "VZSV35D",
     "brand_id": "b-velo",
     "brand_name": "Vélo",
@@ -8387,9 +8387,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0179",
     "name": "Heimtrainer Reebok Serie One GB40S",
-    "slug": "velo-dappartement-reebok-serie-one-gb40s",
-    "description": "Der Reebok Serie One GB40S ist ein Heimtrainer f?r effektives, gelenkschonendes Cardio-Training zu Hause. Das 9-kg-Schwungrad und der elektromagnetische Widerstand mit 32 Stufen sorgen f?r einen ruhigen, gleichm??igen Tritt. Die 5,5-Zoll-LCD-Konsole bietet 12 voreingestellte Programme und zeigt unter anderem Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Watt und U/min an. Mit horizontal und vertikal verstellbarem Sattel, Handpulssensoren, Flaschenhalter, Transportrollen und einer maximalen Nutzerlast von 120 kg bietet er ein gutes Preis-Leistungs-Verh?ltnis.",
-    "short_description": "Komfortabler Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und 12 Programmen f?r gelenkschonendes Cardio-Training zu Hause.",
+    "slug": "heimtrainer-reebok-serie-one-gb40s",
+    "description": "Der Reebok Serie One GB40S ist ein Heimtrainer für effektives, gelenkschonendes Cardio-Training zu Hause. Das 9-kg-Schwungrad und der elektromagnetische Widerstand mit 32 Stufen sorgen für einen ruhigen, gleichmäßigen Tritt. Die 5,5-Zoll-LCD-Konsole bietet 12 voreingestellte Programme und zeigt unter anderem Geschwindigkeit, Zeit, Distanz, Kalorien, Puls, Watt und U/min an. Mit horizontal und vertikal verstellbarem Sattel, Handpulssensoren, Flaschenhalter, Transportrollen und einer maximalen Nutzerlast von 120 kg bietet er ein gutes Preis-Leistungs-Verhältnis.",
+    "short_description": "Komfortabler Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und 12 Programmen für gelenkschonendes Cardio-Training zu Hause.",
     "sku": "9951S3H",
     "brand_id": "b-reebok",
     "brand_name": "Reebok",
@@ -8424,9 +8424,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0180",
     "name": "Heimtrainer ProForm 225 CSX 2024",
-    "slug": "velo-dappartement-proform-225-csx-2024",
-    "description": "Der ProForm 225 CSX 2024 ist ein Heimtrainer f?r effektives Fitness- und Reha-Training zu Hause. Das LED-Round-Watts-Display visualisiert Leistung und Trainingsfortschritt, w?hrend 20 digitale Silent-Magnetic-Resistance-Widerstandsstufen eine pr?zise Anpassung der Intensit?t erm?glichen. Dank iFIT-Kompatibilit?t (Abonnement erforderlich) lassen sich interaktive Workouts nutzen, erg?nzt durch Tablet-Halterung, Intermix-Acoustics-2.0-Soundsystem und CoolAire-Ventilator. Das 7-kg-Schwungrad, die komfortable verstellbare Sitzposition und Transportrollen sorgen f?r ein angenehmes und praktisches Trainingserlebnis.",
-    "short_description": "Moderner Heimtrainer mit 20 digitalen Widerstandsstufen, LED-Round-Watts-Display und iFIT-Kompatibilit?t f?r motivierendes Training.",
+    "slug": "heimtrainer-proform-225-csx-2024",
+    "description": "Der ProForm 225 CSX 2024 ist ein Heimtrainer für effektives Fitness- und Reha-Training zu Hause. Das LED-Round-Watts-Display visualisiert Leistung und Trainingsfortschritt, während 20 digitale Silent-Magnetic-Resistance-Widerstandsstufen eine präzise Anpassung der Intensität ermöglichen. Dank iFIT-Kompatibilität (Abonnement erforderlich) lassen sich interaktive Workouts nutzen, ergänzt durch Tablet-Halterung, Intermix-Acoustics-2.0-Soundsystem und CoolAire-Ventilator. Das 7-kg-Schwungrad, die komfortable verstellbare Sitzposition und Transportrollen sorgen für ein angenehmes und praktisches Trainingserlebnis.",
+    "short_description": "Moderner Heimtrainer mit 20 digitalen Widerstandsstufen, LED-Round-Watts-Display und iFIT-Kompatibilität für motivierendes Training.",
     "sku": "W4JXCAV",
     "brand_id": "b-proform",
     "brand_name": "ProForm",
@@ -8461,9 +8461,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0181",
     "name": "Heimtrainer NordicTrack GX LE",
-    "slug": "velo-dappartement-nordictrack-gx-le",
-    "description": "Der NordicTrack GX LE ist ein kompakter Heimtrainer, der zusammen mit iFIT personalisierte Workouts f?r zu Hause erm?glicht. Mit 24 digitalen Widerstandsstufen und der Silent Magnetic Resistance l?sst sich die Trainingsintensit?t fein anpassen und angenehm leise trainieren. Das 5-Zoll-LCD-Display zeigt Trainingsdaten in Echtzeit an, w?hrend ein Ger?tehalter die Nutzung der iFIT-App auf dem eigenen Smartphone oder Tablet unterst?tzt. Ergonomische Pedale mit Riemen, ein verstellbarer gepolsterter Sattel, integrierte Lautsprecher und ein USB-C-Ladeanschluss runden das Ger?t ab, das bis 147 kg Nutzergewicht tr?gt.",
-    "short_description": "Kompakter Heimtrainer mit 24 digitalen Widerstandsstufen, iFIT-Kompatibilit?t und 5-Zoll-LCD f?r personalisiertes Training.",
+    "slug": "heimtrainer-nordictrack-gx-le",
+    "description": "Der NordicTrack GX LE ist ein kompakter Heimtrainer, der zusammen mit iFIT personalisierte Workouts für zu Hause ermöglicht. Mit 24 digitalen Widerstandsstufen und der Silent Magnetic Resistance lässt sich die Trainingsintensität fein anpassen und angenehm leise trainieren. Das 5-Zoll-LCD-Display zeigt Trainingsdaten in Echtzeit an, während ein Gerätehalter die Nutzung der iFIT-App auf dem eigenen Smartphone oder Tablet unterstützt. Ergonomische Pedale mit Riemen, ein verstellbarer gepolsterter Sattel, integrierte Lautsprecher und ein USB-C-Ladeanschluss runden das Gerät ab, das bis 147 kg Nutzergewicht trägt.",
+    "short_description": "Kompakter Heimtrainer mit 24 digitalen Widerstandsstufen, iFIT-Kompatibilität und 5-Zoll-LCD für personalisiertes Training.",
     "sku": "985711A",
     "brand_id": "b-nordictrack",
     "brand_name": "NordicTrack",
@@ -8496,9 +8496,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0182",
     "name": "Heimtrainer ProForm 225 CSX",
-    "slug": "velo-dappartement-proform-225-csx",
-    "description": "Der ProForm 225 CSX ist ein kompakter Heimtrainer, der gemeinsam mit iFIT Train ein personalisiertes Trainingserlebnis bietet. Die Silent Magnetic Resistance und 20 digitale Widerstandsstufen erm?glichen einen leisen, gleichm??igen Tritt mit pr?ziser Intensit?tssteuerung. ?ber das LCD-Display lassen sich Trainingswerte in Echtzeit verfolgen, w?hrend ein integrierter Ger?tehalter die Nutzung der iFIT-App auf dem eigenen Endger?t unterst?tzt. Mit extrabreiten ergonomischen Pedalen, verstellbarem Sattel und einer maximalen Nutzerlast von 125 kg ist er f?r regelm??iges Training zu Hause gut geeignet.",
-    "short_description": "Kompakter Heimtrainer mit 20 digitalen Widerstandsstufen, Silent Magnetic Resistance und iFIT-Unterst?tzung f?r effektives Heimtraining.",
+    "slug": "heimtrainer-proform-225-csx",
+    "description": "Der ProForm 225 CSX ist ein kompakter Heimtrainer, der gemeinsam mit iFIT Train ein personalisiertes Trainingserlebnis bietet. Die Silent Magnetic Resistance und 20 digitale Widerstandsstufen ermöglichen einen leisen, gleichmäßigen Tritt mit präziser Intensitätssteuerung. über das LCD-Display lassen sich Trainingswerte in Echtzeit verfolgen, während ein integrierter Gerätehalter die Nutzung der iFIT-App auf dem eigenen Endgerät unterstützt. Mit extrabreiten ergonomischen Pedalen, verstellbarem Sattel und einer maximalen Nutzerlast von 125 kg ist er für regelmäßiges Training zu Hause gut geeignet.",
+    "short_description": "Kompakter Heimtrainer mit 20 digitalen Widerstandsstufen, Silent Magnetic Resistance und iFIT-Unterstützung für effektives Heimtraining.",
     "sku": "ZO9PCM7",
     "brand_id": "b-proform",
     "brand_name": "ProForm",
@@ -8529,9 +8529,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0183",
     "name": "Heimtrainer Tecnovita X Tri 2 YF910",
-    "slug": "velo-dappartement-tecnovita-x-tri-2-yf910",
-    "description": "Der Tecnovita X Tri 2 YF910 ist ein vielseitiger Heimtrainer, der drei Nutzungspositionen bietet: aufrecht, geneigt und st?rker geneigt. Damit eignet er sich besonders f?r Nutzer mit R?cken-, H?ft- oder Kreislaufproblemen und f?r komfortables Training im Sitzen. Das wartungsarme Magnetbremssystem mit 8 manuellen Widerstandsstufen sorgt f?r einen leisen, gleichm??igen Bewegungsablauf. Mit LCD-Konsole, verstellbarem Lenker und Sattel, klappbarer Konstruktion und einer maximalen Nutzerlast von 105 kg ist das Ger?t praktisch f?r den Heimgebrauch.",
-    "short_description": "Vielseitiger Heimtrainer mit drei Trainingspositionen, Magnetwiderstand und klappbarem Rahmen f?r komfortables Training zu Hause.",
+    "slug": "heimtrainer-tecnovita-x-tri-2-yf910",
+    "description": "Der Tecnovita X Tri 2 YF910 ist ein vielseitiger Heimtrainer, der drei Nutzungspositionen bietet: aufrecht, geneigt und stärker geneigt. Damit eignet er sich besonders für Nutzer mit Rücken-, Hüft- oder Kreislaufproblemen und für komfortables Training im Sitzen. Das wartungsarme Magnetbremssystem mit 8 manuellen Widerstandsstufen sorgt für einen leisen, gleichmäßigen Bewegungsablauf. Mit LCD-Konsole, verstellbarem Lenker und Sattel, klappbarer Konstruktion und einer maximalen Nutzerlast von 105 kg ist das Gerät praktisch für den Heimgebrauch.",
+    "short_description": "Vielseitiger Heimtrainer mit drei Trainingspositionen, Magnetwiderstand und klappbarem Rahmen für komfortables Training zu Hause.",
     "sku": "O556E27",
     "brand_id": "b-tecno",
     "brand_name": "TECNO",
@@ -8563,9 +8563,9 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0184",
     "name": "Heimtrainer Reebok FR30",
-    "slug": "velo-dappartement-reebok-fr30",
-    "description": "Der Reebok FR30 ist ein stabiler Heimtrainer f?r intensives Cardio-Training zu Hause. Das 9-kg-Schwungrad und 32 elektronische Widerstandsstufen sorgen f?r einen gleichm??igen Tritt und erm?glichen sowohl Ausdauer- als auch Intervalltraining. Die LED-Konsole mit 18 voreingestellten Programmen zeigt Trainingsdaten wie Geschwindigkeit, Zeit, Distanz, Kalorien, Puls und U/min an und ist kompatibel mit Apps wie Zwift und Kinomap. Mit verstellbarem Komfortsattel, Handpulssensoren, Tablet-/Handyhalterung, Transportrollen und einer maximalen Nutzerlast von 120 kg bietet er hohen Komfort und Flexibilit?t.",
-    "short_description": "Stabiler Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und App-Kompatibilit?t f?r abwechslungsreiches Cardio-Training.",
+    "slug": "heimtrainer-reebok-fr30",
+    "description": "Der Reebok FR30 ist ein stabiler Heimtrainer für intensives Cardio-Training zu Hause. Das 9-kg-Schwungrad und 32 elektronische Widerstandsstufen sorgen für einen gleichmäßigen Tritt und ermöglichen sowohl Ausdauer- als auch Intervalltraining. Die LED-Konsole mit 18 voreingestellten Programmen zeigt Trainingsdaten wie Geschwindigkeit, Zeit, Distanz, Kalorien, Puls und U/min an und ist kompatibel mit Apps wie Zwift und Kinomap. Mit verstellbarem Komfortsattel, Handpulssensoren, Tablet-/Handyhalterung, Transportrollen und einer maximalen Nutzerlast von 120 kg bietet er hohen Komfort und Flexibilität.",
+    "short_description": "Stabiler Heimtrainer mit 9-kg-Schwungrad, 32 Widerstandsstufen und App-Kompatibilität für abwechslungsreiches Cardio-Training.",
     "sku": "W1HVFD3",
     "brand_id": "b-reebok",
     "brand_name": "Reebok",
@@ -8600,7 +8600,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0185",
     "name": "Heimtrainer Reebok SL8.0 Bike",
-    "slug": "velo-dappartement-reebok-sl80-bike",
+    "slug": "heimtrainer-reebok-sl80-bike",
     "description": "Der Reebok SL8.0 Bike ist ein halbprofessioneller Heimtrainer, der das Pedalieren auf der Straße täuschend echt nachbildet und sich für kleine Firmenfitnessräume, Nachbarschaftsgemeinschaften, Hotels, Physiotherapie- und Rehabilitationseinrichtungen, Kommunen, Sportvereine sowie Armee, Polizei und Feuerwehr eignet. Ausgestattet ist er mit einem 7-kg-Schwungrad, 24 elektrischen Widerstandsstufen und 12 vorinstallierten Programmen. Hinzu kommen eine Erholungsfunktion, ein LED-Touchscreen mit integriertem Pulssensor, verstellbare Gurte, ein bequemer Gel-Sattel, Transportrollen, ein Flaschenhalter und ein höhenverstellbarer Bodenausgleich. Der Sattel lässt sich in Höhe und Tiefe verstellen, das maximale Benutzergewicht liegt bei 130 kg, die Maße betragen 113,5 x 56 x 146,5 cm. Über die Reebok-Console-App lassen sich beliebte Trainings-Apps wie Zwift, Kinomap und Peloton verbinden.",
     "short_description": "Der Reebok SL8.0 Bike vermittelt ein reales Straßenfahrgefühl und eignet sich für kleine Firmenfitnessräume, Hotels, Physio- und Reha-Zentren sowie Vereine.",
     "sku": "1UW5YM6",
@@ -8631,7 +8631,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0186",
     "name": "Indoor-Cycling-Fahrrad Adidas One C-21x (Bluetooth)",
-    "slug": "velo-indoor-cycling-adidas-one-c-21x-bluetooth",
+    "slug": "indoor-cycling-adidas-one-c-21x-bluetooth",
     "description": "Das Adidas One C-21x wurde für ein erstklassiges Indoor-Cycling-Erlebnis entwickelt und besitzt ein großes Schwungrad von 16 kg (35 lb), das die Bewegungsenergie speichert und so ein flüssiges, gleichmäßiges Pedalieren wie auf einem Außenfahrrad simuliert. Die Intensität lässt sich über eine Achtstufen-Widerstandswippe schnell und manuell regeln. Die intuitive Konsole mit klarem LCD-Display bietet volle Kontrolle, der mitgelieferte Brustgurt überträgt präzise Herzfrequenzdaten, und über Bluetooth stehen Kinomap, Zwift und Peloton für interaktive Trainingseinheiten bereit (Peloton erfordert ein Abonnement und ist nur in Deutschland, Großbritannien und der Schweiz aktiv). Der vollständig verstellbare Lenker mit Armauflagen, der horizontal und vertikal verstellbare Sattel sowie die Jendel-Pedale mit Riemen und Käfig sorgen für eine gute Anpassung; Transportrollen und ein Haltegriff erleichtern das Verschieben. Die Maße betragen 151 x 56,9 x 137 cm, das maximale Benutzergewicht 150 kg, die Sitzhöhe ist auf 77–92 cm einstellbar.",
     "short_description": "Das Adidas C-21x bietet mit 16-kg-Schwungrad (35 lb) ein realistisches Indoor-Cycling-Erlebnis und verbindet sich per Bluetooth mit Kinomap, Zwift und Peloton.",
     "sku": "6OSUW2L",
@@ -8668,7 +8668,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0187",
     "name": "Indoor-Cycling-Fahrrad BH Vanquish",
-    "slug": "velo-indoor-bh-vanquish-cycling",
+    "slug": "indoor-cycling-bh-vanquish-cycling",
     "description": "Das BH Vanquish ist ein halbprofessionelles Indoor-Cycling-Fahrrad, das sich an unterschiedliche Bedürfnisse anpasst und mit verstärkter Rahmenstruktur sowie einem 20-kg-Schwungrad die Trainingsleistung erhöht. Es richtet sich an anspruchsvolle Privatnutzer sowie an kleine Firmenfitnessräume, Hotels, Physiotherapie- und Reha-Zentren, Kommunen und Sportvereine. Mehrfach verstellbare Sattel- und Lenkerpositionen ermöglichen eine ergonomische Sitzhaltung, die Reibungsbremse erlaubt intensive Einheiten, und ein Pulssensor überwacht die Herzfrequenz. Die Sitz-zu-Pedal-Distanz reicht von 71 bis 91 cm, der Lenker ist vertikal, der Sattel horizontal und vertikal verstellbar; das maximale Benutzergewicht beträgt 150 kg, die Maße 128 x 50,3 x 112,7 cm, das Gewicht 61 kg, die Mindestkörpergröße 1,60 m.",
     "short_description": "Das BH Vanquish passt sich Ihren Bedürfnissen an und steigert mit verstärktem Rahmen und 20-kg-Schwungrad die Leistung Ihrer Indoor-Trainings.",
     "sku": "C7H91H8",
@@ -8703,7 +8703,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0188",
     "name": "Indoor-Cycling-Fahrrad BH REX",
-    "slug": "velo-indoor-cycling-bh-rex",
+    "slug": "indoor-cycling-bh-rex",
     "description": "Der neue BH REX ist für alle Sportler gedacht, die mehr Intensität in ihren Trainingseinheiten wünschen, und bietet eine robuste Struktur mit Funktionen, die Radsport- und Fitnessprofis überzeugen. Der übergroße Stahlrahmen sorgt für Sicherheit und Stabilität, die Schwungscheibenabdeckung schützt das Schwungrad vor Schweiß und Stößen, und die Mikroverstellung hilft, die optimale Sitzposition zu finden und Verletzungen vorzubeugen. Das Pedalieren vermittelt ein realistisches Fahrgefühl wie auf der Straße. Technische Daten: Nutzung professionell, maximales Benutzergewicht 150 kg, Reibungswiderstand, 20-kg-Schwungrad, Poly-V-Riemen, Triathlon-Lenker, horizontal und vertikal verstellbarer Lenker und Sattel, gemischte Pedale, Maße 104 x 63 x 117 cm, Gewicht 57 kg.",
     "short_description": "Der neue BH REX richtet sich an alle Sportler, die mehr Intensität in ihren Trainingseinheiten suchen, mit robuster Profi-Struktur und zahlreichen Funktionen.",
     "sku": "HJY5NP6",
@@ -8732,7 +8732,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0189",
     "name": "Indoor-Cycling-Fahrrad BH H925 Duke Magnetic",
-    "slug": "velo-indoor-cycling-bh-h925-duke-magnetic",
+    "slug": "indoor-cycling-bh-h925-duke-magnetic",
     "description": "Das BH H925 Duke Magnetic ist die neueste Entwicklung von BH im professionellen Indoor-Cycling-Segment und wurde für anspruchsvolle Sportler entwickelt. Es vereint innovative Technologien mit einer hochentwickelten biomechanischen Konstruktion für ein effektives Herz-Kreislauf-Training. Das magnetische Bremssystem mit 16-stufigem Hebel ermöglicht ein leises, sanftes Pedalieren, der selbstversorgende LCD-Monitor am zentralen Lenker zeigt Stufe, Umdrehungen pro Minute, Puls, Kalorien, Watt, Distanz, Zeit und Uhrzeit an. Lenker und Sattel sind jeweils bis zu 17 Stufen in der Höhe und 19 Stufen in der Tiefe verstellbar, hinzu kommen ein Schweißschutz am Vorderrad, eine Notstopp-Vorrichtung, gemischte SPD-Trekking-Pedale und ein extrem widerstandsfähiges Stahl-Kettenblatt. Die Maße betragen 104 x 63 x 117 cm, das Gewicht 43 kg, das maximale Benutzergewicht 115 kg, die Sattel-Pedal-Distanz 76–107 cm.",
     "short_description": "Das BH H925 Duke Magnetic wurde für anspruchsvolle Sportler entwickelt und verbindet innovative Technik mit biomechanisch durchdachtem Design für das Herz-Kreislauf-Training.",
     "sku": "L7B48RC",
@@ -8761,7 +8761,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0190",
     "name": "Indoor-Cycling-Fahrrad BH Airmag",
-    "slug": "velo-indoor-cycling-bh-airmag",
+    "slug": "indoor-cycling-bh-airmag",
     "description": "Das BH Airmag kombiniert ein magnetisches Bremssystem mit einer Luftbremse, sodass Sie Ihre Trainingseinheiten maximal ausnutzen können. Die erhöhte Robustheit und Stabilität verdankt es einem professionellen Design und hochwertigen Komponenten. Der Triathlon-Lenker ist sowohl in der Länge als auch in der Höhe verstellbar, und die Mehrfachverstellung von Sattel und Lenker ermöglicht eine komfortable Sitzposition; der Abstand zwischen Sattel und Pedalen beträgt 82 bis 100 cm. Technische Daten: intensive Nutzung, maximales Benutzergewicht 150 kg, Schwungradäquivalent 18 kg, magnetische und luftbasierte Bremse, Poly-V-Riemen, LCD-Monitor, Schwungscheibenabdeckung, Triathlon-Lenker, gemischte Pedale, Maße 128 x 51 x 126 cm, Gewicht 56 kg.",
     "short_description": "Das BH Airmag kombiniert magnetische und luftbasierte Bremsung für maximale Trainingsintensität und ein völlig neues Indoor-Cycling-Gefühl.",
     "sku": "5LQ5G5S",
@@ -8796,7 +8796,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0191",
     "name": "Indoor-Cycling-Fahrrad BH SB2.6",
-    "slug": "velo-indoor-cycling-bh-sb26",
+    "slug": "indoor-cycling-bh-sb26",
     "description": "Das BH SB2.6 bietet das Gefühl eines Straßenrads, ohne dass Sie Ihr Zuhause verlassen müssen, und seine straßenradähnlichen Maße verbessern Erlebnis und Realismus der Trainingseinheiten. Die telemetrische Pulsempfangseinheit ermöglicht eine präzise Herzfrequenzkontrolle, gemischte Pedale mit Automatik- und Zehenklemmen sind vorhanden, und das 22-kg-Schwungrad ist auf regelmäßige Nutzung ausgelegt. Sattel und Lenker sind mehrfach verstellbar, der Lenker horizontal und vertikal, der Sattel horizontal und vertikal; der Sattel hat eine Prostatasattelform. Weitere Daten: maximales Benutzergewicht 105 kg, Reibungsbremse, Poly-V-Riemen, LCD-Anzeige, Smartphone-/Tablet-Halterung, Transportrollen, Maße 104 x 52 x 119 cm, Gewicht 45 kg.",
     "short_description": "Das BH SB2.6 vermittelt das Gefühl eines Straßenrads im eigenen Zuhause und überzeugt mit straßenradähnlichen Maßen für realistische Trainingseinheiten.",
     "sku": "T5P33IJ",
@@ -8830,7 +8830,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0192",
     "name": "Indoor-Cycling-Fahrrad BH Duke H920",
-    "slug": "velo-indoor-cycling-bh-duke-h920",
+    "slug": "indoor-cycling-bh-duke-h920",
     "description": "Das BH Duke H920 ist das meistverkaufte Indoor-Cycling-Fahrrad und bringt die Leistung eines Profi-Geräts in Ihr Zuhause. Bremssystem, kraftvolles Schwungrad und flüssige Kraftübertragung vermitteln ein intensives Pedaliergefühl. Der übergroße Stahlrahmen sorgt für Sicherheit und Stabilität, die Speziallackierung mit Korrosionsschutz erhöht die Widerstandsfähigkeit gegen Rost, und die Mikroverstellung ermöglicht die optimale Sitzposition. Ausgestattet ist es mit gemischten Pedalen (Automatik und Zehenklemmen), Triathlon-Lenker und Prostatasattel; Lenker und Sattel sind horizontal und vertikal verstellbar, der Sattel-Pedal-Abstand beträgt 76–98 cm. Technische Daten: professionelle Nutzung, maximales Benutzergewicht 115 kg, 20-kg-Schwungrad, Reibungsbremse, Poly-V-Riemen, Transportrollen, Maße 104 x 63 x 117 cm, Gewicht 53 kg.",
     "short_description": "Das meistverkaufte BH Duke H920 bringt Profi-Leistung ins eigene Zuhause und sorgt mit kraftvollem Schwungrad und flüssiger Kraftübertragung für intensive Pedalier-Momente.",
     "sku": "JOGA36S",
@@ -8858,7 +8858,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0193",
     "name": "Indoor-Cycling-Fahrrad BH Duke H920E mit Monitor",
-    "slug": "velo-indoor-cycling-bh-duke-h920e-moniteur",
+    "slug": "indoor-cycling-bh-duke-h920e-mit-monitor",
     "description": "Das BH Duke H920E mit Monitor ist der Bestseller unter den Indoor-Cycling-Fahrrädern und steht für Solidität, Zuverlässigkeit und das beste Fahrgefühl nahe einem Straßenrad. Der übergroße Stahlrahmen bietet Sicherheit und Stabilität, der LCD-Monitor hält Ihre Trainingsdaten fest, und die Speziallackierung schützt maximal vor Korrosion und Rost. Die Mikroverstellung erlaubt die optimale Sitzposition, der Sattel-Pedal-Abstand liegt bei 76–98 cm. Technische Daten: professionelle Nutzung, maximales Benutzergewicht 150 kg, 20-kg-Schwungrad, Reibungsbremse, Poly-V-Riemen, Triathlon-Lenker, Prostatasattel, horizontal und vertikal verstellbarer Lenker und Sattel, Transportrollen, Maße 104 x 63 x 117 cm, Gewicht 53 kg.",
     "short_description": "Der Bestseller unter den Indoor-Cycling-Fahrrädern: Das BH Duke H920E mit Monitor steht für Solidität, Zuverlässigkeit und ein straßenradnahes Fahrgefühl.",
     "sku": "HD33SWD",
@@ -8887,7 +8887,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0194",
     "name": "Indoor-Cycling-Fahrrad BH Stratos H9178B",
-    "slug": "velo-indoor-cycling-bh-stratos-h9178b",
+    "slug": "indoor-cycling-bh-stratos-h9178b",
     "description": "Die BH Stratos H9178B wurde entwickelt, um sich Ihren Zielen anzupassen und Ihre Leistung zu maximieren. Die verstärkte, robuste Struktur und das 22-kg-Schwungrad ermöglichen ein herausragendes Indoor-Trainingserlebnis, und das Mehrfachverstellsystem für Lenker und Sattel lässt sich für maximalen Komfort und Effizienz anpassen. Reibungsbremse und Notbremse erlauben intensive Einheiten bei hoher Sicherheit, ein Herzfrequenzempfänger überwacht den Puls, und der LCD-Monitor zeigt Kalorien, Distanz, Herzfrequenz, Zeit, Watt und Geschwindigkeit/U/min. Technische Daten: halbprofessionelle Nutzung, maximales Benutzergewicht 130 kg, Poly-V-Riemen, Triathlon-Lenker, gemischte Pedale, Flaschenhalter, Transportrollen, Maße 128 x 57 x 131 cm, Gewicht 63 kg.",
     "short_description": "Die BH Stratos H9178B passt sich Ihren Zielen an und bietet mit verstärkter Struktur und 22-kg-Schwungrad ein herausragendes Indoor-Trainingserlebnis.",
     "sku": "X91Y989",
@@ -8922,7 +8922,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0195",
     "name": "Indoor-Cycling-Fahrrad BH Khronos Basic II",
-    "slug": "velo-indoor-cycling-bh-khronos-basic-ii",
+    "slug": "indoor-cycling-bh-khronos-basic-ii",
     "description": "Das BH Khronos Basic II unterstützt Sie beim Abnehmen, beim Kraftaufbau und bei der Steigerung Ihrer Ausdauer und eignet sich für Einsteiger wie für Fortgeschrittene. Es ist für den regelmäßigen Heimgebrauch mit 3 bis 7 Stunden Training pro Woche ausgelegt und besitzt eine exklusive Designlinie für den Einstieg ins Indoor Cycling; die straßenradähnlichen Maße ermöglichen ein realitätsnahes Training. Die Reibungsbremse mit Notstopp sorgt für Sicherheit, der Poly-V-Riemen für eine kraftvolle und sehr leise, wartungsfreie Übertragung. Der einfach bedienbare LCD-Computer zeigt Dauer, Distanz, Kalorien und Geschwindigkeit, der ergonomisch vertikal verstellbare Lenker beugt Armermüdung vor, der mikroverstellbare Sattel bietet hohen Komfort, und Transportrollen sowie vier höhenverstellbare Stellfüße sorgen auf jeder Oberfläche für maximalen Halt. Maße 104 x 49 x 107 cm, Gewicht 32 kg, Schwungrad 20 kg, maximales Benutzergewicht 100 kg.",
     "short_description": "Das BH Khronos Basic II hilft beim Abnehmen, beim Kraftaufbau und bei der Steigerung der Ausdauer – für Einsteiger und Fortgeschrittene bei 3 bis 7 Stunden pro Woche.",
     "sku": "HO4W13O",
@@ -8955,7 +8955,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0196",
     "name": "Indoor-Cycling-Fahrrad BH Khronos",
-    "slug": "velo-indoor-cycling-bh-khronos",
+    "slug": "indoor-cycling-bh-khronos",
     "description": "Der BH Khronos ist ein Heimtrainer mit 20-kg-Schwungrad und leisem Poly-V-Riemenantrieb, der sich für den regelmäßigen Heimgebrauch mit 3 bis 7 Stunden pro Woche eignet. Das große Schwungrad sorgt für einen flüssigen, gleichmäßigen Pedalierlauf, der manuell mikroverstellbare Widerstandsregler erlaubt jederzeit eine Anpassung der Intensität, und die Notbremse stoppt das Schwungrad sofort. Der Poly-V-Riemen arbeitet leise und wartungsfrei, der LCD-Monitor zeigt Geschwindigkeit, Umdrehungen, verbrannte Kalorien, Distanz und Trainingszeit. Der robuste Stahlrahmen trägt Nutzer bis 105 kg, verstellbare Füße gewährleisten einen stabilen Stand, und Lenker sowie Sattel sind vertikal und horizontal verstellbar; der anatomische Sattel und der Triathlon-Lenker mit Fußriemen sorgen für Komfort und Sicherheit. Maße 104 x 52 x 119 cm, Gewicht 43 kg, Sattel-Pedal-Abstand 76–90 cm.",
     "short_description": "Der BH Khronos überzeugt mit 20-kg-Schwungrad und leisem Poly-V-Riemenantrieb und ist ein zuverlässiger Heimtrainer für regelmäßige Einheiten.",
     "sku": "URIPZW9",
@@ -8989,7 +8989,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0197",
     "name": "Indoor-Cycling-Fahrrad BH Vienna",
-    "slug": "velo-indoor-cycling-bh-vienna",
+    "slug": "indoor-cycling-bh-vienna",
     "description": "Das BH Vienna ist ein Trainingsfahrrad mit magnetischer Bremse und 20-kg-Schwungrad, das Ihre Trainingseinheiten angenehmer gestaltet und sich für Einsteiger wie für Sportler mit gewissem Niveau eignet. Das vordere Schwungrad ist auf anspruchsvolle Einheiten ausgelegt, der Poly-V-Riemen bietet eine größere Kontaktfläche als Keil- oder Flachriemen und ermöglicht einen besonders leisen, wartungsarmen Lauf. Sattel und Lenker sind mehrfach verstellbar, der Lenker vertikal, der Sattel horizontal und vertikal; Transportrollen erleichtern das Verschieben. Zur Ausstattung gehören Flaschenhalter, Schwungscheibenabdeckung, Triathlon-Lenker, gemischte Pedale, ein monochromer LCD-Monitor und telemetrische Pulsmessung (Brustgurt optional, nicht enthalten). Die Nutzung ist bis 20 Stunden pro Woche möglich, Maße 119 x 52 x 126 cm, Gewicht 38,5 kg, maximales Benutzergewicht 130 kg, Sattel-Pedal-Abstand 71–94 cm.",
     "short_description": "Das BH Vienna mit magnetischer Bremse und 20-kg-Schwungrad macht Trainingseinheiten angenehmer und eignet sich für Einsteiger ebenso wie für geübte Sportler.",
     "sku": "284786L",
@@ -9025,7 +9025,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0198",
     "name": "Indoor-Cycling-Fahrrad BH Tokyo",
-    "slug": "velo-indoor-cycling-bh-tokyo",
+    "slug": "indoor-cycling-bh-tokyo",
     "description": "Das BH Tokyo besitzt ein 20-kg-Schwungrad und ermöglicht hochintensive Trainingseinheiten zu Hause. Die magnetische Bremse ist wartungsfrei und sorgt mit verschiedenen Widerstandsstufen für ein leises, sanftes Pedalieren; die Intensität lässt sich individuell einstellen. Transportrollen erleichtern das Verschieben. Technische Daten: intensive Nutzung, maximales Benutzergewicht 130 kg, Widerstandssystem 20 kg, Magnetbremse, Poly-V-Riemen, Schwungscheibenabdeckung, Triathlon-Lenker, vertikal verstellbarer Lenker, horizontal und vertikal verstellbarer Sattel, gemischte Pedale, LCD-Monitor, telemetrische Herzfrequenzmessung (Gurt optional), Maße 119 x 52 x 126 cm, Gewicht 38,5 kg.",
     "short_description": "Das BH Tokyo mit 20-kg-Schwungrad ermöglicht hochintensive Trainingseinheiten zu Hause und arbeitet mit wartungsfreier Magnetbremse besonders leise.",
     "sku": "282CNN4",
@@ -9055,7 +9055,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-import-1787572439171-0199",
     "name": "Indoor-Cycling-Fahrrad BH SuperDuke Magnetic FTMS",
-    "slug": "velo-indoor-cycling-bh-superduke-magnetic-ftms",
+    "slug": "indoor-cycling-bh-superduke-magnetic-ftms",
     "description": "Das BH SuperDuke Magnetic FTMS ist für den professionellen Bereich konzipiert und bietet mit 16 magnetischen Widerstandsstufen, einem 20-kg-Schwungrad und einem maximalen Benutzergewicht von 150 kg robuste Profi-Ausstattung. Der Poly-V-Riemenantrieb arbeitet leiser und wartungsärmer als eine Kette, die kathodische Tauchlackierung bietet optimalen Korrosions- und Rostschutz, und der gelgepolsterte Sattel ist vertikal und horizontal mikroverstellbar. Eine magnetische Widerstandsregelung mit Notstopp, verstellbare Stützfüße, gemischte SPD-Trekking-Pedale, Transportrollen und zwei Flaschenhalter runden die Ausstattung ab. Der 5-Zoll-LCD-Monitor mit FTMS-Konnektivität zeigt Watt, Trainingszeit, Puls, Kalorien und Distanz und lässt sich in vier Ansichten umschalten; die Maße betragen 112 x 62 x 120 cm.",
     "short_description": "Das BH SuperDuke Magnetic FTMS ist für den professionellen Bereich konzipiert und bietet 16 magnetische Widerstandsstufen, 20-kg-Schwungrad und FTMS-Konnektivität.",
     "sku": "78WNUNM",

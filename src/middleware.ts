@@ -2,6 +2,35 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { verifyValue } from '@/lib/cookie-signing';
 
+// Old French product slugs from the imported catalogue -> new German slugs.
+// Keep in sync with the rename applied to the `products.slug` column.
+function germanProductSlug(slug: string): string {
+  let next = slug;
+  next = next.replace(/^hp-645a-toner-laserjet-authentique$/, 'hp-645a-toner-laserjet-original');
+  next = next.replace(/^cartouche-de-toner-noir-authentique-hp-37a$/, 'hp-37a-tonerpatrone-schwarz-original');
+  next = next.replace(/^imac-m1-24-pouces-8-go-ram-512-go-ssd$/, 'imac-m1-24-zoll-8gb-ram-512gb-ssd');
+  next = next.replace(/^hp-27-pouces-all-in-one-27$/, 'hp-27-zoll-all-in-one-27');
+  next = next.replace(/^macbook-pro-m5-14-pouces$/, 'macbook-pro-m5-14-zoll');
+  next = next.replace(/^macbook-air-m4-136-pouces$/, 'macbook-air-m4-13-6-zoll');
+  next = next.replace(/^macbook-air-m2-13-pouces$/, 'macbook-air-m2-13-zoll');
+  next = next.replace(/^macbook-air-m3-15-pouces$/, 'macbook-air-m3-15-zoll');
+  next = next.replace(/^tapis-de-course-pioneer-senior-mains-courantes$/, 'laufband-pioneer-senior-mit-handlaeufen');
+  next = next.replace(/^tapis-de-course-pliable-/, 'laufband-klappbar-');
+  next = next.replace(/^tapis-de-course-/, 'laufband-');
+  next = next.replace(/^velo-dappartement-pliable-/, 'heimtrainer-klappbar-');
+  next = next.replace(/^velo-dappartement-/, 'heimtrainer-');
+  next = next.replace(/^velo-indoor-cycling-bh-duke-h920e-moniteur$/, 'indoor-cycling-bh-duke-h920e-mit-monitor');
+  next = next.replace(/^velo-indoor-cycling-/, 'indoor-cycling-');
+  next = next.replace(/^velo-indoor-/, 'indoor-cycling-');
+  next = next.replace(/^machine-a-compter-/, 'banknotenzaehler-');
+  next = next.replace(/^cartouche-dencre-/, 'tintenpatrone-');
+  next = next.replace(/-pouces$/, '-zoll');
+  next = next.replace(/-pouces-/, '-zoll-');
+  next = next.replace(/-noir$/, '-schwarz');
+  next = next.replace(/-gris$/, '-grau');
+  return next;
+}
+
 /**
  * Check if the user has a valid admin session.
  *
@@ -89,6 +118,18 @@ const GERMAN_ADMIN_ROUTE_ALIASES: Record<string, string> = {
 export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
 
+  // ── /shop/<old-french-slug> → 308 to the German slug ─────
+  if (path.startsWith('/shop/')) {
+    const slug = decodeURIComponent(path.slice('/shop/'.length));
+    const nextSlug = germanProductSlug(slug);
+    if (nextSlug !== slug) {
+      const url = request.nextUrl.clone();
+      url.pathname = `/shop/${nextSlug}`;
+      return NextResponse.redirect(url, 308);
+    }
+    return NextResponse.next();
+  }
+
   // ── /admin → require admin role ──────────────────────────
   if (path.startsWith('/admin')) {
     if (!(await isAdminSession(request))) {
@@ -124,5 +165,5 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/admin/:path*', '/account/:path*'],
+  matcher: ['/admin/:path*', '/account/:path*', '/shop/:path*'],
 };
