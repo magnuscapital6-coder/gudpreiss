@@ -280,13 +280,13 @@ export default function CheckoutPage() {
     if (!authEmail.includes('@')) {
       const err = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
       setAuthError(err);
-      toast.warning(err, 'Email invalide');
+      toast.warning(err, 'Ungültige E-Mail');
       return;
     }
     if (!authPassword || authPassword.length < 6) {
       const err = 'Das Passwort muss mindestens 6 Zeichen enthalten.';
       setAuthError(err);
-      toast.warning(err, 'Mot de passe trop court');
+      toast.warning(err, 'Passwort zu kurz');
       return;
     }
 
@@ -348,13 +348,13 @@ export default function CheckoutPage() {
     if (!authEmail.includes('@')) {
       const err = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
       setAuthError(err);
-      toast.warning(err, 'Email invalide');
+      toast.warning(err, 'Ungültige E-Mail');
       return;
     }
     if (!authPassword) {
       const err = 'Bitte geben Sie Ihr Passwort ein.';
       setAuthError(err);
-      toast.warning(err, 'Mot de passe requis');
+      toast.warning(err, 'Passwort erforderlich');
       return;
     }
 
@@ -604,7 +604,7 @@ export default function CheckoutPage() {
                       <div className="flex items-center justify-between">
                         <h3 className="text-sm font-bold text-slate-900 dark:text-white">{t('checkout.bankTransfer')}</h3>
                         <span className="text-[10px] font-extrabold bg-emerald-600 text-white px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-                          Virement bancaire
+                          Banküberweisung
                         </span>
                       </div>
                       <p className="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
@@ -619,7 +619,7 @@ export default function CheckoutPage() {
                       <h3 className="text-xs font-extrabold uppercase tracking-wider text-emerald-400">
                         {t('checkout.bankDetails')}
                       </h3>
-                      <span className="text-[10px] text-slate-400 font-mono">SEPA Instant / Virement</span>
+                      <span className="text-[10px] text-slate-400 font-mono">SEPA Instant / Überweisung</span>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
@@ -648,7 +648,7 @@ export default function CheckoutPage() {
                           className="p-2 text-slate-400 hover:text-white bg-slate-900 rounded-lg transition text-[11px] flex items-center gap-1 font-sans cursor-pointer"
                         >
                           <Copy className="w-3.5 h-3.5" />
-                          <span>{copiedField === 'iban' ? 'Copié !' : 'Copier'}</span>
+                          <span>{copiedField === 'iban' ? 'Kopiert!' : 'Kopieren'}</span>
                         </button>
                       </div>
 
@@ -662,7 +662,7 @@ export default function CheckoutPage() {
                       <div className="bg-slate-950 p-3 rounded-xl border border-slate-800 flex items-center justify-between">
                         <div>
                           <div className="text-[10px] text-slate-400 uppercase font-sans font-bold">{t('checkout.paymentReference')}</div>
-                          <div className="font-bold text-amber-400 text-xs mt-0.5 font-sans">Attribuée à la validation</div>
+                          <div className="font-bold text-amber-400 text-xs mt-0.5 font-sans">Wird bei Bestätigung zugewiesen</div>
                         </div>
                       </div>
                     </div>
@@ -721,7 +721,7 @@ export default function CheckoutPage() {
                       <h3 className="text-xs font-bold text-slate-900 dark:text-white truncate">{item.product.name}</h3>
                       <p className="text-[11px] text-slate-500 dark:text-slate-400">Menge: {item.quantity}</p>
                     </div>
-                    <span className="text-xs font-bold text-slate-900 dark:text-white">{(price * item.quantity).toLocaleString('fr-FR')} €</span>
+                    <span className="text-xs font-bold text-slate-900 dark:text-white">{(price * item.quantity).toLocaleString('de-DE')} €</span>
                   </div>
                 );
               })}
@@ -730,7 +730,7 @@ export default function CheckoutPage() {
             <div className="space-y-1.5 text-xs text-slate-600 dark:text-slate-400 pt-3 border-t border-slate-100 dark:border-slate-800">
               <div className="flex justify-between">
                 <span>{t('cart.subtotal')}</span>
-                <span className="font-bold text-slate-900 dark:text-white">{subtotal.toLocaleString('fr-FR')} €</span>
+                <span className="font-bold text-slate-900 dark:text-white">{subtotal.toLocaleString('de-DE')} €</span>
               </div>
               {discount > 0 && (
                 <div className="flex justify-between text-emerald-800 dark:text-emerald-500 font-bold">
