@@ -196,7 +196,7 @@ export default function CreateProductPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Prix de vente (€) *</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Verkaufspreis (€) *</label>
             <input
               type="number"
               required
@@ -208,7 +208,7 @@ export default function CreateProductPage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Prix barré (€)</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Streichpreis (€)</label>
             <input
               type="number"
               placeholder="1199"
@@ -219,7 +219,7 @@ export default function CreateProductPage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Quantité en stock *</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Lagerbestand *</label>
             <input
               type="number"
               required
@@ -285,7 +285,7 @@ export default function CreateProductPage() {
           <textarea
             rows={6}
             required
-            placeholder="Spécifications techniques, fonctionnalités et contenu de la boîte..."
+            placeholder="Technische Daten, Funktionen und Lieferumfang..."
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             className="w-full px-4 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-white outline-none focus:border-blue-500"

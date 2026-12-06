@@ -43,7 +43,7 @@ export function MerchantFeedPreview({ xmlContent, onClose }: MerchantFeedPreview
                 Live Google Merchant Center XML Feed Preview
               </h2>
               <p className="text-xs text-slate-500">
-                Spécification RSS 2.0 avec espace de noms xmlns:g=&quot;http://base.google.com/ns/1.0&quot;
+                RSS-2.0-Spezifikation mit Namespace xmlns:g=&quot;http://base.google.com/ns/1.0&quot;
               </p>
             </div>
           </div>

@@ -85,13 +85,13 @@ export function optimizeBlogPostSEO(params: {
     score += 20;
     recommendations.push({
       type: 'success',
-      message: `Titre SEO parfait (${seoTitle.length} caractères / cible: 50-60).`,
+      message: `Perfekter SEO-Titel (${seoTitle.length} Zeichen / Ziel: 50-60).`,
     });
   } else {
     score += 10;
     recommendations.push({
       type: 'warning',
-      message: `Ajustez la longueur du titre SEO (${seoTitle.length} chars). Idéalement entre 50 et 60 caractères.`,
+      message: `Passen Sie die Länge des SEO-Titels an (${seoTitle.length} Zeichen). Ideal sind 50 bis 60 Zeichen.`,
     });
   }
 
@@ -100,13 +100,13 @@ export function optimizeBlogPostSEO(params: {
     score += 20;
     recommendations.push({
       type: 'success',
-      message: `Méta description idéale (${seoDesc.length} caractères / cible: 140-160).`,
+      message: `Ideale Meta-Beschreibung (${seoDesc.length} Zeichen / Ziel: 140-160).`,
     });
   } else {
     score += 10;
     recommendations.push({
       type: 'warning',
-      message: `La méta description fait ${seoDesc.length} chars. La longueur optimale est de 140-160 caractères.`,
+      message: `Die Meta-Beschreibung hat ${seoDesc.length} Zeichen. Optimal sind 140-160 Zeichen.`,
     });
   }
 
@@ -115,7 +115,7 @@ export function optimizeBlogPostSEO(params: {
     score += 25;
     recommendations.push({
       type: 'success',
-      message: `Contenu bien développé (${wordCount} mots). Bon pour le référencement Google.`,
+      message: `Inhalt gut ausgebaut (${wordCount} Wörter). Gut für die Google-Sichtbarkeit.`,
     });
   } else if (wordCount >= 250) {
     score += 15;
@@ -127,7 +127,7 @@ export function optimizeBlogPostSEO(params: {
     score += 5;
     recommendations.push({
       type: 'error',
-      message: `Texte trop court (${wordCount} mots). Rédigez au moins 300 mots pour éviter le contenu maigre (thin content).`,
+      message: `Text zu kurz (${wordCount} Wörter). Schreiben Sie mindestens 300 Wörter, um Thin Content zu vermeiden.`,
     });
   }
 

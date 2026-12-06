@@ -171,7 +171,7 @@ export default function EditProductPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Prix de vente (€) *</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Verkaufspreis (€) *</label>
             <input
               type="number"
               required
@@ -182,7 +182,7 @@ export default function EditProductPage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Prix barré (€)</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Streichpreis (€)</label>
             <input
               type="number"
               value={compareAtPrice}
@@ -192,7 +192,7 @@ export default function EditProductPage() {
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-600 mb-1">Quantité en stock *</label>
+            <label className="block text-xs font-bold text-slate-600 mb-1">Lagerbestand *</label>
             <input
               type="number"
               required

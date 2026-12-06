@@ -239,7 +239,7 @@ export async function sendEmail({
   });
 
   if (preferredTransport === 'none') {
-    const errMsg = 'Aucun service email configuré (ni SMTP_HOST/USER/PASSWORD, ni RESEND_API_KEY valide).';
+    const errMsg = 'Kein E-Mail-Dienst konfiguriert (weder SMTP_HOST/USER/PASSWORD noch gültiger RESEND_API_KEY).';
     console.warn(`[Mailer] ⚠️ ${errMsg}`);
     await recordEmailResult(logId, {
       status: 'failed',
@@ -271,7 +271,7 @@ export async function sendEmail({
       return { success: true, messageId: info.messageId, transport: 'smtp' };
     } catch (smtpErr: any) {
       const smtpErrMsg = smtpErr?.message || String(smtpErr);
-      console.error(`[Mailer] ❌ [SMTP] Échec de l'envoi (${emailType}):`, smtpErrMsg);
+      console.error(`[Mailer] ❌ [SMTP] Versand fehlgeschlagen (${emailType}):`, smtpErrMsg);
 
       // If Resend is available, attempt fallback
       if (config.resend.isConfigured) {
@@ -350,7 +350,7 @@ export async function sendOrderConfirmationEmail(
   options?: { force?: boolean }
 ): Promise<boolean> {
   if (!order.customer_email || !order.customer_email.includes('@')) {
-    console.warn(`[Mailer] ⚠️ Email client invalide pour la commande #${order.order_number}`);
+    console.warn(`[Mailer] ⚠️ Ungültige Kunden-E-Mail für Bestellung #${order.order_number}`);
     return false;
   }
 
@@ -404,7 +404,7 @@ export async function sendOrderAdminNotificationEmail(
   const adminRecipients = config.adminEmails;
 
   if (!adminRecipients.length) {
-    console.warn(`[Mailer] ⚠️ Aucun email administrateur configuré pour la commande #${order.order_number}`);
+    console.warn(`[Mailer] ⚠️ Keine Administrator-E-Mail für Bestellung #${order.order_number} konfiguriert`);
     return false;
   }
 

@@ -82,7 +82,7 @@ export default function AdminAutoArticleGeneratorPage() {
           articlesPerProductPerDay: config.articlesPerProductPerDay,
         }),
       });
-      setGenerationMessage('Configuration enregistrée avec succès !');
+      setGenerationMessage('Konfiguration erfolgreich gespeichert!');
       setTimeout(() => setGenerationMessage(null), 3000);
     } catch (err) {
       console.error(err);
@@ -107,16 +107,16 @@ export default function AdminAutoArticleGeneratorPage() {
       const data = await res.json();
       if (data.success) {
         setGenerationMessage(
-          `Succès ! ${data.summary?.articlesCreated || 0} article(s) généré(s) et publié(s) sur ${
+          `Erfolg! ${data.summary?.articlesCreated || 0} Artikel erstellt und veröffentlicht für ${
             data.summary?.productsProcessed || 0
-          } produit(s).`
+          } Produkt(e).`
         );
         await loadData();
       } else {
-        setGenerationMessage(`Attention : ${data.summary?.errors?.join(', ') || 'Erreur inconnue'}`);
+        setGenerationMessage(`Attention : ${data.summary?.errors?.join(', ') || 'Unbekannter Fehler'}`);
       }
     } catch (err: any) {
-      setGenerationMessage(`Erreur de connexion : ${err.message || err}`);
+      setGenerationMessage(`Verbindungsfehler: ${err.message || err}`);
     } finally {
       setIsGeneratingBatch(false);
       setTimeout(() => setGenerationMessage(null), 6000);
@@ -136,15 +136,15 @@ export default function AdminAutoArticleGeneratorPage() {
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs font-bold">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>RÉDACTION &amp; PUBLICATION AUTO SEO 24/7</span>
+            <span>AUTOMATISCHE SEO-ARTIKEL 24/7</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-            Générateur Automatique d&apos;Articles par Produit
+            Automatischer Artikel-Generator pro Produkt
           </h1>
           <p className="text-xs text-slate-400 max-w-2xl leading-relaxed">
-            Rédige et publie automatiquement <strong>1 à 2 articles par jour pour chaque produit</strong> du site.
-            Articles optimisés SEO avec langage naturel, structuration H1/H2/H3, tableaux comparatifs, FAQs et maillage
-            interne direct vers la boutique.
+            Erstellt und veröffentlicht automatisch <strong>1 bis 2 Artikel pro Tag für jedes Produkt</strong> des Shops.
+            SEO-optimierte Artikel mit natürlicher Sprache, H1/H2/H3-Struktur, Vergleichstabellen, FAQs und
+            interner Verlinkung direkt zum Shop.
           </p>
         </div>
 
@@ -157,12 +157,12 @@ export default function AdminAutoArticleGeneratorPage() {
             {isGeneratingBatch ? (
               <>
                 <RefreshCw className="w-4 h-4 animate-spin" />
-                <span>Génération des Articles...</span>
+                <span>Artikel werden generiert...</span>
               </>
             ) : (
               <>
                 <Play className="w-4 h-4 fill-white" />
-                <span>Lancer la Génération Auto Maintenant</span>
+                <span>Automatische Generierung jetzt starten</span>
               </>
             )}
           </button>
@@ -290,7 +290,7 @@ export default function AdminAutoArticleGeneratorPage() {
               Couverture des Produits du Catalogue ({analytics.totalProducts})
             </h2>
             <p className="text-xs text-slate-500">
-              Statut des articles générés automatiquement pour chaque produit du magasin.
+              Status der automatisch generierten Artikel für jedes Produkt des Shops.
             </p>
           </div>
 
@@ -308,7 +308,7 @@ export default function AdminAutoArticleGeneratorPage() {
 
         {isLoading ? (
           <div className="p-12 text-center text-xs text-slate-500 font-bold animate-pulse">
-            Chargement des produits et articles...
+            Produkte und Artikel werden geladen...
           </div>
         ) : (
           <div className="overflow-x-auto">
@@ -352,7 +352,7 @@ export default function AdminAutoArticleGeneratorPage() {
                           )}
                         </div>
                       ) : (
-                        <span className="text-slate-400 text-[11px]">Aucun article rédigé</span>
+                        <span className="text-slate-400 text-[11px]">Noch keine Artikel verfasst</span>
                       )}
                     </td>
                     <td className="py-3.5 px-4 text-right">

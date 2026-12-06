@@ -91,8 +91,8 @@ export async function POST(req: NextRequest) {
       success: true,
       ticketId,
       isRealEmailSent,
-      message: `Demande transmise avec succès à ${recipientEmail}`,
-      confirmationClientText: `Votre demande a bien été transmise à notre équipe sous l'adresse ${recipientEmail}. Elle contient toutes les informations que vous nous avez fournies afin de faciliter son traitement.`,
+      message: `Anfrage erfolgreich an ${recipientEmail} übermittelt`,
+      confirmationClientText: `Ihre Anfrage wurde unter der Adresse ${recipientEmail} an unser Team weitergeleitet. Sie enthält alle von Ihnen bereitgestellten Informationen, um die Bearbeitung zu erleichtern.`,
     });
   } catch (error) {
     console.error('[Gupreiss Send Email API Error]:', error);

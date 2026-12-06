@@ -97,21 +97,21 @@ function RegisterForm() {
           <div>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 rounded-full text-xs font-black text-emerald-700 dark:text-emerald-300 mb-3 shadow-xs">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
-              <span>DÉJÀ CONNECTÉ / BEREITS ANGEMELDET</span>
+              <span>BEREITS ANGEMELDET</span>
             </div>
             <h2 className="text-xl font-black text-slate-900 dark:text-white tracking-tight">
-              Vous êtes déjà connecté !
+              Sie sind bereits angemeldet!
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
-              Connecté en tant que <strong className="text-slate-900 dark:text-slate-200 font-bold">{user.full_name || user.email}</strong>{' '}
+              Angemeldet als <strong className="text-slate-900 dark:text-slate-200 font-bold">{user.full_name || user.email}</strong>{' '}
               <span className="inline-block px-2 py-0.5 ml-1 bg-slate-100 dark:bg-slate-800 rounded text-[10px] font-extrabold uppercase text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
-                {user.role === 'admin' || isAdmin ? 'Administrateur' : 'Client'}
+                {user.role === 'admin' || isAdmin ? 'Administrator' : 'Kunde'}
               </span>
             </p>
           </div>
 
           <div className="p-4 bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl flex items-center justify-between text-xs">
-            <span className="text-slate-600 dark:text-slate-400 font-bold">Redirection vers votre tableau de bord...</span>
+            <span className="text-slate-600 dark:text-slate-400 font-bold">Weiterleitung zum Dashboard...</span>
             <div className="w-4 h-4 border-2 border-emerald-600 border-t-transparent rounded-full animate-spin" />
           </div>
 
@@ -119,7 +119,7 @@ function RegisterForm() {
             onClick={() => { window.location.href = targetUrl; }}
             className="w-full py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/30 transition cursor-pointer"
           >
-            <span>Accéder au tableau de bord maintenant</span>
+            <span>Jetzt zum Dashboard</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>

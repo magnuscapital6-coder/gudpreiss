@@ -975,31 +975,31 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 30,
-            "name": "Jaune",
+            "name": "Gelb",
             "slug": "jaune",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -1069,13 +1069,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
@@ -1095,19 +1095,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 104,
-            "name": "12 Go + 256 Go",
+            "name": "12 GB + 256 GB",
             "slug": "12-go-256-go",
             "default": true
           },
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": false
           }
@@ -1147,13 +1147,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
@@ -1165,7 +1165,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 99,
-            "name": "Violet",
+            "name": "Violett",
             "slug": "violet",
             "default": false
           }
@@ -1173,19 +1173,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 104,
-            "name": "12 Go + 256 Go",
+            "name": "12 GB + 256 GB",
             "slug": "12-go-256-go",
             "default": true
           },
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": false
           }
@@ -1254,25 +1254,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 125,
-            "name": "Or",
+            "name": "Gold",
             "slug": "or",
             "default": false
           }
@@ -1280,13 +1280,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -1387,31 +1387,31 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 30,
-            "name": "Jaune",
+            "name": "Gelb",
             "slug": "jaune",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -1450,13 +1450,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -1464,7 +1464,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -1572,13 +1572,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 61,
-            "name": "Vert",
+            "name": "Grün",
             "slug": "vert",
             "default": true
           }
@@ -1586,13 +1586,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": true
           }
@@ -1696,13 +1696,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 30,
-            "name": "Jaune",
+            "name": "Gelb",
             "slug": "jaune",
             "default": true
           }
@@ -1742,13 +1742,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -1756,13 +1756,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -1801,13 +1801,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -1815,13 +1815,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 33,
-            "name": "16 Go + 1 TB SSD",
+            "name": "16 GB + 1 TB SSD",
             "slug": "16-go-1-tb-ssd",
             "default": true
           }
@@ -2014,13 +2014,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           },
@@ -2034,13 +2034,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -2113,13 +2113,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           }
@@ -2127,7 +2127,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -2139,13 +2139,13 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 33,
-            "name": "16 Go + 1 TB SSD",
+            "name": "16 GB + 1 TB SSD",
             "slug": "16-go-1-tb-ssd",
             "default": false
           },
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": false
           }
@@ -2184,19 +2184,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2236,19 +2236,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 44,
-            "name": "Argent",
+            "name": "Silber",
             "slug": "argent",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2256,13 +2256,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": true
           }
@@ -2333,19 +2333,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2353,13 +2353,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": true
           }
@@ -2398,7 +2398,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
@@ -2410,7 +2410,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2418,13 +2418,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 63,
-            "name": "8 Go + 256 Go",
+            "name": "8 GB + 256 GB",
             "slug": "8-go-256-go",
             "default": true
           }
@@ -2489,7 +2489,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
@@ -2501,7 +2501,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 125,
-            "name": "Or",
+            "name": "Gold",
             "slug": "or",
             "default": false
           }
@@ -2509,13 +2509,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -2586,13 +2586,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           },
@@ -2606,13 +2606,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": true
           }
@@ -2651,19 +2651,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           },
           {
             "id": 61,
-            "name": "Vert",
+            "name": "Grün",
             "slug": "vert",
             "default": false
           }
@@ -2671,13 +2671,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -2714,19 +2714,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2734,19 +2734,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           },
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": false
           }
@@ -2783,19 +2783,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2803,13 +2803,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 63,
-            "name": "8 Go + 256 Go",
+            "name": "8 GB + 256 GB",
             "slug": "8-go-256-go",
             "default": true
           }
@@ -2848,19 +2848,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -2868,13 +2868,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -2911,19 +2911,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -2931,13 +2931,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -2974,19 +2974,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           },
           {
             "id": 61,
-            "name": "Vert",
+            "name": "Grün",
             "slug": "vert",
             "default": false
           }
@@ -2994,13 +2994,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -3037,25 +3037,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 125,
-            "name": "Or",
+            "name": "Gold",
             "slug": "or",
             "default": false
           }
@@ -3063,13 +3063,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 104,
-            "name": "12 Go + 256 Go",
+            "name": "12 GB + 256 GB",
             "slug": "12-go-256-go",
             "default": true
           }
@@ -3109,25 +3109,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": false
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -3135,13 +3135,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -3181,13 +3181,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           },
@@ -3199,7 +3199,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -3207,13 +3207,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": true
           }
@@ -3253,13 +3253,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -3267,13 +3267,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 67,
-            "name": "16 Go + 512 Go",
+            "name": "16 GB + 512 GB",
             "slug": "16-go-512-go",
             "default": true
           }
@@ -3310,19 +3310,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           },
           {
             "id": 125,
-            "name": "Or",
+            "name": "Gold",
             "slug": "or",
             "default": false
           }
@@ -3330,13 +3330,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -3373,19 +3373,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           },
           {
             "id": 61,
-            "name": "Vert",
+            "name": "Grün",
             "slug": "vert",
             "default": false
           }
@@ -3393,7 +3393,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -3436,13 +3436,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -3450,13 +3450,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 107,
-            "name": "6 Go + 128 Go",
+            "name": "6 GB + 128 GB",
             "slug": "6-go-128-go",
             "default": true
           }
@@ -3493,13 +3493,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -3507,13 +3507,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 63,
-            "name": "8 Go + 256 Go",
+            "name": "8 GB + 256 GB",
             "slug": "8-go-256-go",
             "default": true
           }
@@ -3550,19 +3550,19 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": false
           }
@@ -3570,13 +3570,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 120,
-            "name": "12 Go + 1 To",
+            "name": "12 GB + 1 TB",
             "slug": "12-go-1-to",
             "default": true
           }
@@ -3617,13 +3617,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 44,
-            "name": "Argent",
+            "name": "Silber",
             "slug": "argent",
             "default": true
           }
@@ -3631,25 +3631,25 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           },
           {
             "id": 37,
-            "name": "32 Go + 512 Go SSD",
+            "name": "32 GB + 512 GB SSD",
             "slug": "32-go-512-go-ssd",
             "default": false
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -3716,13 +3716,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -3730,13 +3730,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -3773,25 +3773,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -3799,13 +3799,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 25,
-            "name": "8 Go + 512 Go",
+            "name": "8 GB + 512 GB",
             "slug": "8-go-512-go",
             "default": true
           }
@@ -3842,25 +3842,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 69,
-            "name": "Blanc",
+            "name": "Weiß",
             "slug": "blanc",
             "default": true
           },
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           }
@@ -3868,13 +3868,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 62,
-            "name": "12 Go + 512 Go",
+            "name": "12 GB + 512 GB",
             "slug": "12-go-512-go",
             "default": true
           }
@@ -3913,13 +3913,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -3927,13 +3927,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 33,
-            "name": "16 Go + 1 TB SSD",
+            "name": "16 GB + 1 TB SSD",
             "slug": "16-go-1-tb-ssd",
             "default": true
           }
@@ -4005,13 +4005,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -4019,13 +4019,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -4185,13 +4185,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -4199,13 +4199,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 141,
-            "name": "24 Go + 1 To SSD",
+            "name": "24 GB + 1 TB SSD",
             "slug": "24-go-1-to-ssd",
             "default": true
           }
@@ -4372,31 +4372,31 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 30,
-            "name": "Jaune",
+            "name": "Gelb",
             "slug": "jaune",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -4436,31 +4436,31 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 29,
-            "name": "Bleu",
+            "name": "Blau",
             "slug": "bleu",
             "default": true
           },
           {
             "id": 30,
-            "name": "Jaune",
+            "name": "Gelb",
             "slug": "jaune",
             "default": false
           },
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": false
           },
           {
             "id": 31,
-            "name": "Rouge",
+            "name": "Rot",
             "slug": "rouge",
             "default": false
           }
@@ -4499,13 +4499,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -4513,13 +4513,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -4559,13 +4559,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -4573,13 +4573,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 33,
-            "name": "16 Go + 1 TB SSD",
+            "name": "16 GB + 1 TB SSD",
             "slug": "16-go-1-tb-ssd",
             "default": true
           }
@@ -4766,13 +4766,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 26,
-            "name": "Noir",
+            "name": "Schwarz",
             "slug": "noir",
             "default": true
           }
@@ -4780,13 +4780,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -4825,13 +4825,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -4839,19 +4839,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -4891,13 +4891,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -4905,19 +4905,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -4956,13 +4956,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -4970,13 +4970,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           }
@@ -5017,13 +5017,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5031,19 +5031,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -5083,13 +5083,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5097,13 +5097,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           }
@@ -5144,13 +5144,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5158,13 +5158,13 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": true
           }
@@ -5204,13 +5204,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5218,19 +5218,19 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": false
           },
           {
             "id": 25,
-            "name": "8 Go + 512 Go",
+            "name": "8 GB + 512 GB",
             "slug": "8-go-512-go",
             "default": true
           }
@@ -5268,13 +5268,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5282,7 +5282,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -5294,7 +5294,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 35,
-            "name": "16 Go + 512 Go SSD",
+            "name": "16 GB + 512 GB SSD",
             "slug": "16-go-512-go-ssd",
             "default": true
           }
@@ -5331,13 +5331,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5345,7 +5345,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -5357,7 +5357,7 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -5394,13 +5394,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5408,7 +5408,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -5420,13 +5420,13 @@ export const INITIAL_PRODUCTS: Product[] = [
           },
           {
             "id": 142,
-            "name": "8 Go + 256 Go SSD",
+            "name": "8 GB + 256 GB SSD",
             "slug": "8-go-256-go-ssd",
             "default": false
           },
           {
             "id": 36,
-            "name": "8 Go + 512 Go SSD",
+            "name": "8 GB + 512 GB SSD",
             "slug": "8-go-512-go-ssd",
             "default": false
           }
@@ -5465,13 +5465,13 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 1,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": "pa_couleur",
         "has_variations": true,
         "terms": [
           {
             "id": 24,
-            "name": "Gris",
+            "name": "Grau",
             "slug": "gris",
             "default": true
           }
@@ -5479,7 +5479,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       },
       {
         "id": 2,
-        "name": "Capacité",
+        "name": "Kapazität",
         "taxonomy": "pa_capacite",
         "has_variations": true,
         "terms": [
@@ -7254,7 +7254,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 0,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": null,
         "has_variations": true,
         "terms": []
@@ -7425,7 +7425,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 0,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": null,
         "has_variations": true,
         "terms": []
@@ -7566,7 +7566,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     "specifications": [
       {
         "id": 0,
-        "name": "Couleur",
+        "name": "Farbe",
         "taxonomy": null,
         "has_variations": true,
         "terms": []

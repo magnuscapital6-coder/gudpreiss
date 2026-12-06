@@ -278,13 +278,13 @@ export default function CheckoutPage() {
     setAuthError('');
 
     if (!authEmail.includes('@')) {
-      const err = 'Veuillez saisir une adresse email valide.';
+      const err = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
       setAuthError(err);
       toast.warning(err, 'Email invalide');
       return;
     }
     if (!authPassword || authPassword.length < 6) {
-      const err = 'Le mot de passe doit contenir au moins 6 caractères.';
+      const err = 'Das Passwort muss mindestens 6 Zeichen enthalten.';
       setAuthError(err);
       toast.warning(err, 'Mot de passe trop court');
       return;
@@ -322,17 +322,17 @@ export default function CheckoutPage() {
         if (orderRes.success) {
           setShowAuthModal(false);
         } else {
-          setAuthError(orderRes.error || 'Erreur lors de la validation de la commande.');
+          setAuthError(orderRes.error || 'Fehler bei der Bestellbestätigung.');
         }
       } else {
-        const err = regRes.error || "Échec de l'inscription. Veuillez réessayer.";
+        const err = regRes.error || 'Registrierung fehlgeschlagen. Bitte versuchen Sie es erneut.';
         setAuthError(err);
-        toast.error(err, 'Inscription échouée');
+        toast.error(err, 'Registrierung fehlgeschlagen');
       }
     } catch {
-      const err = 'Une erreur inattendue est survenue.';
+      const err = 'Ein unerwarteter Fehler ist aufgetreten.';
       setAuthError(err);
-      toast.error(err, 'Erreur');
+      toast.error(err, 'Fehler');
     } finally {
       setAuthSubmitting(false);
     }
@@ -346,13 +346,13 @@ export default function CheckoutPage() {
     setAuthError('');
 
     if (!authEmail.includes('@')) {
-      const err = 'Veuillez saisir une adresse email valide.';
+      const err = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
       setAuthError(err);
       toast.warning(err, 'Email invalide');
       return;
     }
     if (!authPassword) {
-      const err = 'Veuillez saisir votre mot de passe.';
+      const err = 'Bitte geben Sie Ihr Passwort ein.';
       setAuthError(err);
       toast.warning(err, 'Mot de passe requis');
       return;
@@ -383,17 +383,17 @@ export default function CheckoutPage() {
         if (orderRes.success) {
           setShowAuthModal(false);
         } else {
-          setAuthError(orderRes.error || 'Erreur lors de la validation de la commande.');
+          setAuthError(orderRes.error || 'Fehler bei der Bestellbestätigung.');
         }
       } else {
         const err = loginRes.error || 'Identifiants invalides.';
         setAuthError(err);
-        toast.error(err, 'Connexion échouée');
+        toast.error(err, 'Anmeldung fehlgeschlagen');
       }
     } catch {
-      const err = 'Une erreur inattendue est survenue.';
+      const err = 'Ein unerwarteter Fehler ist aufgetreten.';
       setAuthError(err);
-      toast.error(err, 'Erreur');
+      toast.error(err, 'Fehler');
     } finally {
       setAuthSubmitting(false);
     }
@@ -487,7 +487,7 @@ export default function CheckoutPage() {
                     type="button"
                     onClick={() => {
                       if (!email || !phone) {
-                        toast.warning('Veuillez remplir votre email et votre numéro de téléphone.', 'Coordonnées requises');
+                        toast.warning('Bitte geben Sie Ihre E-Mail-Adresse und Telefonnummer an.', 'Kontaktdaten erforderlich');
                         return;
                       }
                       setStep(2);
@@ -541,7 +541,7 @@ export default function CheckoutPage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">Région / Land</label>
+                      <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">Region / Bundesland</label>
                       <input
                         type="text"
                         placeholder="Berlin / Bayern"
@@ -574,7 +574,7 @@ export default function CheckoutPage() {
                       type="button"
                       onClick={() => {
                         if (!fullName || !addressLine1 || !city || !postalCode) {
-                          toast.warning('Veuillez remplir tous les champs obligatoires de livraison.', 'Adresse incomplète');
+                          toast.warning('Bitte füllen Sie alle Pflichtfelder der Lieferadresse aus.', 'Adresse unvollständig');
                           return;
                         }
                         setStep(3);
@@ -719,7 +719,7 @@ export default function CheckoutPage() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <h3 className="text-xs font-bold text-slate-900 dark:text-white truncate">{item.product.name}</h3>
-                      <p className="text-[11px] text-slate-500 dark:text-slate-400">Quantité: {item.quantity}</p>
+                      <p className="text-[11px] text-slate-500 dark:text-slate-400">Menge: {item.quantity}</p>
                     </div>
                     <span className="text-xs font-bold text-slate-900 dark:text-white">{(price * item.quantity).toLocaleString('fr-FR')} €</span>
                   </div>
@@ -740,7 +740,7 @@ export default function CheckoutPage() {
               )}
               <div className="flex justify-between">
                 <span>{t('cart.shipping')}</span>
-                <span>{shipping === 0 ? <span className="text-emerald-800 dark:text-emerald-500 font-bold">GRATUIT</span> : `${shipping} €`}</span>
+                <span>{shipping === 0 ? <span className="text-emerald-800 dark:text-emerald-500 font-bold">GRATIS</span> : `${shipping} €`}</span>
               </div>
               <div className="flex justify-between">
                 <span>{t('cart.tax')}</span>
@@ -765,16 +765,16 @@ export default function CheckoutPage() {
                   </div>
                   <div>
                     <h3 className="text-base font-extrabold text-slate-900 dark:text-white">
-                      Finalisation de votre commande
+                      Bestellung abschließen
                     </h3>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                      Un compte est requis pour confirmer et suivre votre commande
+                      Ein Konto ist erforderlich, um Ihre Bestellung zu bestätigen und zu verfolgen.
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Tabs: Inscription vs Connexion */}
+              {/* Tabs: Registrierung vs. Anmeldung */}
               <div className="flex p-1 bg-slate-100 dark:bg-slate-800 rounded-xl text-xs font-bold">
                 <button
                   type="button"
@@ -789,7 +789,7 @@ export default function CheckoutPage() {
                   }`}
                 >
                   <UserPlus className="w-3.5 h-3.5" />
-                  <span>Créer un compte</span>
+                  <span>Konto erstellen</span>
                 </button>
                 <button
                   type="button"
@@ -804,7 +804,7 @@ export default function CheckoutPage() {
                   }`}
                 >
                   <LogIn className="w-3.5 h-3.5" />
-                  <span>J&apos;ai déjà un compte</span>
+                  <span>Ich habe bereits ein Konto</span>
                 </button>
               </div>
 
@@ -821,12 +821,12 @@ export default function CheckoutPage() {
                 <form onSubmit={handleRegisterAndOrder} className="space-y-4">
                   <div>
                     <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">
-                      Nom complet *
+                      Vollständiger Name *
                     </label>
                     <input
                       type="text"
                       required
-                      placeholder="Jean Dupont"
+                      placeholder="Max Mustermann"
                       value={authFullName || fullName}
                       onChange={(e) => setAuthFullName(e.target.value)}
                       className="w-full px-4 py-2.5 text-xs bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl focus:border-emerald-500 outline-none text-slate-900 dark:text-white"
@@ -835,12 +835,12 @@ export default function CheckoutPage() {
 
                   <div>
                     <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">
-                      Adresse Email *
+                      E-Mail-Adresse *
                     </label>
                     <input
                       type="email"
                       required
-                      placeholder="exemple@email.com"
+                      placeholder="beispiel@email.de"
                       value={authEmail || email}
                       onChange={(e) => setAuthEmail(e.target.value)}
                       className="w-full px-4 py-2.5 text-xs bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl focus:border-emerald-500 outline-none text-slate-900 dark:text-white"
@@ -849,13 +849,13 @@ export default function CheckoutPage() {
 
                   <div>
                     <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">
-                      Choisissez un mot de passe *
+                      Passwort wählen *
                     </label>
                     <div className="relative">
                       <input
                         type={showAuthPassword ? 'text' : 'password'}
                         required
-                        placeholder="Min. 6 caractères"
+                        placeholder="Mind. 6 Zeichen"
                         value={authPassword}
                         onChange={(e) => setAuthPassword(e.target.value)}
                         className="w-full px-4 py-2.5 pr-10 text-xs bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl focus:border-emerald-500 outline-none text-slate-900 dark:text-white"
@@ -871,7 +871,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                    En créant votre compte, votre commande sera validée et l&apos;email de confirmation vous sera immédiatement envoyé.
+                    Mit der Erstellung Ihres Kontos wird Ihre Bestellung bestätigt und die Bestätigungs-E-Mail sofort versendet.
                   </p>
 
                   <button
@@ -882,11 +882,11 @@ export default function CheckoutPage() {
                     {authSubmitting || isSubmitting ? (
                       <div className="flex items-center gap-2">
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Création du compte et validation de la commande...</span>
+                        <span>Konto wird erstellt und Bestellung bestätigt…</span>
                       </div>
                     ) : (
                       <>
-                        <span>Créer mon compte et valider ma commande ({total.toFixed(2)} €)</span>
+                        <span>Konto erstellen und Bestellung bestätigen ({total.toFixed(2)} €)</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -899,12 +899,12 @@ export default function CheckoutPage() {
                 <form onSubmit={handleLoginAndOrder} className="space-y-4">
                   <div>
                     <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">
-                      Adresse Email *
+                      E-Mail-Adresse *
                     </label>
                     <input
                       type="email"
                       required
-                      placeholder="exemple@email.com"
+                      placeholder="beispiel@email.de"
                       value={authEmail || email}
                       onChange={(e) => setAuthEmail(e.target.value)}
                       className="w-full px-4 py-2.5 text-xs bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl focus:border-emerald-500 outline-none text-slate-900 dark:text-white"
@@ -913,13 +913,13 @@ export default function CheckoutPage() {
 
                   <div>
                     <label className="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1">
-                      Mot de passe *
+                      Passwort *
                     </label>
                     <div className="relative">
                       <input
                         type={showAuthPassword ? 'text' : 'password'}
                         required
-                        placeholder="Votre mot de passe"
+                        placeholder="Ihr Passwort"
                         value={authPassword}
                         onChange={(e) => setAuthPassword(e.target.value)}
                         className="w-full px-4 py-2.5 pr-10 text-xs bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl focus:border-emerald-500 outline-none text-slate-900 dark:text-white"
@@ -942,11 +942,11 @@ export default function CheckoutPage() {
                     {authSubmitting || isSubmitting ? (
                       <div className="flex items-center gap-2">
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Connexion et validation de la commande...</span>
+                        <span>Anmeldung und Bestellbestätigung…</span>
                       </div>
                     ) : (
                       <>
-                        <span>Se connecter et valider ma commande ({total.toFixed(2)} €)</span>
+                        <span>Anmelden und Bestellung bestätigen ({total.toFixed(2)} €)</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -960,7 +960,7 @@ export default function CheckoutPage() {
                   onClick={() => setShowAuthModal(false)}
                   className="text-xs font-bold text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
                 >
-                  Fermer
+                  Schließen
                 </button>
               </div>
             </div>

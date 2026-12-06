@@ -37,7 +37,7 @@ export default function GlobalError({ error, reset }: { error: Error & { digest?
             className="flex-1 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-emerald-900/30 transition cursor-pointer"
           >
             <RefreshCw className="w-4 h-4" />
-            <span>Erneut versuchen / Réessayer</span>
+            <span>Erneut versuchen</span>
           </button>
           <Link
             href="/"

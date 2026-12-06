@@ -150,7 +150,7 @@ export async function createOrderServerAction(orderPayload: {
       // createOrder surfaces Supabase failures instead of pretending the order
       // was stored: returning a failure here keeps the customer from receiving an
       // order number for an order that does not exist.
-      console.error('[Order Action] ❌ Échec de persistance de la commande:', err);
+      console.error('[Order Action] ❌ Bestellung konnte nicht gespeichert werden:', err);
       return {
         success: false,
         error: 'Die Bestellung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.',
@@ -172,15 +172,15 @@ export async function createOrderServerAction(orderPayload: {
       emailResults.admin = adminRes.status === 'fulfilled' && adminRes.value;
 
       if (customerRes.status === 'rejected') {
-        console.error(`[Order Action] ❌ Erreur envoi email client pour #${order.order_number}:`, customerRes.reason);
+        console.error(`[Order Action] ❌ Fehler beim Senden der Kunden-E-Mail für #${order.order_number}:`, customerRes.reason);
       } else {
-        console.log(`[Order Action] Email client pour #${order.order_number}:`, emailResults.customer ? 'Envoyé' : 'Échec');
+        console.log(`[Order Action] Kunden-E-Mail für #${order.order_number}:`, emailResults.customer ? 'Gesendet' : 'Fehlgeschlagen');
       }
 
       if (adminRes.status === 'rejected') {
-        console.error(`[Order Action] ❌ Erreur envoi email admin pour #${order.order_number}:`, adminRes.reason);
+        console.error(`[Order Action] ❌ Fehler beim Senden der Admin-E-Mail für #${order.order_number}:`, adminRes.reason);
       } else {
-        console.log(`[Order Action] Email admin pour #${order.order_number}:`, emailResults.admin ? 'Envoyé' : 'Échec');
+        console.log(`[Order Action] Email admin pour #${order.order_number}:`, emailResults.admin ? 'Gesendet' : 'Fehlgeschlagen');
       }
 
       // Create in-app notification for admin

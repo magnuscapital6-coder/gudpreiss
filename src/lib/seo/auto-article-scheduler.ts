@@ -85,7 +85,7 @@ export async function runDailyAutoArticleGenerationBatch(options?: {
         productsProcessed: 0,
         articlesCreated: 0,
         articles: [],
-        errors: ['Aucun produit trouvé dans le catalogue pour la génération d\'articles.'],
+        errors: ['Keine Produkte im Katalog für die Artikelerstellung gefunden.'],
       };
     }
 
@@ -111,7 +111,7 @@ export async function runDailyAutoArticleGenerationBatch(options?: {
           history.latestSlug = created.slug || '';
           productArticlesHistoryMap.set(product.id, history);
         } catch (err: any) {
-          errors.push(`Erreur génération pour ${product.name} (article #${i + 1}): ${err.message || err}`);
+          errors.push(`Fehler bei der Generierung für ${product.name} (Artikel #${i + 1}): ${err.message || err}`);
         }
       }
     }
@@ -135,7 +135,7 @@ export async function runDailyAutoArticleGenerationBatch(options?: {
       productsProcessed: 0,
       articlesCreated: 0,
       articles: [],
-      errors: [err.message || 'Erreur inconnue lors du lot de génération.'],
+      errors: [err.message || 'Unbekannter Fehler beim Generierungslauf.'],
     };
   }
 }

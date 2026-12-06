@@ -72,7 +72,7 @@ export async function POST(req: NextRequest) {
 
       return NextResponse.json({
         success: true,
-        message: 'Configuration mise à jour avec succès',
+        message: 'Konfiguration erfolgreich aktualisiert',
         config: updated,
       });
     }
@@ -97,12 +97,12 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({
       success: true,
-      message: 'Génération automatique terminée avec succès',
+      message: 'Automatische Generierung erfolgreich abgeschlossen',
       summary,
     });
   } catch (error: any) {
     return NextResponse.json(
-      { error: 'Erreur lors du traitement de la requête', details: error.message || error },
+      { error: 'Fehler bei der Verarbeitung der Anfrage', details: error.message || error },
       { status: 500 }
     );
   }

@@ -135,7 +135,7 @@ export default function AdminGoogleMerchantPage() {
           </div>
 
           <p className="text-[11px] text-slate-500">
-            {stats.score === 100 ? '✅ Catalogue 100% prêt pour Google' : '⚠️ Des ajustements sont nécessaires'}
+            {stats.score === 100 ? '✅ Katalog zu 100 % Google-bereit' : '⚠️ Anpassungen sind erforderlich'}
           </p>
         </div>
 
@@ -191,7 +191,7 @@ export default function AdminGoogleMerchantPage() {
           <div className="flex items-center gap-3">
             <FileCode className="w-6 h-6 text-emerald-400" />
             <div>
-              <h2 className="text-lg font-bold">URLs Officiels des Flux Merchant Center</h2>
+              <h2 className="text-lg font-bold">Offizielle URLs der Merchant-Center-Feeds</h2>
               <p className="text-xs text-slate-300">Synchronisation automatique à chaque modification produit</p>
             </div>
           </div>
@@ -241,7 +241,7 @@ export default function AdminGoogleMerchantPage() {
             <div className="relative flex-1 sm:w-64">
               <input
                 type="text"
-                placeholder="Rechercher produit, SKU..."
+                placeholder="Produkt, SKU suchen..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full pl-9 pr-4 py-2 text-xs bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl outline-none focus:border-emerald-500 font-medium"
@@ -254,7 +254,7 @@ export default function AdminGoogleMerchantPage() {
                 onClick={() => setFilter('all')}
                 className={`px-3 py-1.5 rounded-lg transition ${filter === 'all' ? 'bg-white dark:bg-slate-900 shadow-xs text-emerald-600' : 'text-slate-500'}`}
               >
-                Tous ({stats.total})
+                Alle ({stats.total})
               </button>
               <button
                 onClick={() => setFilter('ready')}
@@ -279,10 +279,10 @@ export default function AdminGoogleMerchantPage() {
               <tr>
                 <th className="py-3 px-4">Produit</th>
                 <th className="py-3 px-4">SKU</th>
-                <th className="py-3 px-4">Prix EUR</th>
+                <th className="py-3 px-4">Preis EUR</th>
                 <th className="py-3 px-4">Stock</th>
                 <th className="py-3 px-4">Google Category</th>
-                <th className="py-3 px-4">Livraison</th>
+                <th className="py-3 px-4">Versand</th>
                 <th className="py-3 px-4">Statut Merchant</th>
                 <th className="py-3 px-4 text-right">Détails Audit</th>
               </tr>
@@ -291,7 +291,7 @@ export default function AdminGoogleMerchantPage() {
               {filteredProducts.length === 0 ? (
                 <tr>
                   <td colSpan={8} className="py-8 text-center text-slate-500">
-                    Aucun produit ne correspond à la recherche.
+                    Keine Produkte entsprechen der Suche.
                   </td>
                 </tr>
               ) : (
