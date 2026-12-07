@@ -9,7 +9,9 @@ Zustand: Neu
 
 ## SEO-Titel
 
-PlayStation 5 Pro kaufen – 2 TB SSD & 4K-Gaming | GudPreiss
+PlayStation 5 Pro kaufen – 2 TB SSD & 4K-Gaming
+
+Hinweis: Das Shop-Layout hängt automatisch „| GudPreiss" an den SEO-Titel an. Deshalb steht der Markenname hier nicht noch einmal im Titel.
 
 ## Meta-Description
 
