@@ -17,6 +17,7 @@ function germanProductSlug(slug: string): string {
   next = next.replace(/^tapis-de-course-pioneer-senior-mains-courantes$/, 'laufband-pioneer-senior-mit-handlaeufen');
   next = next.replace(/^tapis-de-course-pliable-/, 'laufband-klappbar-');
   next = next.replace(/^tapis-de-course-/, 'laufband-');
+  next = next.replace(/^tapis-course-/, 'laufband-');
   next = next.replace(/^velo-dappartement-pliable-/, 'heimtrainer-klappbar-');
   next = next.replace(/^velo-dappartement-/, 'heimtrainer-');
   next = next.replace(/^velo-indoor-cycling-bh-duke-h920e-moniteur$/, 'indoor-cycling-bh-duke-h920e-mit-monitor');

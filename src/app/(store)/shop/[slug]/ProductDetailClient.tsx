@@ -275,6 +275,7 @@ export function ProductDetailClient({
 
                   <button
                     onClick={handleAddToCart}
+                    aria-label={t('product.addToCart')}
                     className={`flex-1 py-3.5 px-6 rounded-2xl text-xs font-extrabold text-white flex items-center justify-center gap-2 shadow-lg transition cursor-pointer ${
                       added
                         ? 'bg-emerald-700 shadow-emerald-900/30'
